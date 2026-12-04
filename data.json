@@ -1,657 +1,618 @@
 {
-  "title": "Daily X narrative digest - 2026-12-02",
-  "date": "2026-12-02",
-  "timezone": "Europe/Paris",
-  "updated": "2026-12-03T09:24:13+01:00",
-  "brand_title": "LudovicCreator X Virality Score",
-  "brand_handle": "@LudovicCreator",
-  "hits": [
-    {
-      "handle": "@CoffeeVectors",
-      "name": "CoffeeVectors",
-      "url": "https://x.com/CoffeeVectors/status/2127938746226245888",
-      "status_url": "https://x.com/CoffeeVectors/status/2127938746226245888",
-      "text": "PIZZA 9000!!! // Testing @grok ‘s new anime powers. They definitely put some crazy stuff in that training data! https://t.co/oxlze2qUW1",
-      "original_en": "PIZZA 9000!!! // Testing @grok ‘s new anime powers. They definitely put some crazy stuff in that training data! https://t.co/oxlze2qUW1",
-      "views": 130764,
-      "likes": 1903,
-      "reposts": 143,
-      "bookmarks": 816,
-      "created_at": "2026-12-02T01:31:46.000Z",
-      "highlight": true,
-      "self_quote": false
-    },
-    {
-      "handle": "@minchoi",
-      "name": "Min Choi",
-      "url": "https://x.com/minchoi/status/2127976469821579632",
-      "status_url": "https://x.com/minchoi/status/2127976469821579632",
-      "text": "Ok Gemini 4 Neon is insane.\n\n10 wild examples:",
-      "original_en": "Ok Gemini 4 Neon is insane.\n\n10 wild examples:",
-      "views": 87904,
-      "likes": 483,
-      "reposts": 55,
-      "bookmarks": 334,
-      "created_at": "2026-12-02T04:01:40.000Z",
-      "highlight": true,
-      "self_quote": false
-    },
-    {
-      "handle": "@techhalla",
-      "name": "TechHalla",
-      "url": "https://x.com/techhalla/status/2128063639768781021",
-      "status_url": "https://x.com/techhalla/status/2128063639768781021",
-      "text": "Power Rangers but it's 1977 🦹 https://t.co/gu87x77wPi",
-      "original_en": "Power Rangers but it's 1977 🦹 https://t.co/gu87x77wPi",
-      "views": 23097,
-      "likes": 778,
-      "reposts": 153,
-      "bookmarks": 165,
-      "created_at": "2026-12-02T09:48:03.000Z",
-      "highlight": true,
-      "self_quote": false
-    },
-    {
-      "handle": "@minchoi",
-      "name": "Min Choi",
-      "url": "https://x.com/minchoi/status/2128200135113166864",
-      "status_url": "https://x.com/minchoi/status/2128200135113166864",
-      "text": "Consumer AI is about to get VERY interesting. 🤯\n\nWe've spent the last few years teaching AI to work for us.\n\nNow imagine AI becoming part of our everyday lives.\n\nMy kids would love this:\n> A story that they can change every time they ask a question\n> A language tutor that feels like chatting with a friend, not homework\n\nThe next billion-dollar AI apps might not be about getting work done.\n\nThey'll be about how we learn, play, create, and connect.",
-      "original_en": "Consumer AI is about to get VERY interesting. 🤯\n\nWe've spent the last few years teaching AI to work for us.\n\nNow imagine AI becoming part of our everyday lives.\n\nMy kids would love this:\n> A story that they can change every time they ask a question\n> A language tutor that feels like chatting with a friend, not homework\n\nThe next billion-dollar AI apps might not be about getting work done.\n\nThey'll be about how we learn, play, create, and connect.",
-      "views": 18018,
-      "likes": 40,
-      "reposts": 5,
-      "bookmarks": 15,
-      "created_at": "2026-12-02T18:50:26.000Z",
-      "highlight": true,
-      "self_quote": false
-    },
-    {
-      "handle": "@minchoi",
-      "name": "Min Choi",
-      "url": "https://x.com/minchoi/status/2128160613264478618",
-      "status_url": "https://x.com/minchoi/status/2128160613264478618",
-      "text": "Google DeepMind just open-sourced an AI that predicts how human cells react to medicines.\n\nIn a lab test, drugs it picked helped immune cells wipe out cancer cells they couldn't clear on their own.\n\nCancer research could move a lot faster.\n\nHere's what it does: https://t.co/urE5Pfsz1j",
-      "original_en": "Google DeepMind just open-sourced an AI that predicts how human cells react to medicines.\n\nIn a lab test, drugs it picked helped immune cells wipe out cancer cells they couldn't clear on their own.\n\nCancer research could move a lot faster.\n\nHere's what it does: https://t.co/urE5Pfsz1j",
-      "views": 12433,
-      "likes": 107,
-      "reposts": 13,
-      "bookmarks": 24,
-      "created_at": "2026-12-02T16:13:24.000Z",
-      "highlight": true,
-      "self_quote": false
-    },
-    {
-      "handle": "@minchoi",
-      "name": "Min Choi",
-      "url": "https://x.com/minchoi/status/2127910748936429592",
-      "status_url": "https://x.com/minchoi/status/2127910748936429592",
-      "text": "RIP the GOAT 🙏 https://t.co/YV4gjUaQ60",
-      "original_en": "RIP the GOAT 🙏 https://t.co/YV4gjUaQ60",
-      "views": 12040,
-      "likes": 176,
-      "reposts": 5,
-      "bookmarks": 4,
-      "created_at": "2026-12-01T23:40:31.000Z",
-      "highlight": true,
-      "self_quote": false
-    },
-    {
-      "handle": "@minchoi",
-      "name": "Min Choi",
-      "url": "https://x.com/minchoi/status/2128141609820979654",
-      "status_url": "https://x.com/minchoi/status/2128141609820979654",
-      "text": "Google Gemini 👀 https://t.co/KrlebZpet1",
-      "original_en": "Google Gemini 👀 https://t.co/KrlebZpet1",
-      "views": 10467,
-      "likes": 78,
-      "reposts": 5,
-      "bookmarks": 7,
-      "created_at": "2026-12-02T14:57:53.000Z",
-      "highlight": true,
-      "self_quote": false
-    },
-    {
-      "handle": "@azed_ai",
-      "name": "Amira Zairi",
-      "url": "https://x.com/azed_ai/status/2128081001192833299",
-      "status_url": "https://x.com/azed_ai/status/2128081001192833299",
-      "text": "Prompt share: Notion Mono Editorial\n\n💬Prompt:\nA simple black-and-white illustration of a [subject] in [outfit], [doing action], with a [facial expression] expression, in a Notion-style minimalist editorial aesthetic, clean line art, flat monochrome design, simple shapes, subtle hand-drawn feel, minimal detail, expressive posture, clean white background, neat modern layout, soft playful character style\n\nTry it and share your art ✨",
-      "original_en": "Prompt share: Notion Mono Editorial\n\n💬Prompt:\nA simple black-and-white illustration of a [subject] in [outfit], [doing action], with a [facial expression] expression, in a Notion-style minimalist editorial aesthetic, clean line art, flat monochrome design, simple shapes, subtle hand-drawn feel, minimal detail, expressive posture, clean white background, neat modern layout, soft playful character style\n\nTry it and share your art ✨",
-      "views": 9516,
-      "likes": 226,
-      "reposts": 35,
-      "bookmarks": 118,
-      "created_at": "2026-12-02T10:57:03.000Z",
-      "highlight": false,
-      "self_quote": false
-    },
-    {
-      "handle": "@minchoi",
-      "name": "Min Choi",
-      "url": "https://x.com/minchoi/status/2128231525896659204",
-      "status_url": "https://x.com/minchoi/status/2128231525896659204",
-      "text": "AI is about to take over our everyday lives.🤯 https://t.co/xVDP735HFY https://t.co/IoLdi3pAag",
-      "original_en": "AI is about to take over our everyday lives.🤯 https://t.co/xVDP735HFY https://t.co/IoLdi3pAag",
-      "views": 9261,
-      "likes": 35,
-      "reposts": 5,
-      "bookmarks": 16,
-      "created_at": "2026-12-02T20:55:11.000Z",
-      "highlight": false,
-      "self_quote": false
-    },
-    {
-      "handle": "@EHuanglu",
-      "name": "el.cine",
-      "url": "https://x.com/EHuanglu/status/2128097256050208849",
-      "status_url": "https://x.com/EHuanglu/status/2128097256050208849",
-      "text": "this now my favourite account, creative and beautiful https://t.co/28kHRKLGMK",
-      "original_en": "this now my favourite account, creative and beautiful https://t.co/28kHRKLGMK",
-      "views": 7286,
-      "likes": 75,
-      "reposts": 3,
-      "bookmarks": 54,
-      "created_at": "2026-12-02T12:01:38.000Z",
-      "highlight": false,
-      "self_quote": false
-    },
-    {
-      "handle": "@AIWarper",
-      "name": "A.I.Warper",
-      "url": "https://x.com/AIWarper/status/2127961494839320752",
-      "status_url": "https://x.com/AIWarper/status/2127961494839320752",
-      "text": "Text-2-Video with Grok (no ref images)\n\nThen I redid the sound with Mirelo 2.0\n\nNot bad.... not bad....\n\nThoughts? https://t.co/ZvTv8MhCzc",
-      "original_en": "Text-2-Video with Grok (no ref images)\n\nThen I redid the sound with Mirelo 2.0\n\nNot bad.... not bad....\n\nThoughts? https://t.co/ZvTv8MhCzc",
-      "views": 6211,
-      "likes": 144,
-      "reposts": 12,
-      "bookmarks": 75,
-      "created_at": "2026-12-02T03:02:10.000Z",
-      "highlight": false,
-      "self_quote": false
-    },
-    {
-      "handle": "@azed_ai",
-      "name": "Amira Zairi",
-      "url": "https://x.com/azed_ai/status/2128177377356513554",
-      "status_url": "https://x.com/azed_ai/status/2128177377356513554",
-      "text": "No way Fish Audio shipped 5 models in 7 weeks\n\nInsane speed🤯 https://t.co/ZwahgyLOgj",
-      "original_en": "No way Fish Audio shipped 5 models in 7 weeks\n\nInsane speed🤯 https://t.co/ZwahgyLOgj",
-      "views": 5786,
-      "likes": 88,
-      "reposts": 17,
-      "bookmarks": 3,
-      "created_at": "2026-12-02T17:20:01.000Z",
-      "highlight": false,
-      "self_quote": false
-    }
-  ],
-  "virals": [],
-  "outsiders": [
-    {
-      "handle": "@Stonic_AI",
-      "name": "Stonic AI",
-      "url": "https://x.com/Stonic_AI/status/2127852347670020295",
-      "status_url": "https://x.com/Stonic_AI/status/2127852347670020295",
-      "text": "The biggest bottleneck in AI storytelling isn't a lack of ideas. It's bringing those ideas to life without breaking the budget.\n\nThat's where Wizstar R1 comes in. At just $0.06/sec, creators can experiment freely without worrying about production costs. Create videos in minutes, with rich, detailed character performances. Definitely worth a try!\n\nWizstar AI just hit #1 on Product Hunt — a milestone showing that AI video creation is no longer exclusive to top-tier production teams.\n\nIf you're exploring AI filmmaking, give R1 a try!\nhttps://t.co/Naw6P8p3cR\n\n#WizstarAI #WizstatR1 #AIVideo #Filmmaking",
-      "original_en": "The biggest bottleneck in AI storytelling isn't a lack of ideas. It's bringing those ideas to life without breaking the budget.\n\nThat's where Wizstar R1 comes in. At just $0.06/sec, creators can experiment freely without worrying about production costs. Create videos in minutes, with rich, detailed character performances. Definitely worth a try!\n\nWizstar AI just hit #1 on Product Hunt — a milestone showing that AI video creation is no longer exclusive to top-tier production teams.\n\nIf you're exploring AI filmmaking, give R1 a try!\nhttps://t.co/Naw6P8p3cR\n\n#WizstarAI #WizstatR1 #AIVideo #Filmmaking",
-      "views": 38942,
-      "likes": 306,
-      "reposts": 56,
-      "bookmarks": 7,
-      "created_at": "2026-12-01T19:48:27.000Z",
-      "highlight": true,
-      "self_quote": false
-    },
-    {
-      "handle": "@JoshDaws",
-      "name": "Josh Daws",
-      "url": "https://x.com/JoshDaws/status/2128111954870882359",
-      "status_url": "https://x.com/JoshDaws/status/2128111954870882359",
-      "text": "AI filmmaking is constant problem solving. Here is how we solved frame-accurate singing lip-sync.\n\nAI video is no longer a slot machine. You can direct an animated villain to hit every syllable on the exact frame.\n\nWe took @nekodificador's black-frame action curve technique and pushed it across an entire original musical number in Episode 5 of The Continuing Adventures of Mary Sue.",
-      "original_en": "AI filmmaking is constant problem solving. Here is how we solved frame-accurate singing lip-sync.\n\nAI video is no longer a slot machine. You can direct an animated villain to hit every syllable on the exact frame.\n\nWe took @nekodificador's black-frame action curve technique and pushed it across an entire original musical number in Episode 5 of The Continuing Adventures of Mary Sue.",
-      "views": 26745,
-      "likes": 537,
-      "reposts": 41,
-      "bookmarks": 456,
-      "created_at": "2026-12-02T13:00:03.000Z",
-      "highlight": true,
-      "self_quote": false
-    },
-    {
-      "handle": "@ElvianaAi",
-      "name": "Elviana | Tech & Tools",
-      "url": "https://x.com/ElvianaAi/status/2127985023496413204",
-      "status_url": "https://x.com/ElvianaAi/status/2127985023496413204",
-      "text": "AI video creation is taking another major step forward.\n\nhttps://t.co/Ch4YVEHrhc introduces MAGI-2, now available on @higgsfield, bringing more creative control and flexibility to AI filmmaking.\n\nTurn text, images, video, and audio into high-quality 1080p videos with sound, up to 30 seconds long.\n\nWhat makes MAGI-2 stand out?\n\n- Video generation at just $0.08 per second\n- Precise shot control\n- High reference fidelity\n- Flexible editing capabilities\n- Support for real-world creative workflows\n- 400B-parameter open weights coming soon\n\nAvailable worldwide through Higgsfield's platform and API.\n\nMore control for creators. More possibilities for AI filmmaking.\n\n#MAGI2 #SandAI #Higgsfield #AIVideo #AI",
-      "original_en": "AI video creation is taking another major step forward.\n\nhttps://t.co/Ch4YVEHrhc introduces MAGI-2, now available on @higgsfield, bringing more creative control and flexibility to AI filmmaking.\n\nTurn text, images, video, and audio into high-quality 1080p videos with sound, up to 30 seconds long.\n\nWhat makes MAGI-2 stand out?\n\n- Video generation at just $0.08 per second\n- Precise shot control\n- High reference fidelity\n- Flexible editing capabilities\n- Support for real-world creative workflows\n- 400B-parameter open weights coming soon\n\nAvailable worldwide through Higgsfield's platform and API.\n\nMore control for creators. More possibilities for AI filmmaking.\n\n#MAGI2 #SandAI #Higgsfield #AIVideo #AI",
-      "views": 18529,
-      "likes": 209,
-      "reposts": 83,
-      "bookmarks": 4,
-      "created_at": "2026-12-02T04:35:40.000Z",
-      "highlight": true,
-      "self_quote": false
-    },
-    {
-      "handle": "@aakashgupta",
-      "name": "Aakash Gupta",
-      "url": "https://x.com/aakashgupta/status/2127742257747185939",
-      "status_url": "https://x.com/aakashgupta/status/2127742257747185939",
-      "text": "OpenAI built the most famous AI video app on the planet, and it made about $2.1 million in its whole life before they shut it down.\n\nA startup you've probably never heard of just sold $18.8 million of AI video in one day.\n\nThat startup is Higgsfield, and how it pulled this off is pretty clever. OpenAI owned the whole thing, model and app. Higgsfield never needed to win the model race at all. When you open it, you pick from Google's Veo, ByteDance's Seedance or Kuaishou's Kling, all in the same app. So every time one of those labs ships something better, Higgsfield customers just switch models from a dropdown and keep paying Higgsfield.\n\nAnd then there's who's actually paying.\n\nSora was built for people making goofy clips of their friends, and that kind of fun wears off fast. Alex says about half of Higgsfield's 290 million generations in November came from corporate accounts. That's over 100 every second, and a brand with ads to run needs new video every single week, bored or not.\n\nThe $18.8 million is even better once you see the context. The record came during Black Friday week, when Higgsfield's discounts only applied to yearly plans. On a normal October day the company was doing around $3.7 million, based on its $1.35 billion run rate. So this day ran about five times normal, and every discounted checkout was somebody signing up for a whole year.\n\nFor perspective, last year's record day was $1 million. Back in August 2025 the whole company was running at about $20 million a year, and now it's going for $2 billion by New Year's.\n\nOpenAI was reportedly losing around a million dollars a day keeping Sora alive, and Higgsfield brought in that much roughly every 77 minutes on its best day.",
-      "original_en": "OpenAI built the most famous AI video app on the planet, and it made about $2.1 million in its whole life before they shut it down.\n\nA startup you've probably never heard of just sold $18.8 million of AI video in one day.\n\nThat startup is Higgsfield, and how it pulled this off is pretty clever. OpenAI owned the whole thing, model and app. Higgsfield never needed to win the model race at all. When you open it, you pick from Google's Veo, ByteDance's Seedance or Kuaishou's Kling, all in the same app. So every time one of those labs ships something better, Higgsfield customers just switch models from a dropdown and keep paying Higgsfield.\n\nAnd then there's who's actually paying.\n\nSora was built for people making goofy clips of their friends, and that kind of fun wears off fast. Alex says about half of Higgsfield's 290 million generations in November came from corporate accounts. That's over 100 every second, and a brand with ads to run needs new video every single week, bored or not.\n\nThe $18.8 million is even better once you see the context. The record came during Black Friday week, when Higgsfield's discounts only applied to yearly plans. On a normal October day the company was doing around $3.7 million, based on its $1.35 billion run rate. So this day ran about five times normal, and every discounted checkout was somebody signing up for a whole year.\n\nFor perspective, last year's record day was $1 million. Back in August 2025 the whole company was running at about $20 million a year, and now it's going for $2 billion by New Year's.\n\nOpenAI was reportedly losing around a million dollars a day keeping Sora alive, and Higgsfield brought in that much roughly every 77 minutes on its best day.",
-      "views": 11499,
-      "likes": 36,
-      "reposts": 2,
-      "bookmarks": 37,
-      "created_at": "2026-12-01T12:31:00.000Z",
-      "highlight": true,
-      "self_quote": false
-    },
-    {
-      "handle": "@Aiminithoughts",
-      "name": "Ai Mini Thoughts Creator",
-      "url": "https://x.com/Aiminithoughts/status/2127689630422331456",
-      "status_url": "https://x.com/Aiminithoughts/status/2127689630422331456",
-      "text": "This AI video is an Absolute Masterpiece.\n\n(Created with Grok Imagine 4.7)\n\nPrompt in Comment👇👇👇 https://t.co/BRSSG9hcBM https://t.co/kX0SG5gwnW",
-      "original_en": "This AI video is an Absolute Masterpiece.\n\n(Created with Grok Imagine 4.7)\n\nPrompt in Comment👇👇👇 https://t.co/BRSSG9hcBM https://t.co/kX0SG5gwnW",
-      "views": 1745,
-      "likes": 57,
-      "reposts": 24,
-      "bookmarks": 3,
-      "created_at": "2026-12-01T09:01:53.000Z",
-      "highlight": false,
-      "self_quote": false
-    },
-    {
-      "handle": "@Ifeanyi_Maulepe",
-      "name": "Ifeanyi Maulepe | AI Creative Director",
-      "url": "https://x.com/Ifeanyi_Maulepe/status/2127683840193826881",
-      "status_url": "https://x.com/Ifeanyi_Maulepe/status/2127683840193826881",
-      "text": "Looking back, I think I have.\n\nWork & Business\n\n• Won a $5,000 grant from the FastTrack Development Initiative.\n\n• Landed my first international client — an Indian client.\n\n• Landed an AI Video Editor role with a US-based company — Cubicspace.\n\n• Built NexTeraa further and trained more creators.\n\n• Sponsored events.\n\n• Hosted a physical session at OffChart NXT titled “What If Nollywood Could Afford Its Imagination? AI, VFX and the Future of African Visual Storytelling.”\n\n• Hosted an AI filmmaking & short-form video masterclass at Godded Seed Confab.\n\n• Taught AI video creation at a secondary school.\n\n• Hosted multiple X Spaces, bringing industry leaders and top creators together to share their knowledge on AI and the future.\n\n• Took on bigger projects and put myself in rooms I used to only imagine being in.\n\nPersonal\n\n• Got my first MacBook - an M5 MacBook Air.\n\n• Got my first iPhone - an iPhone 15 Pro.\n\n• Got my first 5G router.\n\n• Installed a solar system at home to keep me working and deliver projects faster.\n\n• Ran my first half marathon.\n\n• Went back to the gym after being away for a year.\n\n• Cosplayed as Spider-Man at Nerdwork Comic Con. \n\nHonestly, I didn’t believe I would achieve a lot of these things this year.\n\nBut this is what consistency can do.\n\nWhat optimism can do.\n\nWhat happens when you keep putting yourself out there, even when you don’t know exactly where it will lead.\n\nA lot of the things I wrote down as dreams at the beginning of the year became reality.\n\nAnd for that, I’m grateful.\n\n2026 was a good year.",
-      "original_en": "Looking back, I think I have.\n\nWork & Business\n\n• Won a $5,000 grant from the FastTrack Development Initiative.\n\n• Landed my first international client — an Indian client.\n\n• Landed an AI Video Editor role with a US-based company — Cubicspace.\n\n• Built NexTeraa further and trained more creators.\n\n• Sponsored events.\n\n• Hosted a physical session at OffChart NXT titled “What If Nollywood Could Afford Its Imagination? AI, VFX and the Future of African Visual Storytelling.”\n\n• Hosted an AI filmmaking & short-form video masterclass at Godded Seed Confab.\n\n• Taught AI video creation at a secondary school.\n\n• Hosted multiple X Spaces, bringing industry leaders and top creators together to share their knowledge on AI and the future.\n\n• Took on bigger projects and put myself in rooms I used to only imagine being in.\n\nPersonal\n\n• Got my first MacBook - an M5 MacBook Air.\n\n• Got my first iPhone - an iPhone 15 Pro.\n\n• Got my first 5G router.\n\n• Installed a solar system at home to keep me working and deliver projects faster.\n\n• Ran my first half marathon.\n\n• Went back to the gym after being away for a year.\n\n• Cosplayed as Spider-Man at Nerdwork Comic Con. \n\nHonestly, I didn’t believe I would achieve a lot of these things this year.\n\nBut this is what consistency can do.\n\nWhat optimism can do.\n\nWhat happens when you keep putting yourself out there, even when you don’t know exactly where it will lead.\n\nA lot of the things I wrote down as dreams at the beginning of the year became reality.\n\nAnd for that, I’m grateful.\n\n2026 was a good year.",
-      "views": 1339,
-      "likes": 55,
-      "reposts": 6,
-      "bookmarks": 7,
-      "created_at": "2026-12-01T08:38:52.000Z",
-      "highlight": false,
-      "self_quote": false
-    },
-    {
-      "handle": "@RuthAl569",
-      "name": "Ruth Ai",
-      "url": "https://x.com/RuthAl569/status/2127781041519624463",
-      "status_url": "https://x.com/RuthAl569/status/2127781041519624463",
-      "text": "A Christmas campaign, reimagined through AI filmmaking. 🎄✨\n\nI created this AI-generated spec commercial for Arami Essentials, combining festive storytelling, cinematic visuals and a skincare product reveal.\n\nYour brand deserves more than ordinary content. I create cinematic AI commercials that turn products into stories people remember.\n\nNeed a standout video for your next campaign? DM me to book a paid AI video project. Let’s bring your brand’s vision to life.\n\n#AIVideo #AICommercial #BrandAdvertising #SkincareMarketing",
-      "original_en": "A Christmas campaign, reimagined through AI filmmaking. 🎄✨\n\nI created this AI-generated spec commercial for Arami Essentials, combining festive storytelling, cinematic visuals and a skincare product reveal.\n\nYour brand deserves more than ordinary content. I create cinematic AI commercials that turn products into stories people remember.\n\nNeed a standout video for your next campaign? DM me to book a paid AI video project. Let’s bring your brand’s vision to life.\n\n#AIVideo #AICommercial #BrandAdvertising #SkincareMarketing",
-      "views": 767,
-      "likes": 34,
-      "reposts": 5,
-      "bookmarks": 5,
-      "created_at": "2026-12-01T15:05:07.000Z",
-      "highlight": false,
-      "self_quote": false
-    },
-    {
-      "handle": "@IamAroke",
-      "name": "Austin",
-      "url": "https://x.com/IamAroke/status/2128171082347905265",
-      "status_url": "https://x.com/IamAroke/status/2128171082347905265",
-      "text": "Be honest, which AI video generator is actually the best right now? \n\n1. Higgsfield\n2. Google Veo 3\n3. Sora 2\n4. Kling 3.0\n5. Runway Gen-4\n6. Seedance 2.0\n7. Luma Dream Machine\n8. MiniMax Hailuo\n9. Pika\n10. HeyGen",
-      "original_en": "Be honest, which AI video generator is actually the best right now? \n\n1. Higgsfield\n2. Google Veo 3\n3. Sora 2\n4. Kling 3.0\n5. Runway Gen-4\n6. Seedance 2.0\n7. Luma Dream Machine\n8. MiniMax Hailuo\n9. Pika\n10. HeyGen",
-      "views": 588,
-      "likes": 15,
-      "reposts": 2,
-      "bookmarks": 4,
-      "created_at": "2026-12-02T16:55:00.000Z",
-      "highlight": false,
-      "self_quote": false
-    }
-  ],
-  "patterns": [
-    "Grok's new anime mode is the breakout: CoffeeVectors 'PIZZA 9000!!! Testing @grok's new anime powers' 130.8K / 816 bookmarks, top of the day. AIWarper 'Text-2-Video with Grok (no ref images), sound redone with Mirelo 2.0' 6.2K. Raw 'testing the new model' clips win.",
-    "Listicle launch threads still print: minchoi 'Ok Gemini 4 Neon is insane. 10 wild examples:' 87.9K. Short hype line + numbered examples thread.",
-    "Period-twist nostalgia confirmed two days in a row: techhalla 'Power Rangers but it's 1977' 23.1K, after 'Super Mario Bros but it's 1973' 58.2K on 01.12. Known IP + impossible era is a repeatable series.",
-    "Fill-in-the-blank prompt shares: azed_ai 'Prompt share: Notion Mono Editorial' with [subject]/[outfit]/[action] slots 9.5K / 118 bookmarks. AI audio keeps humming (azed_ai Fish Audio 5 models in 7 weeks 5.8K, Mirelo 2.0).",
-    "Off-niche minchoi stars (consumer AI 18K, DeepMind cells 12.4K, 'RIP the GOAT' 12K, Gemini 10.5K, everyday AI 9.3K). Outside the watchlist: JoshDaws frame-accurate lip-sync breakdown 26.7K, MAGI-2 on Higgsfield 18.5K. Quiet: MayorKingAI (best 3.7K), CharaspowerAI 1.4K, ai_artworkgen 0.9K, maxescu and Salmaaboukarr (no originals found)."
-  ],
-  "no_hits": [
-    {
-      "handle": "@maxescu",
-      "reason": "No original posts found on 2026-12-02.",
-      "max_views": 0
-    },
-    {
-      "handle": "@CharaspowerAI",
-      "reason": "No original on 2026-12-02 reached 5,000 views; highest observed was 1,447 views.",
-      "max_views": 1447
-    },
-    {
-      "handle": "@MayorKingAI",
-      "reason": "No original on 2026-12-02 reached 5,000 views; highest observed was 3,677 views.",
-      "max_views": 3677
-    },
-    {
-      "handle": "@Salmaaboukarr",
-      "reason": "No original posts found on 2026-12-02.",
-      "max_views": 0
-    },
-    {
-      "handle": "@ai_artworkgen",
-      "reason": "No original on 2026-12-02 reached 5,000 views; highest observed was 868 views.",
-      "max_views": 868
-    }
-  ],
-  "virals_narrative": "02.12 (Wednesday): 12 hits >=5k (7 stars). CoffeeVectors' Grok anime test 'PIZZA 9000!!!' ran away with the day (130.8K / 816 bookmarks). minchoi's 'Gemini 4 Neon is insane, 10 wild examples' listicle hit 87.9K; techhalla's 'Power Rangers but it's 1977' (23.1K) confirms the period-twist series after yesterday's Super Mario 1973; azed_ai's fill-in-the-blank prompt share (9.5K / 118 bookmarks) and AI audio posts round it out.",
-  "narrative_synthesis": "02.12 (Wednesday): 12 hits >=5k (7 stars). CoffeeVectors' Grok anime test 'PIZZA 9000!!!' ran away with the day (130.8K / 816 bookmarks). minchoi's 'Gemini 4 Neon is insane, 10 wild examples' listicle hit 87.9K; techhalla's 'Power Rangers but it's 1977' (23.1K) confirms the period-twist series after yesterday's Super Mario 1973; azed_ai's fill-in-the-blank prompt share (9.5K / 118 bookmarks) and AI audio posts round it out.",
-  "virals_window": "last ~48h",
-  "virals_target": 20,
-  "hits_count": 12,
-  "outsiders_count": 8,
-  "previous_day": "2026-12-01",
-  "leaderboards": {
-    "as_of": "2026-12-02",
-    "tracking_start": "2026-09-13",
-    "days_included": [
-      "2026-11-26",
-      "2026-11-27",
-      "2026-11-28",
-      "2026-11-29",
-      "2026-11-30",
-      "2026-12-01",
-      "2026-12-02"
-    ],
-    "month_days_included": [
-      "2026-12-01",
-      "2026-12-02"
-    ],
-    "week": {
-      "label": "Rolling week · Nov 26–Dec 2",
-      "range": [
-        "2026-11-26",
-        "2026-12-02"
-      ],
-      "entries": [
-        {
-          "handle": "@EHuanglu",
-          "name": "el.cine",
-          "hits": 4,
-          "days": 3,
-          "views": 1089913,
-          "best": 926090,
-          "best_url": "https://x.com/EHuanglu/status/2126501329900118236"
-        },
-        {
-          "handle": "@minchoi",
-          "name": "Min Choi",
-          "hits": 13,
-          "days": 3,
-          "views": 268307,
-          "best": 87904,
-          "best_url": "https://x.com/minchoi/status/2127976469821579632"
-        },
-        {
-          "handle": "@CoffeeVectors",
-          "name": "CoffeeVectors",
-          "hits": 1,
-          "days": 1,
-          "views": 130764,
-          "best": 130764,
-          "best_url": "https://x.com/CoffeeVectors/status/2127938746226245888"
-        },
-        {
-          "handle": "@techhalla",
-          "name": "TechHalla",
-          "hits": 4,
-          "days": 3,
-          "views": 110811,
-          "best": 58216,
-          "best_url": "https://x.com/techhalla/status/2127749772501012594"
-        },
-        {
-          "handle": "@maxescu",
-          "name": "Alex Patrascu",
-          "hits": 2,
-          "days": 2,
-          "views": 59173,
-          "best": 32379,
-          "best_url": "https://x.com/maxescu/status/2127753960668750068"
-        },
-        {
-          "handle": "@azed_ai",
-          "name": "Amira Zairi",
-          "hits": 7,
-          "days": 3,
-          "views": 56860,
-          "best": 13967,
-          "best_url": "https://x.com/azed_ai/status/2126632212263289305"
-        },
-        {
-          "handle": "@AIWarper",
-          "name": "A.I.Warper",
-          "hits": 4,
-          "days": 3,
-          "views": 46481,
-          "best": 24130,
-          "best_url": "https://x.com/AIWarper/status/2126488519522803882"
-        }
-      ]
-    },
-    "month": {
-      "label": "December 2026 · from Dec 1",
-      "range": [
-        "2026-12-01",
-        "2026-12-02"
-      ],
-      "entries": [
-        {
-          "handle": "@minchoi",
-          "name": "Min Choi",
-          "hits": 10,
-          "days": 2,
-          "views": 224338,
-          "best": 87904,
-          "best_url": "https://x.com/minchoi/status/2127976469821579632"
-        },
-        {
-          "handle": "@EHuanglu",
-          "name": "el.cine",
-          "hits": 2,
-          "days": 2,
-          "views": 158225,
-          "best": 150939,
-          "best_url": "https://x.com/EHuanglu/status/2127659945281851774"
-        },
-        {
-          "handle": "@CoffeeVectors",
-          "name": "CoffeeVectors",
-          "hits": 1,
-          "days": 1,
-          "views": 130764,
-          "best": 130764,
-          "best_url": "https://x.com/CoffeeVectors/status/2127938746226245888"
-        },
-        {
-          "handle": "@techhalla",
-          "name": "TechHalla",
-          "hits": 3,
-          "days": 2,
-          "views": 89134,
-          "best": 58216,
-          "best_url": "https://x.com/techhalla/status/2127749772501012594"
-        },
-        {
-          "handle": "@maxescu",
-          "name": "Alex Patrascu",
-          "hits": 1,
-          "days": 1,
-          "views": 32379,
-          "best": 32379,
-          "best_url": "https://x.com/maxescu/status/2127753960668750068"
-        },
-        {
-          "handle": "@azed_ai",
-          "name": "Amira Zairi",
-          "hits": 4,
-          "days": 2,
-          "views": 29144,
-          "best": 9516,
-          "best_url": "https://x.com/azed_ai/status/2128081001192833299"
-        },
-        {
-          "handle": "@AIWarper",
-          "name": "A.I.Warper",
-          "hits": 2,
-          "days": 2,
-          "views": 17076,
-          "best": 10865,
-          "best_url": "https://x.com/AIWarper/status/2127539109422076398"
-        }
-      ]
-    }
+ "title": "Daily X narrative digest - 2026-12-03",
+ "date": "2026-12-03",
+ "timezone": "Europe/Paris",
+ "updated": "2026-12-04T09:26:16+01:00",
+ "brand_title": "LudovicCreator X Virality Score",
+ "brand_handle": "@LudovicCreator",
+ "hits": [
+  {
+   "handle": "@minchoi",
+   "name": "Min Choi",
+   "url": "https://x.com/minchoi/status/2128347172215152763",
+   "status_url": "https://x.com/minchoi/status/2128347172215152763",
+   "text": "3.6 years of AI progress https://t.co/ZV4Em2RPsa",
+   "original_en": "3.6 years of AI progress https://t.co/ZV4Em2RPsa",
+   "views": 6888191,
+   "likes": 36242,
+   "reposts": 2761,
+   "bookmarks": 7785,
+   "created_at": "2026-12-03T04:34:43.000Z",
+   "highlight": true,
+   "self_quote": false
   },
-  "board_features": {
-    "count_up": true,
-    "live_pulse": true,
-    "theme_toggle": true,
-    "themes": [
-      "night",
-      "day"
-    ],
-    "grok_ambient": true,
-    "week_month_boards": true,
-    "day_roster_best_total": true,
-    "day_compare_chart": true,
-    "week_strip": true,
-    "no_hits_reasons": true,
-    "marker_class": "xvs-dash-2026",
-    "top10_drafts_v4": true,
-    "trend_keywords": true,
-    "trend_radar": true,
-    "x_keyword_table": true,
-    "experiment": true,
-    "self_quote_badge": true
+  {
+   "handle": "@azed_ai",
+   "name": "Amira Zairi",
+   "url": "https://x.com/azed_ai/status/2128595184665690114",
+   "status_url": "https://x.com/azed_ai/status/2128595184665690114",
+   "text": "I just found out that my name was added to @levelsio's infamous blocklist, and now half of the most influential people on the internet can't see my messages anymore\n\n My name was removed on November 26, but the damage is done. I worked so hard over the years to build my audience https://t.co/5tdppvqotm",
+   "original_en": "I just found out that my name was added to @levelsio's infamous blocklist, and now half of the most influential people on the internet can't see my messages anymore\n\n My name was removed on November 26, but the damage is done. I worked so hard over the years to build my audience https://t.co/5tdppvqotm",
+   "views": 71348,
+   "likes": 299,
+   "reposts": 7,
+   "bookmarks": 184,
+   "created_at": "2026-12-03T21:00:14.000Z",
+   "highlight": true,
+   "self_quote": false
   },
-  "operator": {
-    "handle": "@LudovicCreator",
-    "name": "Ludovic (Lumen Velar)",
-    "profile_url": "https://x.com/LudovicCreator"
+  {
+   "handle": "@azed_ai",
+   "name": "Amira Zairi",
+   "url": "https://x.com/azed_ai/status/2128443638820868279",
+   "status_url": "https://x.com/azed_ai/status/2128443638820868279",
+   "text": "Prompt share: 3D caricature\n\n💬Prompt:\nA highly stylized 3D caricature of [celebrity], with an oversized head, expressive facial features, and playful exaggeration. Rendered in a smooth, polished style with clean materials and soft ambient lighting. Minimal background to https://t.co/PuxWaaQYVk",
+   "original_en": "Prompt share: 3D caricature\n\n💬Prompt:\nA highly stylized 3D caricature of [celebrity], with an oversized head, expressive facial features, and playful exaggeration. Rendered in a smooth, polished style with clean materials and soft ambient lighting. Minimal background to https://t.co/PuxWaaQYVk",
+   "views": 16247,
+   "likes": 416,
+   "reposts": 38,
+   "bookmarks": 302,
+   "created_at": "2026-12-03T10:58:02.000Z",
+   "highlight": true,
+   "self_quote": false
   },
-  "ui": {
-    "default_theme": "night"
+  {
+   "handle": "@techhalla",
+   "name": "TechHalla",
+   "url": "https://x.com/techhalla/status/2128295665256046829",
+   "status_url": "https://x.com/techhalla/status/2128295665256046829",
+   "text": "Batman &amp; Robin but it's 1967 🤡\n\nmade on Wan 3.0 this time https://t.co/vvEYmkrcX3",
+   "original_en": "Batman &amp; Robin but it's 1967 🤡\n\nmade on Wan 3.0 this time https://t.co/vvEYmkrcX3",
+   "views": 14703,
+   "likes": 462,
+   "reposts": 71,
+   "bookmarks": 115,
+   "created_at": "2026-12-03T01:10:03.000Z",
+   "highlight": true,
+   "self_quote": false
   },
-  "day_roster": [
-    {
-      "handle": "@CoffeeVectors",
-      "posts": 1,
-      "total_views": 130764,
-      "best_views": 130764
-    },
-    {
-      "handle": "@minchoi",
-      "posts": 6,
-      "total_views": 150123,
-      "best_views": 87904
-    },
-    {
-      "handle": "@techhalla",
-      "posts": 5,
-      "total_views": 35202,
-      "best_views": 23097
-    },
-    {
-      "handle": "@azed_ai",
-      "posts": 4,
-      "total_views": 20317,
-      "best_views": 9516
-    },
-    {
-      "handle": "@EHuanglu",
-      "posts": 1,
-      "total_views": 7286,
-      "best_views": 7286
-    },
-    {
-      "handle": "@AIWarper",
-      "posts": 3,
-      "total_views": 11203,
-      "best_views": 6211
-    },
-    {
-      "handle": "@MayorKingAI",
-      "posts": 4,
-      "total_views": 6814,
-      "best_views": 3677
-    },
-    {
-      "handle": "@CharaspowerAI",
-      "posts": 4,
-      "total_views": 5444,
-      "best_views": 1447
-    },
-    {
-      "handle": "@ai_artworkgen",
-      "posts": 3,
-      "total_views": 2110,
-      "best_views": 868
-    }
+  {
+   "handle": "@techhalla",
+   "name": "TechHalla",
+   "url": "https://x.com/techhalla/status/2128433167845515605",
+   "status_url": "https://x.com/techhalla/status/2128433167845515605",
+   "text": "everyone should experience this at least once in their lifetime\n\ncreate your own with magnific this way (sharing all the prompts below) 👇 https://t.co/5RYD3jfNih",
+   "original_en": "everyone should experience this at least once in their lifetime\n\ncreate your own with magnific this way (sharing all the prompts below) 👇 https://t.co/5RYD3jfNih",
+   "views": 14032,
+   "likes": 130,
+   "reposts": 16,
+   "bookmarks": 48,
+   "created_at": "2026-12-03T10:16:26.000Z",
+   "highlight": true,
+   "self_quote": false
+  },
+  {
+   "handle": "@azed_ai",
+   "name": "Amira Zairi",
+   "url": "https://x.com/azed_ai/status/2128518871749685261",
+   "status_url": "https://x.com/azed_ai/status/2128518871749685261",
+   "text": "I tested Step 5 from @StepFun_ai, previously known by the anonymous codename HungerG, with a few different ideas for interactive experiences\n\nStep 5 is designed to complete the same tasks with fewer tokens than Step 5 Preview, which can lower the total cost of a build\n\nFor each https://t.co/4M6kogHe6f",
+   "original_en": "I tested Step 5 from @StepFun_ai, previously known by the anonymous codename HungerG, with a few different ideas for interactive experiences\n\nStep 5 is designed to complete the same tasks with fewer tokens than Step 5 Preview, which can lower the total cost of a build\n\nFor each https://t.co/4M6kogHe6f",
+   "views": 11158,
+   "likes": 78,
+   "reposts": 17,
+   "bookmarks": 4,
+   "created_at": "2026-12-03T15:56:59.000Z",
+   "highlight": true,
+   "self_quote": false
+  },
+  {
+   "handle": "@minchoi",
+   "name": "Min Choi",
+   "url": "https://x.com/minchoi/status/2128556141944971699",
+   "status_url": "https://x.com/minchoi/status/2128556141944971699",
+   "text": "Google just dropped MedGemma 2, an open model built for health AI.\n\nIt can pull from authorized patient records, score clinical risk, and cite the care guidelines behind every answer.\n\nOpen weights. Built on Gemma 4. https://t.co/AroVCBpSFX https://t.co/Zt99lfu0UD",
+   "original_en": "Google just dropped MedGemma 2, an open model built for health AI.\n\nIt can pull from authorized patient records, score clinical risk, and cite the care guidelines behind every answer.\n\nOpen weights. Built on Gemma 4. https://t.co/AroVCBpSFX https://t.co/Zt99lfu0UD",
+   "views": 9847,
+   "likes": 76,
+   "reposts": 7,
+   "bookmarks": 30,
+   "created_at": "2026-12-03T18:25:05.000Z",
+   "highlight": false,
+   "self_quote": false
+  },
+  {
+   "handle": "@azed_ai",
+   "name": "Amira Zairi",
+   "url": "https://x.com/azed_ai/status/2128567503689494740",
+   "status_url": "https://x.com/azed_ai/status/2128567503689494740",
+   "text": "A lot of creators are making content for audiences well beyond their own country now. But making a video that works across languages takes more than just adding subtitles.\n\nSeed Audio 1.5 is now open outside the U.S. in CapCut Web's Video Editor and Video Studio (U.S. access https://t.co/PQqhspSnRi",
+   "original_en": "A lot of creators are making content for audiences well beyond their own country now. But making a video that works across languages takes more than just adding subtitles.\n\nSeed Audio 1.5 is now open outside the U.S. in CapCut Web's Video Editor and Video Studio (U.S. access https://t.co/PQqhspSnRi",
+   "views": 8459,
+   "likes": 74,
+   "reposts": 16,
+   "bookmarks": 1,
+   "created_at": "2026-12-03T19:10:14.000Z",
+   "highlight": false,
+   "self_quote": false
+  },
+  {
+   "handle": "@minchoi",
+   "name": "Min Choi",
+   "url": "https://x.com/minchoi/status/2128593347002441987",
+   "status_url": "https://x.com/minchoi/status/2128593347002441987",
+   "text": "Grok is based 😂 https://t.co/q0pYvv24lT https://t.co/6VNBfiLkQs",
+   "original_en": "Grok is based 😂 https://t.co/q0pYvv24lT https://t.co/6VNBfiLkQs",
+   "views": 7832,
+   "likes": 16,
+   "reposts": 2,
+   "bookmarks": 5,
+   "created_at": "2026-12-03T20:52:55.000Z",
+   "highlight": false,
+   "self_quote": false
+  },
+  {
+   "handle": "@techhalla",
+   "name": "TechHalla",
+   "url": "https://x.com/techhalla/status/2128496523600437627",
+   "status_url": "https://x.com/techhalla/status/2128496523600437627",
+   "text": "a lot of people think these are Seedance videos\n\nbut truth is this model costs less than half as much https://t.co/qKf5VQpeBb https://t.co/NZG9Jpkxow",
+   "original_en": "a lot of people think these are Seedance videos\n\nbut truth is this model costs less than half as much https://t.co/qKf5VQpeBb https://t.co/NZG9Jpkxow",
+   "views": 5155,
+   "likes": 47,
+   "reposts": 7,
+   "bookmarks": 20,
+   "created_at": "2026-12-03T14:28:11.000Z",
+   "highlight": false,
+   "self_quote": false
+  }
+ ],
+ "virals": [],
+ "outsiders": [
+  {
+   "handle": "@JoshDaws",
+   "name": "Josh Daws",
+   "url": "https://x.com/JoshDaws/status/2128111954870882359",
+   "status_url": "https://x.com/JoshDaws/status/2128111954870882359",
+   "text": "AI filmmaking is constant problem solving. Here is how we solved frame-accurate singing lip-sync.\n\nAI video is no longer a slot machine. You can direct an animated villain to hit every syllable on the exact frame.\n\nWe took @nekodificador's black-frame action curve technique and https://t.co/wCENXI80ZK https://t.co/xuNoMSrc5O",
+   "original_en": "AI filmmaking is constant problem solving. Here is how we solved frame-accurate singing lip-sync.\n\nAI video is no longer a slot machine. You can direct an animated villain to hit every syllable on the exact frame.\n\nWe took @nekodificador's black-frame action curve technique and https://t.co/wCENXI80ZK https://t.co/xuNoMSrc5O",
+   "views": 33349,
+   "likes": 631,
+   "reposts": 49,
+   "bookmarks": 580,
+   "created_at": "2026-12-02T13:00:03.000Z",
+   "highlight": true,
+   "self_quote": false
+  },
+  {
+   "handle": "@Aiminithoughts",
+   "name": "Ai Mini Thoughts Creator",
+   "url": "https://x.com/Aiminithoughts/status/2128121569679454571",
+   "status_url": "https://x.com/Aiminithoughts/status/2128121569679454571",
+   "text": "This AI video is an Absolute Masterpiece.\n\n(Created with Grok Imagine 4.7)\n\nPrompt in Comment👇👇👇 https://t.co/92fqiRPotL https://t.co/q2xkhrK0Bc",
+   "original_en": "This AI video is an Absolute Masterpiece.\n\n(Created with Grok Imagine 4.7)\n\nPrompt in Comment👇👇👇 https://t.co/92fqiRPotL https://t.co/q2xkhrK0Bc",
+   "views": 1895,
+   "likes": 50,
+   "reposts": 18,
+   "bookmarks": 5,
+   "created_at": "2026-12-02T13:38:15.000Z",
+   "highlight": false,
+   "self_quote": false
+  },
+  {
+   "handle": "@IamAroke",
+   "name": "Austin",
+   "url": "https://x.com/IamAroke/status/2128171082347905265",
+   "status_url": "https://x.com/IamAroke/status/2128171082347905265",
+   "text": "Be honest, which AI video generator is actually the best right now? \n\n1. Higgsfield\n2. Google Veo 3\n3. Sora 2\n4. Kling 3.0\n5. Runway Gen-4\n6. Seedance 2.0\n7. Luma Dream Machine\n8. MiniMax Hailuo\n9. Pika\n10. HeyGen",
+   "original_en": "Be honest, which AI video generator is actually the best right now? \n\n1. Higgsfield\n2. Google Veo 3\n3. Sora 2\n4. Kling 3.0\n5. Runway Gen-4\n6. Seedance 2.0\n7. Luma Dream Machine\n8. MiniMax Hailuo\n9. Pika\n10. HeyGen",
+   "views": 732,
+   "likes": 20,
+   "reposts": 2,
+   "bookmarks": 6,
+   "created_at": "2026-12-02T16:55:00.000Z",
+   "highlight": false,
+   "self_quote": false
+  },
+  {
+   "handle": "@DavidmComfort",
+   "name": "David Michael Comfort",
+   "url": "https://x.com/DavidmComfort/status/2128506408396370394",
+   "status_url": "https://x.com/DavidmComfort/status/2128506408396370394",
+   "text": "Does AI Filmmaking and AI video have a major role to play in a new Golden Age of storytelling now that the Golden Age of Film, TV, books and music is over? https://t.co/HRzOj65XvP",
+   "original_en": "Does AI Filmmaking and AI video have a major role to play in a new Golden Age of storytelling now that the Golden Age of Film, TV, books and music is over? https://t.co/HRzOj65XvP",
+   "views": 722,
+   "likes": 6,
+   "reposts": 1,
+   "bookmarks": 0,
+   "created_at": "2026-12-03T15:07:28.000Z",
+   "highlight": false,
+   "self_quote": false
+  },
+  {
+   "handle": "@socialsbyAnnie",
+   "name": "AI & UGC by Annie",
+   "url": "https://x.com/socialsbyAnnie/status/2128466582699438580",
+   "status_url": "https://x.com/socialsbyAnnie/status/2128466582699438580",
+   "text": "My student and I just wrapped up a one-on-one AI video creation session, and we worked on this 30-second cinematic short film together.\n\nOne thing I particularly love about this video is the attention to detail.\n\nThe sound effects, character consistency, dramatic lighting, https://t.co/2KlpVQ91xd",
+   "original_en": "My student and I just wrapped up a one-on-one AI video creation session, and we worked on this 30-second cinematic short film together.\n\nOne thing I particularly love about this video is the attention to detail.\n\nThe sound effects, character consistency, dramatic lighting, https://t.co/2KlpVQ91xd",
+   "views": 559,
+   "likes": 19,
+   "reposts": 0,
+   "bookmarks": 8,
+   "created_at": "2026-12-03T12:29:12.000Z",
+   "highlight": false,
+   "self_quote": false
+  },
+  {
+   "handle": "@tolik12308",
+   "name": "Tolik",
+   "url": "https://x.com/tolik12308/status/2128756240029299060",
+   "status_url": "https://x.com/tolik12308/status/2128756240029299060",
+   "text": "HOLY SH*T. THIS WOMAN IS CUTTING OPEN A GIANT BEEHIVE HIGH ABOVE A TURQUOISE RIVER… AND THE HONEY JUST KEEPS POURING!\n\n&gt; A woman carefully balances on a huge tree branch above a crystal-clear river\n\n&gt; A massive honeycomb is attached directly to the thick tree trunk\n\n&gt; Thousands https://t.co/s8FFnLHK5a https://t.co/pDIGeFzZxF",
+   "original_en": "HOLY SH*T. THIS WOMAN IS CUTTING OPEN A GIANT BEEHIVE HIGH ABOVE A TURQUOISE RIVER… AND THE HONEY JUST KEEPS POURING!\n\n&gt; A woman carefully balances on a huge tree branch above a crystal-clear river\n\n&gt; A massive honeycomb is attached directly to the thick tree trunk\n\n&gt; Thousands https://t.co/s8FFnLHK5a https://t.co/pDIGeFzZxF",
+   "views": 523,
+   "likes": 6,
+   "reposts": 0,
+   "bookmarks": 4,
+   "created_at": "2026-12-04T07:40:12.000Z",
+   "highlight": false,
+   "self_quote": false
+  }
+ ],
+ "patterns": [
+  "Before/after progress montages explode: minchoi '3.6 years of AI progress' 6.89M views / 36.2K likes / 7.8K bookmarks, the biggest watchlist post in weeks. One-line caption + side-by-side evolution clip.",
+  "Period-twist series, day three: techhalla 'Batman & Robin but it's 1967' (Wan 3.0) 14.7K, after Power Rangers 1977 (23.1K) and Super Mario 1973 (58.2K). The format keeps delivering.",
+  "Fill-in-the-blank prompt shares keep saving well: azed_ai 'Prompt share: 3D caricature' 16.2K / 302 bookmarks. techhalla 'create your own with magnific (sharing all the prompts below)' 14.0K.",
+  "Cost/model-swap angle: techhalla 'people think these are Seedance videos but this model costs less than half' 5.2K; azed_ai Seed Audio 1.5 multilingual 8.5K, Step 5 test 11.2K.",
+  "Off-niche: azed_ai levelsio blocklist story 71.3K, minchoi MedGemma 2 9.8K, 'Grok is based' 7.8K. Outside the watchlist: JoshDaws frame-accurate lip-sync breakdown 33.3K. Quiet: EHuanglu (best 3.3K), ai_artworkgen 4.1K, maxescu 2.3K, CharaspowerAI 1.6K, Salmaaboukarr 1.2K, AIWarper 1.1K, MayorKingAI 1.1K."
+ ],
+ "no_hits": [
+  {
+   "handle": "@maxescu",
+   "reason": "No original on 2026-12-03 reached 5,000 views; highest observed was 2,301 views.",
+   "max_views": 2301
+  },
+  {
+   "handle": "@CharaspowerAI",
+   "reason": "No original on 2026-12-03 reached 5,000 views; highest observed was 1,608 views.",
+   "max_views": 1608
+  },
+  {
+   "handle": "@MayorKingAI",
+   "reason": "No original on 2026-12-03 reached 5,000 views; highest observed was 1,080 views.",
+   "max_views": 1080
+  },
+  {
+   "handle": "@EHuanglu",
+   "reason": "No original on 2026-12-03 reached 5,000 views; highest observed was 3,291 views.",
+   "max_views": 3291
+  },
+  {
+   "handle": "@CoffeeVectors",
+   "reason": "No original posts found on 2026-12-03.",
+   "max_views": 0
+  },
+  {
+   "handle": "@Salmaaboukarr",
+   "reason": "No original on 2026-12-03 reached 5,000 views; highest observed was 1,225 views.",
+   "max_views": 1225
+  },
+  {
+   "handle": "@AIWarper",
+   "reason": "No original on 2026-12-03 reached 5,000 views; highest observed was 1,084 views.",
+   "max_views": 1084
+  },
+  {
+   "handle": "@ai_artworkgen",
+   "reason": "No original on 2026-12-03 reached 5,000 views; highest observed was 4,059 views.",
+   "max_views": 4059
+  }
+ ],
+ "virals_narrative": "03.12 (Thursday): 10 hits >=5k (6 stars). minchoi's '3.6 years of AI progress' montage exploded to 6.89M views / 7.8K bookmarks. techhalla extends the period-twist series with 'Batman & Robin but it's 1967' (14.7K), azed_ai's 3D caricature fill-in-the-blank prompt share saved 302 times (16.2K).",
+ "narrative_synthesis": "03.12 (Thursday): 10 hits >=5k (6 stars). minchoi's '3.6 years of AI progress' montage exploded to 6.89M views / 7.8K bookmarks. techhalla extends the period-twist series with 'Batman & Robin but it's 1967' (14.7K), azed_ai's 3D caricature fill-in-the-blank prompt share saved 302 times (16.2K).",
+ "virals_window": "last ~48h",
+ "virals_target": 20,
+ "hits_count": 10,
+ "outsiders_count": 6,
+ "previous_day": "2026-12-02",
+ "leaderboards": {
+  "as_of": "2026-12-02",
+  "tracking_start": "2026-09-13",
+  "days_included": [
+   "2026-11-26",
+   "2026-11-27",
+   "2026-11-28",
+   "2026-11-29",
+   "2026-11-30",
+   "2026-12-01",
+   "2026-12-02"
   ],
-  "you_rank": null,
-  "trend_input_only_posts": [],
-  "drafts": [
-    {
-      "draft_en": "[Iconic 80s/90s franchise] but it's 1977 🎞\n\nFilm grain, practical-looking VFX, era-accurate color.\n\nPart 1 of a series. Which one should I do next? 👇",
-      "draft_keywords": [
-        "AI filmmaking",
-        "AI VFX",
-        "nostalgia",
-        "cinematic"
-      ],
-      "video_tip": "techhalla's 'Power Rangers but it's 1977' did 23.1K after 'Super Mario Bros but it's 1973' hit 58.2K the day before. 12-15s faux period trailer: open on an era title card, 3-4 shots with grain and gate weave, end on the question. Brand it as a numbered series; avoid using official logos directly.",
-      "best": true
-    },
-    {
-      "draft_en": "Testing Grok's new anime mode on a VFX shot.\n\nNo reference images. One prompt.\n\nDid not expect this 👇",
-      "draft_keywords": [
-        "Grok Imagine",
-        "anime",
-        "AI video",
-        "AI VFX"
-      ],
-      "video_tip": "CoffeeVectors' 'Testing @grok's new anime powers' hit 130.8K / 816 bookmarks. 6-10s raw test clip with an over-the-top action beat in the first second; put the prompt in the first reply. Only post if you actually ran the test."
-    },
-    {
-      "draft_en": "[Tool] is insane for cinematic VFX.\n\n7 shots I made this week 🧵👇",
-      "draft_keywords": [
-        "AI VFX",
-        "AI video",
-        "Kling",
-        "Seedance"
-      ],
-      "video_tip": "minchoi's 'Gemini 4 Neon is insane. 10 wild examples:' got 87.9K. Post 1 = your strongest 4-5s shot; each thread reply = one shot + its tool + one-line prompt. Use only shots you made."
-    },
-    {
-      "draft_en": "Prompt share: [Style name] 🎬\n\nPrompt:\nA cinematic shot of a [subject] in [setting], [VFX element] erupting behind them, [lens], [lighting], film grain, anamorphic flare\n\nSwap the brackets, tag me with yours 👇",
-      "draft_keywords": [
-        "prompt share",
-        "free prompt",
-        "AI VFX",
-        "Sunday Video Challenge"
-      ],
-      "video_tip": "azed_ai's fill-in-the-blank 'Prompt share: Notion Mono Editorial' got 9.5K / 118 bookmarks. Show 4 variations of the same template in a 2x2 grid or quick cuts, then tie it to your Sunday Video Challenge."
-    },
-    {
-      "draft_en": "Same AI shot. I only changed the sound.\n\n🔇 raw generation\n🔊 re-scored with AI sfx + music\n\nWhich one feels like cinema? 👇",
-      "draft_keywords": [
-        "AI audio",
-        "AI video",
-        "sound design",
-        "AI filmmaking"
-      ],
-      "video_tip": "AIWarper's Grok T2V clip with sound redone in Mirelo 2.0 (6.2K) and azed_ai's Fish Audio post (5.8K) keep AI audio hot after EHuanglu's 150.9K Seed Audio post on 01.12. 4s silent, then same 6s with AI sound; on-screen 'SOUND ON'. Name only the audio tool you used."
-    }
+  "month_days_included": [
+   "2026-12-01",
+   "2026-12-02"
   ],
-  "excluded_hits": []
+  "week": {
+   "label": "Rolling week · Nov 26–Dec 2",
+   "range": [
+    "2026-11-26",
+    "2026-12-02"
+   ],
+   "entries": [
+    {
+     "handle": "@EHuanglu",
+     "name": "el.cine",
+     "hits": 4,
+     "days": 3,
+     "views": 1089913,
+     "best": 926090,
+     "best_url": "https://x.com/EHuanglu/status/2126501329900118236"
+    },
+    {
+     "handle": "@minchoi",
+     "name": "Min Choi",
+     "hits": 13,
+     "days": 3,
+     "views": 268307,
+     "best": 87904,
+     "best_url": "https://x.com/minchoi/status/2127976469821579632"
+    },
+    {
+     "handle": "@CoffeeVectors",
+     "name": "CoffeeVectors",
+     "hits": 1,
+     "days": 1,
+     "views": 130764,
+     "best": 130764,
+     "best_url": "https://x.com/CoffeeVectors/status/2127938746226245888"
+    },
+    {
+     "handle": "@techhalla",
+     "name": "TechHalla",
+     "hits": 4,
+     "days": 3,
+     "views": 110811,
+     "best": 58216,
+     "best_url": "https://x.com/techhalla/status/2127749772501012594"
+    },
+    {
+     "handle": "@maxescu",
+     "name": "Alex Patrascu",
+     "hits": 2,
+     "days": 2,
+     "views": 59173,
+     "best": 32379,
+     "best_url": "https://x.com/maxescu/status/2127753960668750068"
+    },
+    {
+     "handle": "@azed_ai",
+     "name": "Amira Zairi",
+     "hits": 7,
+     "days": 3,
+     "views": 56860,
+     "best": 13967,
+     "best_url": "https://x.com/azed_ai/status/2126632212263289305"
+    },
+    {
+     "handle": "@AIWarper",
+     "name": "A.I.Warper",
+     "hits": 4,
+     "days": 3,
+     "views": 46481,
+     "best": 24130,
+     "best_url": "https://x.com/AIWarper/status/2126488519522803882"
+    }
+   ]
+  },
+  "month": {
+   "label": "December 2026 · from Dec 1",
+   "range": [
+    "2026-12-01",
+    "2026-12-02"
+   ],
+   "entries": [
+    {
+     "handle": "@minchoi",
+     "name": "Min Choi",
+     "hits": 10,
+     "days": 2,
+     "views": 224338,
+     "best": 87904,
+     "best_url": "https://x.com/minchoi/status/2127976469821579632"
+    },
+    {
+     "handle": "@EHuanglu",
+     "name": "el.cine",
+     "hits": 2,
+     "days": 2,
+     "views": 158225,
+     "best": 150939,
+     "best_url": "https://x.com/EHuanglu/status/2127659945281851774"
+    },
+    {
+     "handle": "@CoffeeVectors",
+     "name": "CoffeeVectors",
+     "hits": 1,
+     "days": 1,
+     "views": 130764,
+     "best": 130764,
+     "best_url": "https://x.com/CoffeeVectors/status/2127938746226245888"
+    },
+    {
+     "handle": "@techhalla",
+     "name": "TechHalla",
+     "hits": 3,
+     "days": 2,
+     "views": 89134,
+     "best": 58216,
+     "best_url": "https://x.com/techhalla/status/2127749772501012594"
+    },
+    {
+     "handle": "@maxescu",
+     "name": "Alex Patrascu",
+     "hits": 1,
+     "days": 1,
+     "views": 32379,
+     "best": 32379,
+     "best_url": "https://x.com/maxescu/status/2127753960668750068"
+    },
+    {
+     "handle": "@azed_ai",
+     "name": "Amira Zairi",
+     "hits": 4,
+     "days": 2,
+     "views": 29144,
+     "best": 9516,
+     "best_url": "https://x.com/azed_ai/status/2128081001192833299"
+    },
+    {
+     "handle": "@AIWarper",
+     "name": "A.I.Warper",
+     "hits": 2,
+     "days": 2,
+     "views": 17076,
+     "best": 10865,
+     "best_url": "https://x.com/AIWarper/status/2127539109422076398"
+    }
+   ]
+  }
+ },
+ "board_features": {
+  "count_up": true,
+  "live_pulse": true,
+  "theme_toggle": true,
+  "themes": [
+   "night",
+   "day"
+  ],
+  "grok_ambient": true,
+  "week_month_boards": true,
+  "day_roster_best_total": true,
+  "day_compare_chart": true,
+  "week_strip": true,
+  "no_hits_reasons": true,
+  "marker_class": "xvs-dash-2026",
+  "top10_drafts_v4": true,
+  "trend_keywords": true,
+  "trend_radar": true,
+  "x_keyword_table": true,
+  "experiment": true,
+  "self_quote_badge": true
+ },
+ "operator": {
+  "handle": "@LudovicCreator",
+  "name": "Ludovic (Lumen Velar)",
+  "profile_url": "https://x.com/LudovicCreator"
+ },
+ "ui": {
+  "default_theme": "night"
+ },
+ "day_roster": [
+  {
+   "handle": "@minchoi",
+   "posts": 3,
+   "total_views": 6905870,
+   "best_views": 6888191
+  },
+  {
+   "handle": "@azed_ai",
+   "posts": 8,
+   "total_views": 120084,
+   "best_views": 71348
+  },
+  {
+   "handle": "@techhalla",
+   "posts": 5,
+   "total_views": 38922,
+   "best_views": 14703
+  },
+  {
+   "handle": "@ai_artworkgen",
+   "posts": 1,
+   "total_views": 4059,
+   "best_views": 4059
+  },
+  {
+   "handle": "@EHuanglu",
+   "posts": 1,
+   "total_views": 3291,
+   "best_views": 3291
+  },
+  {
+   "handle": "@maxescu",
+   "posts": 1,
+   "total_views": 2301,
+   "best_views": 2301
+  },
+  {
+   "handle": "@CharaspowerAI",
+   "posts": 4,
+   "total_views": 5390,
+   "best_views": 1608
+  },
+  {
+   "handle": "@Salmaaboukarr",
+   "posts": 1,
+   "total_views": 1225,
+   "best_views": 1225
+  },
+  {
+   "handle": "@AIWarper",
+   "posts": 4,
+   "total_views": 3215,
+   "best_views": 1084
+  },
+  {
+   "handle": "@MayorKingAI",
+   "posts": 1,
+   "total_views": 1080,
+   "best_views": 1080
+  }
+ ],
+ "you_rank": null,
+ "trend_input_only_posts": [],
+ "drafts": [
+  {
+   "draft_en": "3 years of AI VFX.\n\nSame shot. Same idea. Every tool I've used since 2023 🎬\n\nWhich year surprised you most? 👇",
+   "draft_keywords": [
+    "AI VFX",
+    "AI video",
+    "AI filmmaking",
+    "Kling"
+   ],
+   "video_tip": "minchoi's '3.6 years of AI progress' hit 6.89M / 7.8K bookmarks. 15-20s montage of the same shot regenerated year by year (2023 to today) with the year and tool burned in the corner, hard cut on the beat, best version last. Use only your own archive generations.",
+   "best": true
+  },
+  {
+   "draft_en": "[Iconic franchise] but it's 1967 🎞\n\nTechnicolor, practical-looking VFX, era-accurate grain.\n\nPart 2 of the series. Which one next? 👇",
+   "draft_keywords": [
+    "AI filmmaking",
+    "AI VFX",
+    "nostalgia",
+    "Wan"
+   ],
+   "video_tip": "techhalla's 'Batman & Robin but it's 1967' did 14.7K, third day in a row for the format (Power Rangers 1977 23.1K, Mario 1973 58.2K). 12-15s faux period trailer: era title card, 3-4 grainy shots, end on the question. Avoid official logos."
+  },
+  {
+   "draft_en": "Prompt share: Cinematic VFX portrait 💥\n\nPrompt:\nA cinematic close-up of [subject], [VFX element] swirling around them, [lens], [lighting], film grain, anamorphic flare\n\nSwap the brackets and tag me 👇",
+   "draft_keywords": [
+    "prompt share",
+    "free prompt",
+    "AI VFX",
+    "Firefly"
+   ],
+   "video_tip": "azed_ai's fill-in-the-blank 'Prompt share: 3D caricature' got 16.2K / 302 bookmarks. Show 4 variations of the template in quick cuts or a 2x2 grid, then animate the best one for 5s."
+  },
+  {
+   "draft_en": "Everyone thinks this is Seedance.\n\nIt's not. And it cost me less than half 👀\n\nTool + prompt below 👇",
+   "draft_keywords": [
+    "Seedance",
+    "AI video",
+    "Kling",
+    "Dreamina"
+   ],
+   "video_tip": "techhalla's 'people think these are Seedance videos but this model costs less than half' got 5.2K. 6-8s clip with an on-screen 'Seedance?' then a 'Nope' reveal of the real tool and cost per clip. Only claim prices you actually paid."
+  },
+  {
+   "draft_en": "Create your own cinematic VFX shot this way.\n\nI'm sharing every prompt below 👇",
+   "draft_keywords": [
+    "Magnific",
+    "AI VFX",
+    "prompt share",
+    "AI filmmaking"
+   ],
+   "video_tip": "techhalla's 'create your own with magnific this way (sharing all the prompts below)' got 14.0K. 10s result first, then the thread: one step per reply with the exact prompt and tool."
+  }
+ ],
+ "excluded_hits": []
 }
