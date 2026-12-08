@@ -1,689 +1,654 @@
 {
- "title": "Daily X narrative digest - 2026-12-06",
- "date": "2026-12-06",
- "timezone": "Europe/Paris",
- "updated": "2026-12-07T09:17:18+01:00",
- "brand_title": "LudovicCreator X Virality Score",
- "brand_handle": "@LudovicCreator",
- "hits": [
-  {
-   "handle": "@EHuanglu",
-   "name": "el.cine",
-   "url": "https://x.com/EHuanglu/status/2129366841030328730",
-   "status_url": "https://x.com/EHuanglu/status/2129366841030328730",
-   "text": "a new AI video model did this in one shot https://t.co/Uu0jV7LcLh",
-   "original_en": "a new AI video model did this in one shot https://t.co/Uu0jV7LcLh",
-   "views": 2558231,
-   "likes": 11491,
-   "reposts": 882,
-   "bookmarks": 3102,
-   "created_at": "2026-12-06T00:06:31.000Z",
-   "highlight": true,
-   "self_quote": false
-  },
-  {
-   "handle": "@minchoi",
-   "name": "Min Choi",
-   "url": "https://x.com/minchoi/status/2129440088258118035",
-   "status_url": "https://x.com/minchoi/status/2129440088258118035",
-   "text": "What?... when did Grok Imagine video get this insane.\n\nTry this prompt in comment👇 https://t.co/MEz02k8jLU",
-   "original_en": "What?... when did Grok Imagine video get this insane.\n\nTry this prompt in comment👇 https://t.co/MEz02k8jLU",
-   "views": 25876,
-   "likes": 204,
-   "reposts": 15,
-   "bookmarks": 102,
-   "created_at": "2026-12-06T04:57:34.000Z",
-   "highlight": true,
-   "self_quote": false
-  },
-  {
-   "handle": "@minchoi",
-   "name": "Min Choi",
-   "url": "https://x.com/minchoi/status/2129619038321967368",
-   "status_url": "https://x.com/minchoi/status/2129619038321967368",
-   "text": "Anthropic and OpenAI just showed their pretraining loss curves.\n\nBoth have internal models sitting below anything we can use today.\n\nThe models you're using right now are already behind. https://t.co/wEF1GPzEPA",
-   "original_en": "Anthropic and OpenAI just showed their pretraining loss curves.\n\nBoth have internal models sitting below anything we can use today.\n\nThe models you're using right now are already behind. https://t.co/wEF1GPzEPA",
-   "views": 11619,
-   "likes": 51,
-   "reposts": 5,
-   "bookmarks": 8,
-   "created_at": "2026-12-06T16:48:39.000Z",
-   "highlight": true,
-   "self_quote": false
-  },
-  {
-   "handle": "@azed_ai",
-   "name": "Amira Zairi",
-   "url": "https://x.com/azed_ai/status/2129532314514501885",
-   "status_url": "https://x.com/azed_ai/status/2129532314514501885",
-   "text": "Prompt share: Exploding food\n\n💬Prompt:\nExploding [food item] with [filling], broken into two pieces with [filling action]. [outer texture], [internal layers] visible, crumbs or particles suspended mid-air. Clean [background], studio lighting, high-end commercial food https://t.co/frTgQk4fXc",
-   "original_en": "Prompt share: Exploding food\n\n💬Prompt:\nExploding [food item] with [filling], broken into two pieces with [filling action]. [outer texture], [internal layers] visible, crumbs or particles suspended mid-air. Clean [background], studio lighting, high-end commercial food https://t.co/frTgQk4fXc",
-   "views": 9541,
-   "likes": 202,
-   "reposts": 25,
-   "bookmarks": 94,
-   "created_at": "2026-12-06T11:04:03.000Z",
-   "highlight": false,
-   "self_quote": false
-  },
-  {
-   "handle": "@azed_ai",
-   "name": "Amira Zairi",
-   "url": "https://x.com/azed_ai/status/2129616498817949991",
-   "status_url": "https://x.com/azed_ai/status/2129616498817949991",
-   "text": "30-second cinematic wuxia battle made with Seedance 2.5 on @runwayml in 4K\n\nSwordsman's blade transforms through qi energy while fighting a black fog creature\n\nPrompt 👇🏻 https://t.co/oxLL6NhLRb",
-   "original_en": "30-second cinematic wuxia battle made with Seedance 2.5 on @runwayml in 4K\n\nSwordsman's blade transforms through qi energy while fighting a black fog creature\n\nPrompt 👇🏻 https://t.co/oxLL6NhLRb",
-   "views": 8166,
-   "likes": 117,
-   "reposts": 19,
-   "bookmarks": 20,
-   "created_at": "2026-12-06T16:38:34.000Z",
-   "highlight": false,
-   "self_quote": false
-  },
-  {
-   "handle": "@ai_artworkgen",
-   "name": "Marco",
-   "url": "https://x.com/ai_artworkgen/status/2129595725030010989",
-   "status_url": "https://x.com/ai_artworkgen/status/2129595725030010989",
-   "text": "SOTA image models are great. You can achieve great visuals, however, it's all about the direction. I used Seedream 5.5 for these shots.\n\nBreakdown below👇 https://t.co/9WFLbNXShe https://t.co/9eMfIJixY7",
-   "original_en": "SOTA image models are great. You can achieve great visuals, however, it's all about the direction. I used Seedream 5.5 for these shots.\n\nBreakdown below👇 https://t.co/9WFLbNXShe https://t.co/9eMfIJixY7",
-   "views": 6820,
-   "likes": 124,
-   "reposts": 10,
-   "bookmarks": 177,
-   "created_at": "2026-12-06T15:16:01.000Z",
-   "highlight": false,
-   "self_quote": false
-  },
-  {
-   "handle": "@azed_ai",
-   "name": "Amira Zairi",
-   "url": "https://x.com/azed_ai/status/2129486262419820744",
-   "status_url": "https://x.com/azed_ai/status/2129486262419820744",
-   "text": "https://t.co/BE7cis2b20",
-   "original_en": "https://t.co/BE7cis2b20",
-   "views": 6289,
-   "likes": 133,
-   "reposts": 16,
-   "bookmarks": 10,
-   "created_at": "2026-12-06T08:01:03.000Z",
-   "highlight": false,
-   "self_quote": false
-  }
- ],
- "virals": [],
- "outsiders": [
-  {
-   "handle": "@RealMarvelX",
-   "name": "MAIL",
-   "url": "https://x.com/RealMarvelX/status/2129124480827957477",
-   "status_url": "https://x.com/RealMarvelX/status/2129124480827957477",
-   "text": "Google just dropped a design toolkit that could turn your AI agent into a full UI and motion design studio.\n\nif you’re building with Gemini, Antigravity, or Claude Code, these 11 resources are worth saving.\n\nthey cover design systems, frontend skills, animations, accessibility, https://t.co/FtpItqIpZB",
-   "original_en": "Google just dropped a design toolkit that could turn your AI agent into a full UI and motion design studio.\n\nif you’re building with Gemini, Antigravity, or Claude Code, these 11 resources are worth saving.\n\nthey cover design systems, frontend skills, animations, accessibility, https://t.co/FtpItqIpZB",
-   "views": 124490,
-   "likes": 1279,
-   "reposts": 132,
-   "bookmarks": 2944,
-   "created_at": "2026-12-05T08:03:28.000Z",
-   "highlight": true,
-   "self_quote": false
-  },
-  {
-   "handle": "@Sharjeelai_786",
-   "name": "SharjeelAi",
-   "url": "https://x.com/Sharjeelai_786/status/2129237156841357395",
-   "status_url": "https://x.com/Sharjeelai_786/status/2129237156841357395",
-   "text": "Luxury, confidence &amp; cinematic style. \n\nA simple walk transformed into a premium menswear fashion campaign with AI.\n\nRecreated with Kling 4.0 on @WizstarAI\n\nAI filmmaking keeps getting better!\n\nGet started through my exclusive link!\nhttps://t.co/4g3DbBRwLV\n\n#WizstarPartner https://t.co/IHxkSkH8pb",
-   "original_en": "Luxury, confidence &amp; cinematic style. \n\nA simple walk transformed into a premium menswear fashion campaign with AI.\n\nRecreated with Kling 4.0 on @WizstarAI\n\nAI filmmaking keeps getting better!\n\nGet started through my exclusive link!\nhttps://t.co/4g3DbBRwLV\n\n#WizstarPartner https://t.co/IHxkSkH8pb",
-   "views": 11853,
-   "likes": 153,
-   "reposts": 4,
-   "bookmarks": 3,
-   "created_at": "2026-12-05T15:31:12.000Z",
-   "highlight": true,
-   "self_quote": false
-  },
-  {
-   "handle": "@MeenakshiYACS",
-   "name": "Meenakshi Yadav",
-   "url": "https://x.com/MeenakshiYACS/status/2129136323084898567",
-   "status_url": "https://x.com/MeenakshiYACS/status/2129136323084898567",
-   "text": "What if you could turn a reference action scene into your OWN Hollywood-style chase sequence using AI?\n\nWith Seedance 2.5 on @WizstarAI , you can recreate an entire cinematic sequence with your own character while maintaining identity, scene continuity, camera movements and realistic actions.\n\nImagine your character escaping from a police chase, jumping into a car and racing through the city!\n\n1. Upload your character image.\n2. Upload your reference action video.\n3. Select Seedance 2.5.\n4. Paste the prompt below and generate!\n\nCreate this hilarious AI video using Seedance 2.5 on WizstarAI, super AI avatar studio 👇\n\nhttps://t.co/4AqzVtlk3t\n\nPROMPT:\n\nCreate a 15-second cinematic action sequence using the uploaded references.\n\nIDENTITY & REFERENCE LOCK\n- Use Image 1 as the exclusive identity reference for the protagonist.\n- Replace the original actor completely.\n- Maintain the exact face, hairstyle, body proportions and outfit in every frame.\n- Use Video 1 as the reference for storyline, shot order, camera angles, movements, transitions and editing rhythm.\n\n15-SECOND SCENE BREAKDOWN\n\n0–0.8s: Extreme close-up of a gloved hand pressing a detonator button.\n\n0.8–2.2s: Tactical police officers rush through a building entrance as an explosion erupts.\n\n2.2–4.2s: Police advance through a smoky corridor with intense cinematic action.\n\n4.2–5.8s: The protagonist urgently presses an elevator button as the doors begin closing.\n\n5.8–7.8s: The same protagonist runs toward a car, opens the driver's door and gets inside.\n\n7.8–11.2s: The protagonist starts the car, accelerates and drives toward the parking exit.\n\n11.2–14s: Police officers individually board their camouflage vehicle, start it and drive away.\n\n14–15s: Final highway chase showing the protagonist's car speeding ahead with the police vehicle pursuing behind.\n\nREALISM & CONTINUITY\n- Maintain identical protagonist identity throughout.\n- Use realistic physical interactions with doors, vehicles and objects.\n- No clipping, teleportation, morphing or character duplication.\n- Keep police uniforms and vehicle camouflage consistent.\n- Change vehicle body colours for visual differentiation.\n- Preserve the original camera angles, transitions and action timing.\n- Do not skip the elevator, car escape or final highway pursuit.\n\nYour challenge: Create this sequence with your own character and see how cinematic AI video generation can get!\n\nTry Seedance 2.5 on Wizstar.\n\n#WizstarAI #Seedance25 #AIVideo #WizstarPartner #AI",
-   "original_en": "What if you could turn a reference action scene into your OWN Hollywood-style chase sequence using AI?\n\nWith Seedance 2.5 on @WizstarAI , you can recreate an entire cinematic sequence with your own character while maintaining identity, scene continuity, camera movements and realistic actions.\n\nImagine your character escaping from a police chase, jumping into a car and racing through the city!\n\n1. Upload your character image.\n2. Upload your reference action video.\n3. Select Seedance 2.5.\n4. Paste the prompt below and generate!\n\nCreate this hilarious AI video using Seedance 2.5 on WizstarAI, super AI avatar studio 👇\n\nhttps://t.co/4AqzVtlk3t\n\nPROMPT:\n\nCreate a 15-second cinematic action sequence using the uploaded references.\n\nIDENTITY & REFERENCE LOCK\n- Use Image 1 as the exclusive identity reference for the protagonist.\n- Replace the original actor completely.\n- Maintain the exact face, hairstyle, body proportions and outfit in every frame.\n- Use Video 1 as the reference for storyline, shot order, camera angles, movements, transitions and editing rhythm.\n\n15-SECOND SCENE BREAKDOWN\n\n0–0.8s: Extreme close-up of a gloved hand pressing a detonator button.\n\n0.8–2.2s: Tactical police officers rush through a building entrance as an explosion erupts.\n\n2.2–4.2s: Police advance through a smoky corridor with intense cinematic action.\n\n4.2–5.8s: The protagonist urgently presses an elevator button as the doors begin closing.\n\n5.8–7.8s: The same protagonist runs toward a car, opens the driver's door and gets inside.\n\n7.8–11.2s: The protagonist starts the car, accelerates and drives toward the parking exit.\n\n11.2–14s: Police officers individually board their camouflage vehicle, start it and drive away.\n\n14–15s: Final highway chase showing the protagonist's car speeding ahead with the police vehicle pursuing behind.\n\nREALISM & CONTINUITY\n- Maintain identical protagonist identity throughout.\n- Use realistic physical interactions with doors, vehicles and objects.\n- No clipping, teleportation, morphing or character duplication.\n- Keep police uniforms and vehicle camouflage consistent.\n- Change vehicle body colours for visual differentiation.\n- Preserve the original camera angles, transitions and action timing.\n- Do not skip the elevator, car escape or final highway pursuit.\n\nYour challenge: Create this sequence with your own character and see how cinematic AI video generation can get!\n\nTry Seedance 2.5 on Wizstar.\n\n#WizstarAI #Seedance25 #AIVideo #WizstarPartner #AI",
-   "views": 3164,
-   "likes": 78,
-   "reposts": 6,
-   "bookmarks": 5,
-   "created_at": "2026-12-05T08:50:31.000Z",
-   "highlight": false,
-   "self_quote": false
-  },
-  {
-   "handle": "@youngjazzeth",
-   "name": "jazz",
-   "url": "https://x.com/youngjazzeth/status/2129130380615889084",
-   "status_url": "https://x.com/youngjazzeth/status/2129130380615889084",
-   "text": "ai video btw https://t.co/HmyGp6WHP0 https://t.co/S3IypxswEY",
-   "original_en": "ai video btw https://t.co/HmyGp6WHP0 https://t.co/S3IypxswEY",
-   "views": 3059,
-   "likes": 74,
-   "reposts": 11,
-   "bookmarks": 2,
-   "created_at": "2026-12-05T08:26:54.000Z",
-   "highlight": false,
-   "self_quote": false
-  },
-  {
-   "handle": "@iamzvai",
-   "name": "iamzv",
-   "url": "https://x.com/iamzvai/status/2129123625026330962",
-   "status_url": "https://x.com/iamzvai/status/2129123625026330962",
-   "text": "Eastern Sword Cultivator vs. Mecha-Fist Brawler🗡️👊\n\nImage: Midjourney 8.2            \n\nVideo: Seedance 2.5 1080p            \n\nPrompt:[Global Visual Tone, Full 10-Image Precision Anchoring × Dynamic Cinematography × Gothic Cathedral Thunderstorm Stained-Glass Aerodynamics &amp; Zero https://t.co/Zgy0KS15qv",
-   "original_en": "Eastern Sword Cultivator vs. Mecha-Fist Brawler🗡️👊\n\nImage: Midjourney 8.2            \n\nVideo: Seedance 2.5 1080p            \n\nPrompt:[Global Visual Tone, Full 10-Image Precision Anchoring × Dynamic Cinematography × Gothic Cathedral Thunderstorm Stained-Glass Aerodynamics &amp; Zero https://t.co/Zgy0KS15qv",
-   "views": 2274,
-   "likes": 28,
-   "reposts": 2,
-   "bookmarks": 15,
-   "created_at": "2026-12-05T08:00:04.000Z",
-   "highlight": false,
-   "self_quote": false
-  },
-  {
-   "handle": "@gaze_observer",
-   "name": "The Cloaked Gaze 👀",
-   "url": "https://x.com/gaze_observer/status/2129124287986704479",
-   "status_url": "https://x.com/gaze_observer/status/2129124287986704479",
-   "text": "Qualcomm Eyes Growth Beyond Smartphones: Rajen Vagadia Says Diversification into Automotive, IoT, Computing and Data Centres Is Cushioning Smartphone Chip Demand Fallout, with India's AI Video Analytics Market a Key Opportunity\n\nCore Theme \nQualcomm is using its five-year https://t.co/xQiaHWr6ef",
-   "original_en": "Qualcomm Eyes Growth Beyond Smartphones: Rajen Vagadia Says Diversification into Automotive, IoT, Computing and Data Centres Is Cushioning Smartphone Chip Demand Fallout, with India's AI Video Analytics Market a Key Opportunity\n\nCore Theme \nQualcomm is using its five-year https://t.co/xQiaHWr6ef",
-   "views": 2190,
-   "likes": 9,
-   "reposts": 0,
-   "bookmarks": 1,
-   "created_at": "2026-12-05T08:02:42.000Z",
-   "highlight": false,
-   "self_quote": false
-  },
-  {
-   "handle": "@Aiminithoughts",
-   "name": "Ai Mini Thoughts Creator",
-   "url": "https://x.com/Aiminithoughts/status/2129528085158474035",
-   "status_url": "https://x.com/Aiminithoughts/status/2129528085158474035",
-   "text": "This AI video is an Absolute Masterpiece.\n\n(Created with Grok Imagine 4.7)\n\nFight Against Evil Clone https://t.co/QhNiVQIWxS",
-   "original_en": "This AI video is an Absolute Masterpiece.\n\n(Created with Grok Imagine 4.7)\n\nFight Against Evil Clone https://t.co/QhNiVQIWxS",
-   "views": 1995,
-   "likes": 96,
-   "reposts": 41,
-   "bookmarks": 9,
-   "created_at": "2026-12-06T10:47:14.000Z",
-   "highlight": false,
-   "self_quote": false
-  },
-  {
-   "handle": "@haroontechx",
-   "name": "Haroon",
-   "url": "https://x.com/haroontechx/status/2129123933676765654",
-   "status_url": "https://x.com/haroontechx/status/2129123933676765654",
-   "text": "A peaceful moment turns into an extraordinary battle! When a terrifying monster attacks, an ordinary woman transforms into a powerful superhero.\nImagination meets cinematic action!\n\nMade with seedance 2.5\n\nprompt:\nCreate a cinematic, ultra-realistic 12-second sci-fi action movie https://t.co/9vfsVbsLwG",
-   "original_en": "A peaceful moment turns into an extraordinary battle! When a terrifying monster attacks, an ordinary woman transforms into a powerful superhero.\nImagination meets cinematic action!\n\nMade with seedance 2.5\n\nprompt:\nCreate a cinematic, ultra-realistic 12-second sci-fi action movie https://t.co/9vfsVbsLwG",
-   "views": 1303,
-   "likes": 60,
-   "reposts": 2,
-   "bookmarks": 0,
-   "created_at": "2026-12-05T08:01:17.000Z",
-   "highlight": false,
-   "self_quote": false
-  },
-  {
-   "handle": "@Aiminithoughts",
-   "name": "Ai Mini Thoughts Creator",
-   "url": "https://x.com/Aiminithoughts/status/2129573233192251847",
-   "status_url": "https://x.com/Aiminithoughts/status/2129573233192251847",
-   "text": "This AI video is an Absolute Masterpiece.\n\nCreated with Grok Imagine 4.7 https://t.co/PZmgvTUF7C",
-   "original_en": "This AI video is an Absolute Masterpiece.\n\nCreated with Grok Imagine 4.7 https://t.co/PZmgvTUF7C",
-   "views": 1044,
-   "likes": 77,
-   "reposts": 33,
-   "bookmarks": 5,
-   "created_at": "2026-12-06T13:46:39.000Z",
-   "highlight": false,
-   "self_quote": false
-  },
-  {
-   "handle": "@Maer4real",
-   "name": "Maer",
-   "url": "https://x.com/Maer4real/status/2129133042413232146",
-   "status_url": "https://x.com/Maer4real/status/2129133042413232146",
-   "text": "I asked Grok to write and co-produce this heart-breaking song. It’s  2 minutes and 55 seconds long. The entire song was written and produced using Grok Imagine. \n\nSong Title: Final Act Of Love\nLyrist : Grok \nProducers : Maer and Grok  \nMy Grok Bot PA completed the final parts such as adding the music to the visuals. \n\nI didn’t have much patience to perfect the lip sync, however I think the overall production turned out pretty good.\n\nPlease let me know what you think.",
-   "original_en": "I asked Grok to write and co-produce this heart-breaking song. It’s  2 minutes and 55 seconds long. The entire song was written and produced using Grok Imagine. \n\nSong Title: Final Act Of Love\nLyrist : Grok \nProducers : Maer and Grok  \nMy Grok Bot PA completed the final parts such as adding the music to the visuals. \n\nI didn’t have much patience to perfect the lip sync, however I think the overall production turned out pretty good.\n\nPlease let me know what you think.",
-   "views": 1025,
-   "likes": 49,
-   "reposts": 9,
-   "bookmarks": 5,
-   "created_at": "2026-12-05T08:37:29.000Z",
-   "highlight": false,
-   "self_quote": false
-  },
-  {
-   "handle": "@_F62X_",
-   "name": "𝔽𝟞𝟚𝕏",
-   "url": "https://x.com/_F62X_/status/2129136954415403323",
-   "status_url": "https://x.com/_F62X_/status/2129136954415403323",
-   "text": "#Art #KI #DigitalArt\n[CHIRPBIRDICON] Just to share with you ... made with MAI Image / Grok Imagine 😉 https://t.co/nsOZPfrEhW",
-   "original_en": "#Art #KI #DigitalArt\n[CHIRPBIRDICON] Just to share with you ... made with MAI Image / Grok Imagine 😉 https://t.co/nsOZPfrEhW",
-   "views": 587,
-   "likes": 30,
-   "reposts": 4,
-   "bookmarks": 0,
-   "created_at": "2026-12-05T08:53:02.000Z",
-   "highlight": false,
-   "self_quote": false
-  },
-  {
-   "handle": "@FutureVibesAi",
-   "name": "Future Vibes AI - Testing & Educating",
-   "url": "https://x.com/FutureVibesAi/status/2129634694094577842",
-   "status_url": "https://x.com/FutureVibesAi/status/2129634694094577842",
-   "text": "I stopped using Grok Imagine a while ago, but today I thought, why not give it another try? So I experimented with it again, and here's what I created.\n\nHonestly, after working with Seedance 2.5 and MAGI-2, I feel like my expectations from AI video generation have completely https://t.co/qtFJXKwdwW",
-   "original_en": "I stopped using Grok Imagine a while ago, but today I thought, why not give it another try? So I experimented with it again, and here's what I created.\n\nHonestly, after working with Seedance 2.5 and MAGI-2, I feel like my expectations from AI video generation have completely https://t.co/qtFJXKwdwW",
-   "views": 575,
-   "likes": 11,
-   "reposts": 2,
-   "bookmarks": 1,
-   "created_at": "2026-12-06T17:50:52.000Z",
-   "highlight": false,
-   "self_quote": false
-  }
- ],
- "patterns": [
-  "One-shot model demos explode: EHuanglu 'a new AI video model did this in one shot' 2.56M views / 11.5K likes / 3.1K bookmarks, by far the biggest board hit in weeks. Minimal caption, the clip does all the work.",
-  "Grok Imagine + 'prompt in comments': minchoi 'when did Grok Imagine video get this insane. Try this prompt in comment' 25.9K / 102 bookmarks. Outsiders echo it (several Grok Imagine 4.7 clips in the 48h sample).",
-  "Fill-in-the-blank prompt shares keep saving: azed_ai 'Prompt share: Exploding food' 9.5K / 94 bookmarks; azed_ai 30-second Seedance 2.5 wuxia battle in 4K 8.2K.",
-  "Direction over model: ai_artworkgen 'it's all about the direction' Seedream 5.5 breakdown 6.8K / 177 bookmarks, the best save rate of the day. minchoi pretraining-curves take 11.6K (AI news, not visual).",
-  "Quiet Sunday: maxescu 4.8K (Higgsfield LA night with Ed Catmull), AIWarper 3.6K, CharaspowerAI 2.7K (Kling 4.0 French dialogue test), MayorKingAI 1.4K, CoffeeVectors 0.7K, Salmaaboukarr no originals."
- ],
- "no_hits": [
-  {
-   "handle": "@techhalla",
-   "reason": "No original posts found on 2026-12-06.",
-   "max_views": 0
-  },
-  {
-   "handle": "@maxescu",
-   "reason": "No original on 2026-12-06 reached 5,000 views; highest observed was 4,784 views.",
-   "max_views": 4784
-  },
-  {
-   "handle": "@CharaspowerAI",
-   "reason": "No original on 2026-12-06 reached 5,000 views; highest observed was 2,692 views.",
-   "max_views": 2692
-  },
-  {
-   "handle": "@MayorKingAI",
-   "reason": "No original on 2026-12-06 reached 5,000 views; highest observed was 1,381 views.",
-   "max_views": 1381
-  },
-  {
-   "handle": "@CoffeeVectors",
-   "reason": "No original on 2026-12-06 reached 5,000 views; highest observed was 743 views.",
-   "max_views": 743
-  },
-  {
-   "handle": "@Salmaaboukarr",
-   "reason": "No original posts found on 2026-12-06.",
-   "max_views": 0
-  },
-  {
-   "handle": "@AIWarper",
-   "reason": "No original on 2026-12-06 reached 5,000 views; highest observed was 3,551 views.",
-   "max_views": 3551
-  }
- ],
- "virals_narrative": "06.12 (Sunday): 7 hits >=5k (3 stars). EHuanglu's one-shot AI video clip goes mega-viral (2.56M views). minchoi's Grok Imagine prompt-in-comments post is #2 (25.9K). azed_ai keeps the prompt-share lane (Exploding food 9.5K, Seedance 2.5 wuxia 8.2K) and ai_artworkgen's 'direction > model' Seedream breakdown gets the best save rate (177 bookmarks on 6.8K).",
- "narrative_synthesis": "06.12 (Sunday): 7 hits >=5k (3 stars). EHuanglu's one-shot AI video clip goes mega-viral (2.56M views). minchoi's Grok Imagine prompt-in-comments post is #2 (25.9K). azed_ai keeps the prompt-share lane (Exploding food 9.5K, Seedance 2.5 wuxia 8.2K) and ai_artworkgen's 'direction > model' Seedream breakdown gets the best save rate (177 bookmarks on 6.8K).",
- "virals_window": "last ~48h",
- "virals_target": 20,
- "hits_count": 7,
- "outsiders_count": 12,
- "previous_day": "2026-12-05",
- "leaderboards": {
-  "as_of": "2026-12-05",
-  "tracking_start": "2026-09-13",
-  "days_included": [
-   "2026-11-29",
-   "2026-11-30",
-   "2026-12-01",
-   "2026-12-02",
-   "2026-12-03",
-   "2026-12-04",
-   "2026-12-05"
-  ],
-  "month_days_included": [
-   "2026-12-01",
-   "2026-12-02",
-   "2026-12-05"
-  ],
-  "week": {
-   "label": "Rolling week · Nov 29–Dec 5",
-   "range": [
-    "2026-11-29",
-    "2026-12-05"
-   ],
-   "entries": [
+  "title": "Daily X narrative digest - 2026-12-07",
+  "date": "2026-12-07",
+  "timezone": "Europe/Paris",
+  "updated": "2026-12-08T09:23:08+01:00",
+  "brand_title": "LudovicCreator X Virality Score",
+  "brand_handle": "@LudovicCreator",
+  "hits": [
     {
-     "handle": "@minchoi",
-     "name": "Min Choi",
-     "hits": 12,
-     "days": 3,
-     "views": 258834,
-     "best": 87904,
-     "best_url": "https://x.com/minchoi/status/2127976469821579632"
+      "handle": "@CharaspowerAI",
+      "name": "Pierrick Chevallier | IA",
+      "url": "https://x.com/CharaspowerAI/status/2130009043989397699",
+      "status_url": "https://x.com/CharaspowerAI/status/2130009043989397699",
+      "text": "Alibaba's new AI video model can generate 45-second cinematic sequences. 🤯\n\nIt's called HappyWan, and you know me… I had to put it through a serious action and VFX stress test.\nComplex fight choreography.\nExtreme slow motion and speed ramps.\nDynamic camera movements.\nMassive https://t.co/5xQEdvqmxU",
+      "original_en": "Alibaba's new AI video model can generate 45-second cinematic sequences. 🤯\n\nIt's called HappyWan, and you know me… I had to put it through a serious action and VFX stress test.\nComplex fight choreography.\nExtreme slow motion and speed ramps.\nDynamic camera movements.\nMassive https://t.co/5xQEdvqmxU",
+      "views": 78927,
+      "likes": 379,
+      "reposts": 24,
+      "bookmarks": 81,
+      "created_at": "2026-12-07T18:38:24.000Z",
+      "highlight": true,
+      "self_quote": false
     },
     {
-     "handle": "@EHuanglu",
-     "name": "el.cine",
-     "hits": 2,
-     "days": 2,
-     "views": 158225,
-     "best": 150939,
-     "best_url": "https://x.com/EHuanglu/status/2127659945281851774"
+      "handle": "@minchoi",
+      "name": "Min Choi",
+      "url": "https://x.com/minchoi/status/2129976542751260988",
+      "status_url": "https://x.com/minchoi/status/2129976542751260988",
+      "text": "AI video models just got 8x fewer steps.\n\nNVIDIA just open-sourced AnyFlow 2.0.\n\nIt turns giant video models (up to 33B) into 4-step generators instead of 32. Picture and sound together.\n\nNo training data needed 🤯 https://t.co/t9lCDFBs5K",
+      "original_en": "AI video models just got 8x fewer steps.\n\nNVIDIA just open-sourced AnyFlow 2.0.\n\nIt turns giant video models (up to 33B) into 4-step generators instead of 32. Picture and sound together.\n\nNo training data needed 🤯 https://t.co/t9lCDFBs5K",
+      "views": 69930,
+      "likes": 1063,
+      "reposts": 81,
+      "bookmarks": 1068,
+      "created_at": "2026-12-07T16:29:15.000Z",
+      "highlight": true,
+      "self_quote": false
     },
     {
-     "handle": "@CoffeeVectors",
-     "name": "CoffeeVectors",
-     "hits": 1,
-     "days": 1,
-     "views": 130764,
-     "best": 130764,
-     "best_url": "https://x.com/CoffeeVectors/status/2127938746226245888"
+      "handle": "@EHuanglu",
+      "name": "el.cine",
+      "url": "https://x.com/EHuanglu/status/2130028167276712142",
+      "status_url": "https://x.com/EHuanglu/status/2130028167276712142",
+      "text": "happywan made this 45s Jackie Chen movie clip in one shot.. its on Higgsfield rn https://t.co/qGMbi6tgqp",
+      "original_en": "happywan made this 45s Jackie Chen movie clip in one shot.. its on Higgsfield rn https://t.co/qGMbi6tgqp",
+      "views": 47743,
+      "likes": 504,
+      "reposts": 230,
+      "bookmarks": 160,
+      "created_at": "2026-12-07T19:54:23.000Z",
+      "highlight": true,
+      "self_quote": false
     },
     {
-     "handle": "@techhalla",
-     "name": "TechHalla",
-     "hits": 4,
-     "days": 3,
-     "views": 99136,
-     "best": 58216,
-     "best_url": "https://x.com/techhalla/status/2127749772501012594"
+      "handle": "@techhalla",
+      "name": "TechHalla",
+      "url": "https://x.com/techhalla/status/2129712697956773996",
+      "status_url": "https://x.com/techhalla/status/2129712697956773996",
+      "text": "it used to take me days to create an AI video like this.\n\nnow it barely takes me a couple of hours, thanks to these 18 tricks tested on Magnific 👇 https://t.co/8YZxbbMBzK",
+      "original_en": "it used to take me days to create an AI video like this.\n\nnow it barely takes me a couple of hours, thanks to these 18 tricks tested on Magnific 👇 https://t.co/8YZxbbMBzK",
+      "views": 26600,
+      "likes": 256,
+      "reposts": 19,
+      "bookmarks": 239,
+      "created_at": "2026-12-06T23:00:49.000Z",
+      "highlight": true,
+      "self_quote": false
     },
     {
-     "handle": "@azed_ai",
-     "name": "Amira Zairi",
-     "hits": 7,
-     "days": 3,
-     "views": 62434,
-     "best": 19031,
-     "best_url": "https://x.com/azed_ai/status/2129168417769111769"
+      "handle": "@techhalla",
+      "name": "TechHalla",
+      "url": "https://x.com/techhalla/status/2129899661360066577",
+      "status_url": "https://x.com/techhalla/status/2129899661360066577",
+      "text": "The Witcher but it's 1975 🐺 https://t.co/XNuQJFPirM",
+      "original_en": "The Witcher but it's 1975 🐺 https://t.co/XNuQJFPirM",
+      "views": 17656,
+      "likes": 593,
+      "reposts": 87,
+      "bookmarks": 109,
+      "created_at": "2026-12-07T11:23:45.000Z",
+      "highlight": true,
+      "self_quote": false
     },
     {
-     "handle": "@maxescu",
-     "name": "Alex Patrascu",
-     "hits": 2,
-     "days": 2,
-     "views": 51358,
-     "best": 32379,
-     "best_url": "https://x.com/maxescu/status/2127753960668750068"
+      "handle": "@techhalla",
+      "name": "TechHalla",
+      "url": "https://x.com/techhalla/status/2129766699646001252",
+      "status_url": "https://x.com/techhalla/status/2129766699646001252",
+      "text": "free tips to cut your Seedance credit usage in half https://t.co/drMsd1Df4L https://t.co/ZrMim2yKAT",
+      "original_en": "free tips to cut your Seedance credit usage in half https://t.co/drMsd1Df4L https://t.co/ZrMim2yKAT",
+      "views": 16964,
+      "likes": 301,
+      "reposts": 19,
+      "bookmarks": 483,
+      "created_at": "2026-12-07T02:35:25.000Z",
+      "highlight": true,
+      "self_quote": true
     },
     {
-     "handle": "@AIWarper",
-     "name": "A.I.Warper",
-     "hits": 2,
-     "days": 2,
-     "views": 17076,
-     "best": 10865,
-     "best_url": "https://x.com/AIWarper/status/2127539109422076398"
+      "handle": "@azed_ai",
+      "name": "Amira Zairi",
+      "url": "https://x.com/azed_ai/status/2130022490722414927",
+      "status_url": "https://x.com/azed_ai/status/2130022490722414927",
+      "text": "I've been testing @HappyWanAI, and here are my result\n\nAlibaba's new AI video model can generate up to 45 seconds of multi-shot video in 1080p in a single pass and supports up to 70 image, video and audio references\n\nIt also offers precise timestamp-based editing, multi-character https://t.co/2HkSFuF6ad",
+      "original_en": "I've been testing @HappyWanAI, and here are my result\n\nAlibaba's new AI video model can generate up to 45 seconds of multi-shot video in 1080p in a single pass and supports up to 70 image, video and audio references\n\nIt also offers precise timestamp-based editing, multi-character https://t.co/2HkSFuF6ad",
+      "views": 15945,
+      "likes": 237,
+      "reposts": 33,
+      "bookmarks": 119,
+      "created_at": "2026-12-07T19:31:50.000Z",
+      "highlight": true,
+      "self_quote": false
     },
     {
-     "handle": "@MayorKingAI",
-     "name": "MayorkingAI",
-     "hits": 1,
-     "days": 1,
-     "views": 9451,
-     "best": 9451,
-     "best_url": "https://x.com/MayorKingAI/status/2129246444771270908"
+      "handle": "@Salmaaboukarr",
+      "name": "Salma",
+      "url": "https://x.com/Salmaaboukarr/status/2130023370829758856",
+      "status_url": "https://x.com/Salmaaboukarr/status/2130023370829758856",
+      "text": "guys how are we tackling congnative load when managing Ai agents?",
+      "original_en": "guys how are we tackling congnative load when managing Ai agents?",
+      "views": 11345,
+      "likes": 74,
+      "reposts": 1,
+      "bookmarks": 23,
+      "created_at": "2026-12-07T19:35:20.000Z",
+      "highlight": true,
+      "self_quote": false
     },
     {
-     "handle": "@Salmaaboukarr",
-     "name": "Salma",
-     "hits": 1,
-     "days": 1,
-     "views": 5535,
-     "best": 5535,
-     "best_url": "https://x.com/Salmaaboukarr/status/2129228726739337466"
+      "handle": "@azed_ai",
+      "name": "Amira Zairi",
+      "url": "https://x.com/azed_ai/status/2129996120831267291",
+      "status_url": "https://x.com/azed_ai/status/2129996120831267291",
+      "text": "Why pay 3x more for AI video?\n\nHappyWan is now live on @TopviewAIhq, delivering Seedance 2.5-level quality at Wan 3.0 pricing\n\nWe're talking $1.20 for a 30-second 720p video, up to 45 seconds per generation, and 70 reference inputs for greater creative control\n\nLook what it can https://t.co/qUUxwiANFg https://t.co/uOHucfsYEq",
+      "original_en": "Why pay 3x more for AI video?\n\nHappyWan is now live on @TopviewAIhq, delivering Seedance 2.5-level quality at Wan 3.0 pricing\n\nWe're talking $1.20 for a 30-second 720p video, up to 45 seconds per generation, and 70 reference inputs for greater creative control\n\nLook what it can https://t.co/qUUxwiANFg https://t.co/uOHucfsYEq",
+      "views": 10338,
+      "likes": 110,
+      "reposts": 20,
+      "bookmarks": 14,
+      "created_at": "2026-12-07T17:47:03.000Z",
+      "highlight": true,
+      "self_quote": false
+    },
+    {
+      "handle": "@AIWarper",
+      "name": "A.I.Warper",
+      "url": "https://x.com/AIWarper/status/2130067179727213019",
+      "status_url": "https://x.com/AIWarper/status/2130067179727213019",
+      "text": "VFX test on HappyWan\n\nTop source\nBottom output\n\nInteresting... https://t.co/HE6UoMaorO",
+      "original_en": "VFX test on HappyWan\n\nTop source\nBottom output\n\nInteresting... https://t.co/HE6UoMaorO",
+      "views": 7716,
+      "likes": 128,
+      "reposts": 6,
+      "bookmarks": 46,
+      "created_at": "2026-12-07T22:29:25.000Z",
+      "highlight": false,
+      "self_quote": false
+    },
+    {
+      "handle": "@AIWarper",
+      "name": "A.I.Warper",
+      "url": "https://x.com/AIWarper/status/2129962814240616867",
+      "status_url": "https://x.com/AIWarper/status/2129962814240616867",
+      "text": "Interesting \n\nOpen source Vidu https://t.co/FGMbiu2vYj",
+      "original_en": "Interesting \n\nOpen source Vidu https://t.co/FGMbiu2vYj",
+      "views": 6087,
+      "likes": 63,
+      "reposts": 1,
+      "bookmarks": 63,
+      "created_at": "2026-12-07T15:34:42.000Z",
+      "highlight": false,
+      "self_quote": false
     }
-   ]
-  },
-  "month": {
-   "label": "December 2026 · from Dec 1",
-   "range": [
-    "2026-12-01",
-    "2026-12-05"
-   ],
-   "entries": [
-    {
-     "handle": "@minchoi",
-     "name": "Min Choi",
-     "hits": 12,
-     "days": 3,
-     "views": 258834,
-     "best": 87904,
-     "best_url": "https://x.com/minchoi/status/2127976469821579632"
-    },
-    {
-     "handle": "@EHuanglu",
-     "name": "el.cine",
-     "hits": 2,
-     "days": 2,
-     "views": 158225,
-     "best": 150939,
-     "best_url": "https://x.com/EHuanglu/status/2127659945281851774"
-    },
-    {
-     "handle": "@CoffeeVectors",
-     "name": "CoffeeVectors",
-     "hits": 1,
-     "days": 1,
-     "views": 130764,
-     "best": 130764,
-     "best_url": "https://x.com/CoffeeVectors/status/2127938746226245888"
-    },
-    {
-     "handle": "@techhalla",
-     "name": "TechHalla",
-     "hits": 4,
-     "days": 3,
-     "views": 99136,
-     "best": 58216,
-     "best_url": "https://x.com/techhalla/status/2127749772501012594"
-    },
-    {
-     "handle": "@azed_ai",
-     "name": "Amira Zairi",
-     "hits": 7,
-     "days": 3,
-     "views": 62434,
-     "best": 19031,
-     "best_url": "https://x.com/azed_ai/status/2129168417769111769"
-    },
-    {
-     "handle": "@maxescu",
-     "name": "Alex Patrascu",
-     "hits": 2,
-     "days": 2,
-     "views": 51358,
-     "best": 32379,
-     "best_url": "https://x.com/maxescu/status/2127753960668750068"
-    },
-    {
-     "handle": "@AIWarper",
-     "name": "A.I.Warper",
-     "hits": 2,
-     "days": 2,
-     "views": 17076,
-     "best": 10865,
-     "best_url": "https://x.com/AIWarper/status/2127539109422076398"
-    },
-    {
-     "handle": "@MayorKingAI",
-     "name": "MayorkingAI",
-     "hits": 1,
-     "days": 1,
-     "views": 9451,
-     "best": 9451,
-     "best_url": "https://x.com/MayorKingAI/status/2129246444771270908"
-    },
-    {
-     "handle": "@Salmaaboukarr",
-     "name": "Salma",
-     "hits": 1,
-     "days": 1,
-     "views": 5535,
-     "best": 5535,
-     "best_url": "https://x.com/Salmaaboukarr/status/2129228726739337466"
-    }
-   ]
-  }
- },
- "board_features": {
-  "count_up": true,
-  "live_pulse": true,
-  "theme_toggle": true,
-  "themes": [
-   "night",
-   "day"
   ],
-  "grok_ambient": true,
-  "week_month_boards": true,
-  "day_roster_best_total": true,
-  "day_compare_chart": true,
-  "week_strip": true,
-  "no_hits_reasons": true,
-  "marker_class": "xvs-dash-2026",
-  "top10_drafts_v4": true,
-  "trend_keywords": true,
-  "trend_radar": true,
-  "x_keyword_table": true,
-  "experiment": true,
-  "self_quote_badge": true
- },
- "operator": {
-  "handle": "@LudovicCreator",
-  "name": "Ludovic (Lumen Velar)",
-  "profile_url": "https://x.com/LudovicCreator"
- },
- "ui": {
-  "default_theme": "night"
- },
- "day_roster": [
-  {
-   "handle": "@EHuanglu",
-   "posts": 1,
-   "total_views": 2558231,
-   "best_views": 2558231
+  "virals": [],
+  "outsiders": [
+    {
+      "handle": "@XFreeze",
+      "name": "X Freeze",
+      "url": "https://x.com/XFreeze/status/2130208973458665604",
+      "status_url": "https://x.com/XFreeze/status/2130208973458665604",
+      "text": "Grok Imagine is still the #1 most-used video generation model on Vercel’s SI Gateway, with nearly 1 in every 5 videos generated using Grok’s video models\n\nOn December 7:\n\n• Grok Imagine — 16.1% market share, ranked #1\n• Grok Imagine Video 1.5 Lite — 3.6% market share\n• Combined share — 19.7%\n\nWhat makes this leaderboard particularly interesting is that it measures actual usage rather than benchmark performance\n\nIt shows which models people are actually choosing to use",
+      "original_en": "Grok Imagine is still the #1 most-used video generation model on Vercel’s SI Gateway, with nearly 1 in every 5 videos generated using Grok’s video models\n\nOn December 7:\n\n• Grok Imagine — 16.1% market share, ranked #1\n• Grok Imagine Video 1.5 Lite — 3.6% market share\n• Combined share — 19.7%\n\nWhat makes this leaderboard particularly interesting is that it measures actual usage rather than benchmark performance\n\nIt shows which models people are actually choosing to use",
+      "views": 2660,
+      "likes": 30,
+      "reposts": 3,
+      "bookmarks": 6,
+      "created_at": "2026-12-08T07:52:51.000Z",
+      "highlight": false,
+      "self_quote": false
+    },
+    {
+      "handle": "@Damn_coder",
+      "name": "D-Coder",
+      "url": "https://x.com/Damn_coder/status/2130206801606127707",
+      "status_url": "https://x.com/Damn_coder/status/2130206801606127707",
+      "text": "A new challenger has entered the AI video generation race. \n\nMeet MAGI-2 by @magiai_hq, Sand AI's next-generation video generation model.\n\nBuilt to challenge Seedance 2.5 in video quality, storytelling, and controllability, MAGI-2 brings frontier-level AI video generation at just 1/10 the listed price of SD 2.5.\n\nHere's what makes it worth watching.\n#SandstormStrike #SandAI #MAGI2",
+      "original_en": "A new challenger has entered the AI video generation race. \n\nMeet MAGI-2 by @magiai_hq, Sand AI's next-generation video generation model.\n\nBuilt to challenge Seedance 2.5 in video quality, storytelling, and controllability, MAGI-2 brings frontier-level AI video generation at just 1/10 the listed price of SD 2.5.\n\nHere's what makes it worth watching.\n#SandstormStrike #SandAI #MAGI2",
+      "views": 1149,
+      "likes": 6,
+      "reposts": 2,
+      "bookmarks": 4,
+      "created_at": "2026-12-08T07:44:13.000Z",
+      "highlight": false,
+      "self_quote": false
+    },
+    {
+      "handle": "@theSosiKevin",
+      "name": "KruelVerse",
+      "url": "https://x.com/theSosiKevin/status/2130209515853185215",
+      "status_url": "https://x.com/theSosiKevin/status/2130209515853185215",
+      "text": "The Creator.\n\nHiggsfield Happy Wan https://t.co/pzEo1RZUVi",
+      "original_en": "The Creator.\n\nHiggsfield Happy Wan https://t.co/pzEo1RZUVi",
+      "views": 891,
+      "likes": 4,
+      "reposts": 1,
+      "bookmarks": 0,
+      "created_at": "2026-12-08T07:55:00.000Z",
+      "highlight": false,
+      "self_quote": false
+    },
+    {
+      "handle": "@MayorKingAI",
+      "name": "MayorkingAI",
+      "url": "https://x.com/MayorKingAI/status/2130206681225392351",
+      "status_url": "https://x.com/MayorKingAI/status/2130206681225392351",
+      "text": "A 30-second AI video for $1.20?\n\nThat’s a third of what Seedance 2.5 costs at 720p.\n\nHappyWan is now live on @TopviewAIhq, with clips up to 45 seconds in a single generation and support for up to 70 references.\n\nThe price caught my eye. The footage is what sold me. 👇🏻 https://t.co/f6Zjm8nvzw https://t.co/mY1ogZpjC7",
+      "original_en": "A 30-second AI video for $1.20?\n\nThat’s a third of what Seedance 2.5 costs at 720p.\n\nHappyWan is now live on @TopviewAIhq, with clips up to 45 seconds in a single generation and support for up to 70 references.\n\nThe price caught my eye. The footage is what sold me. 👇🏻 https://t.co/f6Zjm8nvzw https://t.co/mY1ogZpjC7",
+      "views": 715,
+      "likes": 5,
+      "reposts": 1,
+      "bookmarks": 2,
+      "created_at": "2026-12-08T07:43:44.000Z",
+      "highlight": false,
+      "self_quote": false
+    },
+    {
+      "handle": "@art_muse",
+      "name": "Art Muse",
+      "url": "https://x.com/art_muse/status/2130208176209584374",
+      "status_url": "https://x.com/art_muse/status/2130208176209584374",
+      "text": "If the night sky could paint a love story.\n\nMade with Higgsfield HappyWan https://t.co/IpSMkIb1tc",
+      "original_en": "If the night sky could paint a love story.\n\nMade with Higgsfield HappyWan https://t.co/IpSMkIb1tc",
+      "views": 506,
+      "likes": 24,
+      "reposts": 2,
+      "bookmarks": 2,
+      "created_at": "2026-12-08T07:49:41.000Z",
+      "highlight": false,
+      "self_quote": false
+    }
+  ],
+  "patterns": [
+    "HappyWan launch day takes over the watchlist: Alibaba's new 45-second video model. CharaspowerAI's action + VFX stress test is #1 (78.9K / 81 bookmarks), EHuanglu's '45s Jackie Chan-style clip in one shot' 47.7K, azed_ai's test thread 15.9K + pricing take 10.3K, AIWarper's source-vs-output VFX test 7.7K. maxescu's review stayed at 3.8K: being early with a hard test beat being thorough.",
+    "Speed/efficiency news saves big: minchoi 'AI video models just got 8x fewer steps' (NVIDIA AnyFlow 2.0, open source) 69.9K / 1,068 bookmarks, the best save count of the day. AIWarper 'open source Vidu' 6.1K.",
+    "Practical how-to threads keep saving: techhalla '18 tricks tested on Magnific' 26.6K / 239 bookmarks and his self-quote 'free tips to cut your Seedance credit usage in half' 17.0K / 483 bookmarks (save rate ~2.8%).",
+    "Genre-era mashups still pull likes: techhalla 'The Witcher but it's 1975' 17.7K / 593 likes with a 7-word caption.",
+    "Below the floor: maxescu 3.8K, ai_artworkgen 2.4K, MayorKingAI 2.1K, CoffeeVectors no originals. Salmaaboukarr's off-niche AI-agents question 11.3K."
+  ],
+  "no_hits": [
+    {
+      "handle": "@maxescu",
+      "reason": "No original on 2026-12-07 reached 5,000 views; highest observed was 3,812 views.",
+      "max_views": 3812
+    },
+    {
+      "handle": "@MayorKingAI",
+      "reason": "No original on 2026-12-07 reached 5,000 views; highest observed was 2,121 views.",
+      "max_views": 2121
+    },
+    {
+      "handle": "@CoffeeVectors",
+      "reason": "No original posts found on 2026-12-07.",
+      "max_views": 0
+    },
+    {
+      "handle": "@ai_artworkgen",
+      "reason": "No original on 2026-12-07 reached 5,000 views; highest observed was 2,443 views.",
+      "max_views": 2443
+    }
+  ],
+  "virals_narrative": "07.12 (Monday): 11 hits >=5k (9 stars). HappyWan (Alibaba, 45s generations) launch day dominates: CharaspowerAI's action/VFX stress test 78.9K, EHuanglu one-shot 45s clip 47.7K, azed_ai 15.9K + 10.3K, AIWarper VFX test 7.7K. minchoi's NVIDIA AnyFlow 2.0 '8x fewer steps' post is #2 (69.9K, 1,068 bookmarks). techhalla holds the how-to lane (Magnific 18 tricks 26.6K, Seedance credit tips 17.0K / 483 bookmarks) and The Witcher 1975 mashup (17.7K).",
+  "narrative_synthesis": "07.12 (Monday): 11 hits >=5k (9 stars). HappyWan (Alibaba, 45s generations) launch day dominates: CharaspowerAI's action/VFX stress test 78.9K, EHuanglu one-shot 45s clip 47.7K, azed_ai 15.9K + 10.3K, AIWarper VFX test 7.7K. minchoi's NVIDIA AnyFlow 2.0 '8x fewer steps' post is #2 (69.9K, 1,068 bookmarks). techhalla holds the how-to lane (Magnific 18 tricks 26.6K, Seedance credit tips 17.0K / 483 bookmarks) and The Witcher 1975 mashup (17.7K).",
+  "virals_window": "last ~48h",
+  "virals_target": 20,
+  "hits_count": 11,
+  "outsiders_count": 5,
+  "previous_day": "2026-12-06",
+  "leaderboards": {
+    "as_of": "2026-12-07",
+    "tracking_start": "2026-09-13",
+    "days_included": [
+      "2026-12-01",
+      "2026-12-02",
+      "2026-12-03",
+      "2026-12-04",
+      "2026-12-05",
+      "2026-12-06",
+      "2026-12-07"
+    ],
+    "month_days_included": [
+      "2026-12-01",
+      "2026-12-02",
+      "2026-12-05",
+      "2026-12-07"
+    ],
+    "week": {
+      "label": "Rolling week · Dec 1–Dec 7",
+      "range": [
+        "2026-12-01",
+        "2026-12-07"
+      ],
+      "entries": [
+        {
+          "handle": "@minchoi",
+          "name": "Min Choi",
+          "hits": 13,
+          "days": 4,
+          "views": 328764,
+          "best": 87904,
+          "best_url": "https://x.com/minchoi/status/2127976469821579632"
+        },
+        {
+          "handle": "@EHuanglu",
+          "name": "el.cine",
+          "hits": 3,
+          "days": 3,
+          "views": 205968,
+          "best": 150939,
+          "best_url": "https://x.com/EHuanglu/status/2127659945281851774"
+        },
+        {
+          "handle": "@techhalla",
+          "name": "TechHalla",
+          "hits": 7,
+          "days": 4,
+          "views": 160356,
+          "best": 58216,
+          "best_url": "https://x.com/techhalla/status/2127749772501012594"
+        },
+        {
+          "handle": "@CoffeeVectors",
+          "name": "CoffeeVectors",
+          "hits": 1,
+          "days": 1,
+          "views": 130764,
+          "best": 130764,
+          "best_url": "https://x.com/CoffeeVectors/status/2127938746226245888"
+        },
+        {
+          "handle": "@azed_ai",
+          "name": "Amira Zairi",
+          "hits": 9,
+          "days": 4,
+          "views": 88717,
+          "best": 19031,
+          "best_url": "https://x.com/azed_ai/status/2129168417769111769"
+        },
+        {
+          "handle": "@CharaspowerAI",
+          "name": "Pierrick Chevallier | IA",
+          "hits": 1,
+          "days": 1,
+          "views": 78927,
+          "best": 78927,
+          "best_url": "https://x.com/CharaspowerAI/status/2130009043989397699"
+        },
+        {
+          "handle": "@maxescu",
+          "name": "Alex Patrascu",
+          "hits": 2,
+          "days": 2,
+          "views": 51358,
+          "best": 32379,
+          "best_url": "https://x.com/maxescu/status/2127753960668750068"
+        },
+        {
+          "handle": "@AIWarper",
+          "name": "A.I.Warper",
+          "hits": 4,
+          "days": 3,
+          "views": 30879,
+          "best": 10865,
+          "best_url": "https://x.com/AIWarper/status/2127539109422076398"
+        },
+        {
+          "handle": "@Salmaaboukarr",
+          "name": "Salma",
+          "hits": 2,
+          "days": 2,
+          "views": 16880,
+          "best": 11345,
+          "best_url": "https://x.com/Salmaaboukarr/status/2130023370829758856"
+        },
+        {
+          "handle": "@MayorKingAI",
+          "name": "MayorkingAI",
+          "hits": 1,
+          "days": 1,
+          "views": 9451,
+          "best": 9451,
+          "best_url": "https://x.com/MayorKingAI/status/2129246444771270908"
+        }
+      ]
+    },
+    "month": {
+      "label": "December 2026 · from Dec 1",
+      "range": [
+        "2026-12-01",
+        "2026-12-07"
+      ],
+      "entries": [
+        {
+          "handle": "@minchoi",
+          "name": "Min Choi",
+          "hits": 13,
+          "days": 4,
+          "views": 328764,
+          "best": 87904,
+          "best_url": "https://x.com/minchoi/status/2127976469821579632"
+        },
+        {
+          "handle": "@EHuanglu",
+          "name": "el.cine",
+          "hits": 3,
+          "days": 3,
+          "views": 205968,
+          "best": 150939,
+          "best_url": "https://x.com/EHuanglu/status/2127659945281851774"
+        },
+        {
+          "handle": "@techhalla",
+          "name": "TechHalla",
+          "hits": 7,
+          "days": 4,
+          "views": 160356,
+          "best": 58216,
+          "best_url": "https://x.com/techhalla/status/2127749772501012594"
+        },
+        {
+          "handle": "@CoffeeVectors",
+          "name": "CoffeeVectors",
+          "hits": 1,
+          "days": 1,
+          "views": 130764,
+          "best": 130764,
+          "best_url": "https://x.com/CoffeeVectors/status/2127938746226245888"
+        },
+        {
+          "handle": "@azed_ai",
+          "name": "Amira Zairi",
+          "hits": 9,
+          "days": 4,
+          "views": 88717,
+          "best": 19031,
+          "best_url": "https://x.com/azed_ai/status/2129168417769111769"
+        },
+        {
+          "handle": "@CharaspowerAI",
+          "name": "Pierrick Chevallier | IA",
+          "hits": 1,
+          "days": 1,
+          "views": 78927,
+          "best": 78927,
+          "best_url": "https://x.com/CharaspowerAI/status/2130009043989397699"
+        },
+        {
+          "handle": "@maxescu",
+          "name": "Alex Patrascu",
+          "hits": 2,
+          "days": 2,
+          "views": 51358,
+          "best": 32379,
+          "best_url": "https://x.com/maxescu/status/2127753960668750068"
+        },
+        {
+          "handle": "@AIWarper",
+          "name": "A.I.Warper",
+          "hits": 4,
+          "days": 3,
+          "views": 30879,
+          "best": 10865,
+          "best_url": "https://x.com/AIWarper/status/2127539109422076398"
+        },
+        {
+          "handle": "@Salmaaboukarr",
+          "name": "Salma",
+          "hits": 2,
+          "days": 2,
+          "views": 16880,
+          "best": 11345,
+          "best_url": "https://x.com/Salmaaboukarr/status/2130023370829758856"
+        },
+        {
+          "handle": "@MayorKingAI",
+          "name": "MayorkingAI",
+          "hits": 1,
+          "days": 1,
+          "views": 9451,
+          "best": 9451,
+          "best_url": "https://x.com/MayorKingAI/status/2129246444771270908"
+        }
+      ]
+    }
   },
-  {
-   "handle": "@minchoi",
-   "posts": 2,
-   "total_views": 37495,
-   "best_views": 25876
+  "board_features": {
+    "count_up": true,
+    "live_pulse": true,
+    "theme_toggle": true,
+    "themes": [
+      "night",
+      "day"
+    ],
+    "grok_ambient": true,
+    "week_month_boards": true,
+    "day_roster_best_total": true,
+    "day_compare_chart": true,
+    "week_strip": true,
+    "no_hits_reasons": true,
+    "marker_class": "xvs-dash-2026",
+    "top10_drafts_v4": true,
+    "trend_keywords": true,
+    "trend_radar": true,
+    "x_keyword_table": true,
+    "experiment": true,
+    "self_quote_badge": true
   },
-  {
-   "handle": "@azed_ai",
-   "posts": 6,
-   "total_views": 30965,
-   "best_views": 9541
+  "operator": {
+    "handle": "@LudovicCreator",
+    "name": "Ludovic (Lumen Velar)",
+    "profile_url": "https://x.com/LudovicCreator"
   },
-  {
-   "handle": "@ai_artworkgen",
-   "posts": 1,
-   "total_views": 6820,
-   "best_views": 6820
+  "ui": {
+    "default_theme": "night"
   },
-  {
-   "handle": "@maxescu",
-   "posts": 1,
-   "total_views": 4784,
-   "best_views": 4784
-  },
-  {
-   "handle": "@AIWarper",
-   "posts": 3,
-   "total_views": 8924,
-   "best_views": 3551
-  },
-  {
-   "handle": "@CharaspowerAI",
-   "posts": 4,
-   "total_views": 7112,
-   "best_views": 2692
-  },
-  {
-   "handle": "@MayorKingAI",
-   "posts": 1,
-   "total_views": 1381,
-   "best_views": 1381
-  },
-  {
-   "handle": "@CoffeeVectors",
-   "posts": 4,
-   "total_views": 1128,
-   "best_views": 743
-  }
- ],
- "you_rank": null,
- "trend_input_only_posts": [],
- "drafts": [
-  {
-   "draft_en": "One prompt. One shot. Zero edits.\n\nThis is the raw first roll, straight out of the model 🎬\n\nNo cuts, no comp, no upscale. Would you have guessed AI? 👇",
-   "draft_keywords": [
-    "AI video",
-    "AI VFX",
-    "Kling",
-    "Seedance"
-   ],
-   "video_tip": "EHuanglu's 'did this in one shot' clip hit 2.56M views with a 9-word caption. 8-10s single continuous VFX shot (camera move + transformation, e.g. a building folding into a storm), no cuts, small 'first roll / no edits' tag in a corner. Put the prompt and model in the first reply. Only claim 'one shot' if it really is the first roll.",
-   "best": true
-  },
-  {
-   "draft_en": "Grok Imagine just handled a full VFX shot better than I expected 🤯\n\nSame prompt I'd give a VFX team. One try.\n\nPrompt in the comments 👇",
-   "draft_keywords": [
-    "Grok Imagine",
-    "AI VFX",
-    "AI video",
-    "free prompt"
-   ],
-   "video_tip": "minchoi's Grok Imagine 'prompt in comment' post got 25.9K. 6-8s: hero VFX moment (portal, shockwave, debris) with the tool name burned in at the start, then post the full prompt as the first reply."
-  },
-  {
-   "draft_en": "Prompt share: Exploding VFX 💥\n\nPrompt:\nExploding [object] frozen mid-burst, [material] shards and [particle type] suspended in the air, [color1] rim light, dark studio background, high-speed cinematic shot, ultra detailed\n\nSwap the brackets and tag me 👇",
-   "draft_keywords": [
-    "prompt share",
-    "free prompt",
-    "AI VFX",
-    "Firefly"
-   ],
-   "video_tip": "azed_ai's fill-in-the-blank 'Exploding food' prompt got 9.5K / 94 bookmarks. Post a 2x2 grid of four variations (glass, ice, chrome, stone), then animate one for 5s as a slow-motion burst."
-  },
-  {
-   "draft_en": "Every model looks great now.\n\nThe difference is direction: lens, light, blocking, timing.\n\nSame model, two directions. Left is the default. Right is directed. 👇",
-   "draft_keywords": [
-    "AI filmmaking",
-    "AI VFX",
-    "Midjourney",
-    "Veo"
-   ],
-   "video_tip": "ai_artworkgen's 'it's all about the direction' breakdown got 177 bookmarks on 6.8K views. 10s split-screen: default prompt vs directed prompt, with the 3-4 direction choices (lens, key light, camera move) appearing as text tags on the right side."
-  },
-  {
-   "draft_en": "I made an AI actor speak French 🇫🇷\n\nNot dubbed. Generated.\n\nThe lip sync is good. The emotion is the real test. Native speakers, how did it do? 👇",
-   "draft_keywords": [
-    "Kling",
-    "AI video",
-    "AI filmmaking",
-    "AI VFX"
-   ],
-   "video_tip": "CharaspowerAI's Kling 4.0 French dialogue test only did 2.7K, but as a French creator you can own this angle. 8-10s close-up of one emotional French line with EN subtitles, end on the question to native speakers. Only name the model you actually used."
-  }
- ],
- "excluded_hits": []
+  "day_roster": [
+    {
+      "handle": "@CharaspowerAI",
+      "posts": 4,
+      "total_views": 83002,
+      "best_views": 78927
+    },
+    {
+      "handle": "@minchoi",
+      "posts": 1,
+      "total_views": 69930,
+      "best_views": 69930
+    },
+    {
+      "handle": "@EHuanglu",
+      "posts": 1,
+      "total_views": 47743,
+      "best_views": 47743
+    },
+    {
+      "handle": "@techhalla",
+      "posts": 3,
+      "total_views": 61220,
+      "best_views": 26600
+    },
+    {
+      "handle": "@azed_ai",
+      "posts": 8,
+      "total_views": 46677,
+      "best_views": 15945
+    },
+    {
+      "handle": "@Salmaaboukarr",
+      "posts": 1,
+      "total_views": 11345,
+      "best_views": 11345
+    },
+    {
+      "handle": "@AIWarper",
+      "posts": 3,
+      "total_views": 18545,
+      "best_views": 7716
+    },
+    {
+      "handle": "@maxescu",
+      "posts": 3,
+      "total_views": 5904,
+      "best_views": 3812
+    },
+    {
+      "handle": "@ai_artworkgen",
+      "posts": 2,
+      "total_views": 2955,
+      "best_views": 2443
+    },
+    {
+      "handle": "@MayorKingAI",
+      "posts": 2,
+      "total_views": 4024,
+      "best_views": 2121
+    }
+  ],
+  "you_rank": null,
+  "trend_input_only_posts": [],
+  "drafts": [
+    {
+      "draft_en": "HappyWan can generate 45 seconds in one pass. 🤯\n\nSo I gave it the hardest thing I know: a full VFX shot.\n\nDestruction, slow motion, speed ramp, particles.\n\nHere's where it holds up and where it breaks 👇",
+      "draft_keywords": [
+        "HappyWan",
+        "AI VFX",
+        "AI video",
+        "Wan"
+      ],
+      "video_tip": "CharaspowerAI's HappyWan action + VFX stress test hit 78.9K on launch day. 20-45s single generation: one continuous VFX sequence (explosion -> slow-mo debris -> speed ramp), add a small 'one pass, no edits' tag. In the thread, post 1 strength + 1 failure frame side by side. Only post if you actually ran it on HappyWan.",
+      "best": true
+    },
+    {
+      "draft_en": "Source on top. AI output below.\n\nSame blocking, same camera, VFX added by the model.\n\nThis is where AI VFX gets useful for real productions 👇",
+      "draft_keywords": [
+        "AI VFX",
+        "HappyWan",
+        "Kling",
+        "AI filmmaking"
+      ],
+      "video_tip": "AIWarper's 'top source, bottom output' HappyWan VFX test got 7.7K. Stack a rough phone/blockout plate over the generated VFX version (vertical split, same timing), 8-10s, labels 'SOURCE' / 'OUTPUT' burned in."
+    },
+    {
+      "draft_en": "I cut my AI video credit spend in half.\n\n5 habits that did it:\n\n1. Test at low res first\n2. Lock the start frame before animating\n3. Short clips, then extend\n4. Reuse seeds that work\n5. Upscale only the keepers\n\nSave this for your next project 🔖",
+      "draft_keywords": [
+        "Seedance",
+        "Kling",
+        "Topaz",
+        "AI video"
+      ],
+      "video_tip": "techhalla's 'cut your Seedance credit usage in half' got 483 bookmarks on 17K views. 10s screen-capture montage: low-res test -> chosen frame -> final upscaled shot, with a running 'credits used' counter in a corner. Only list habits you really use."
+    },
+    {
+      "draft_en": "House of David, but it's a 1970s Italian epic. 🎞️\n\nFilm grain, zoom lenses, technicolor skies.\n\nWhich decade should I do next? 👇",
+      "draft_keywords": [
+        "AI filmmaking",
+        "AI VFX",
+        "Firefly",
+        "Kling"
+      ],
+      "video_tip": "techhalla's 'The Witcher but it's 1975' did 17.7K / 593 likes with a 7-word caption. 15-20s trailer cut of 5-6 shots with 70s look (grain, crash zooms, warm technicolor), title card at the end. Use an IP you can legally reference or keep it as a 'biblical epic' look; swap the title if needed."
+    },
+    {
+      "draft_en": "AI video just went from 32 steps to 4. ⚡\n\nFaster generations mean more iterations, and iterations are where VFX shots get good.\n\nWhat would you make if renders were instant? 👇",
+      "draft_keywords": [
+        "AI video",
+        "AI VFX",
+        "open source",
+        "ComfyUI"
+      ],
+      "video_tip": "minchoi's NVIDIA AnyFlow 2.0 '8x fewer steps' post got 69.9K / 1,068 bookmarks. 8s rapid-fire montage of 8 quick variations of the same VFX shot (one per second) with a '4 steps' label. Credit the source and don't claim speeds you haven't measured."
+    }
+  ],
+  "excluded_hits": []
 }
