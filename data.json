@@ -1,682 +1,819 @@
 {
-  "title": "Daily X narrative digest - 2026-12-13",
-  "date": "2026-12-13",
-  "timezone": "Europe/Paris",
-  "updated": "2026-12-14T09:18:55+01:00",
-  "brand_title": "LudovicCreator X Virality Score",
-  "brand_handle": "@LudovicCreator",
-  "hits": [
-    {
-      "handle": "@EHuanglu",
-      "name": "el.cine",
-      "url": "https://x.com/EHuanglu/status/2132033447434895560",
-      "status_url": "https://x.com/EHuanglu/status/2132033447434895560",
-      "text": "Astra 6.3 built entire Naruto village in 7 hours https://t.co/YtRGnfQVtc",
-      "original_en": "Astra 6.3 built entire Naruto village in 7 hours https://t.co/YtRGnfQVtc",
-      "views": 1158997,
-      "likes": 10086,
-      "reposts": 704,
-      "bookmarks": 2750,
-      "created_at": "2026-12-13T08:42:39.000Z",
-      "highlight": true,
-      "self_quote": false
-    },
-    {
-      "handle": "@EHuanglu",
-      "name": "el.cine",
-      "url": "https://x.com/EHuanglu/status/2132165087683371222",
-      "status_url": "https://x.com/EHuanglu/status/2132165087683371222",
-      "text": "gpt astra 6.3 prompt:\n\nmake an Apple commercial using code-driven motion graphics https://t.co/mkLkxbMxYg",
-      "original_en": "gpt astra 6.3 prompt:\n\nmake an Apple commercial using code-driven motion graphics https://t.co/mkLkxbMxYg",
-      "views": 81976,
-      "likes": 1241,
-      "reposts": 54,
-      "bookmarks": 1344,
-      "created_at": "2026-12-13T17:25:45.000Z",
-      "highlight": true,
-      "self_quote": false
-    },
-    {
-      "handle": "@minchoi",
-      "name": "Min Choi",
-      "url": "https://x.com/minchoi/status/2132144846840451140",
-      "status_url": "https://x.com/minchoi/status/2132144846840451140",
-      "text": "GPT-6.3 Astra is pretty wild.\n\nPeople just dropped some new insane results.\n\n1. Recreated how the Great Pyramid of Giza was built in Blender using historical facts https://t.co/Jo9yMQW94r",
-      "original_en": "GPT-6.3 Astra is pretty wild.\n\nPeople just dropped some new insane results.\n\n1. Recreated how the Great Pyramid of Giza was built in Blender using historical facts https://t.co/Jo9yMQW94r",
-      "views": 31411,
-      "likes": 267,
-      "reposts": 25,
-      "bookmarks": 165,
-      "created_at": "2026-12-13T16:05:19.000Z",
-      "highlight": true,
-      "self_quote": false
-    },
-    {
-      "handle": "@ai_artworkgen",
-      "name": "Marco",
-      "url": "https://x.com/ai_artworkgen/status/2132199780445253770",
-      "status_url": "https://x.com/ai_artworkgen/status/2132199780445253770",
-      "text": "Midjourney v9 is INSANE with colour referencing.\n\nI built a small workflow that extracts the core palette from a reference image, and outputs a 'look' text block too. \n\nLook Text Block:\nThe palette is #050505, #1a0f0f, #4a0404, #a81111, #ff4d4d. Exceptionally high contrast pairs https://t.co/OHbPBCWKhS",
-      "original_en": "Midjourney v9 is INSANE with colour referencing.\n\nI built a small workflow that extracts the core palette from a reference image, and outputs a 'look' text block too. \n\nLook Text Block:\nThe palette is #050505, #1a0f0f, #4a0404, #a81111, #ff4d4d. Exceptionally high contrast pairs https://t.co/OHbPBCWKhS",
-      "views": 23611,
-      "likes": 771,
-      "reposts": 68,
-      "bookmarks": 841,
-      "created_at": "2026-12-13T19:43:36.000Z",
-      "highlight": true,
-      "self_quote": false
-    },
-    {
-      "handle": "@azed_ai",
-      "name": "Amira Zairi",
-      "url": "https://x.com/azed_ai/status/2132113883121016976",
-      "status_url": "https://x.com/azed_ai/status/2132113883121016976",
-      "text": "Another test with Kling 4.5 preview\n\nIt's soooo good 🔥 https://t.co/oCz7qRHXk6",
-      "original_en": "Another test with Kling 4.5 preview\n\nIt's soooo good 🔥 https://t.co/oCz7qRHXk6",
-      "views": 22120,
-      "likes": 219,
-      "reposts": 9,
-      "bookmarks": 74,
-      "created_at": "2026-12-13T14:02:17.000Z",
-      "highlight": true,
-      "self_quote": false
-    },
-    {
-      "handle": "@EHuanglu",
-      "name": "el.cine",
-      "url": "https://x.com/EHuanglu/status/2131975542274658550",
-      "status_url": "https://x.com/EHuanglu/status/2131975542274658550",
-      "text": "AI made this 4k short film in one shot https://t.co/6apGvZZbVz",
-      "original_en": "AI made this 4k short film in one shot https://t.co/6apGvZZbVz",
-      "views": 14957,
-      "likes": 139,
-      "reposts": 17,
-      "bookmarks": 66,
-      "created_at": "2026-12-13T04:52:34.000Z",
-      "highlight": true,
-      "self_quote": false
-    },
-    {
-      "handle": "@EHuanglu",
-      "name": "el.cine",
-      "url": "https://x.com/EHuanglu/status/2132090341276959035",
-      "status_url": "https://x.com/EHuanglu/status/2132090341276959035",
-      "text": "gpt 6.3 astra guessed handwriting without seeing it https://t.co/e4SAw2nqmV",
-      "original_en": "gpt 6.3 astra guessed handwriting without seeing it https://t.co/e4SAw2nqmV",
-      "views": 13363,
-      "likes": 136,
-      "reposts": 18,
-      "bookmarks": 51,
-      "created_at": "2026-12-13T12:28:44.000Z",
-      "highlight": true,
-      "self_quote": false
-    },
-    {
-      "handle": "@MayorKingAI",
-      "name": "MayorkingAI",
-      "url": "https://x.com/MayorKingAI/status/2132080535690518608",
-      "status_url": "https://x.com/MayorKingAI/status/2132080535690518608",
-      "text": "Retrofuturism x Wes Anderson. Testing it in Midjourney V9\n\nPrompt: \n\n[Subject and action] in [setting], photorealistic Wes Anderson film still, 1965 retrofuturism, symmetrical framing, practical sets, soft cinematic light, 35mm film grain --ar 4:5 --raw https://t.co/Cfezr6PJxd",
-      "original_en": "Retrofuturism x Wes Anderson. Testing it in Midjourney V9\n\nPrompt: \n\n[Subject and action] in [setting], photorealistic Wes Anderson film still, 1965 retrofuturism, symmetrical framing, practical sets, soft cinematic light, 35mm film grain --ar 4:5 --raw https://t.co/Cfezr6PJxd",
-      "views": 9699,
-      "likes": 294,
-      "reposts": 23,
-      "bookmarks": 212,
-      "created_at": "2026-12-13T11:49:46.000Z",
-      "highlight": false,
-      "self_quote": false
-    },
-    {
-      "handle": "@AIWarper",
-      "name": "A.I.Warper",
-      "url": "https://x.com/AIWarper/status/2132129659001471232",
-      "status_url": "https://x.com/AIWarper/status/2132129659001471232",
-      "text": "This is crazy.\n\nKling 4.5 the new anime baseline it feels like https://t.co/LGUVni6RaL",
-      "original_en": "This is crazy.\n\nKling 4.5 the new anime baseline it feels like https://t.co/LGUVni6RaL",
-      "views": 8040,
-      "likes": 61,
-      "reposts": 1,
-      "bookmarks": 32,
-      "created_at": "2026-12-13T15:04:58.000Z",
-      "highlight": false,
-      "self_quote": false
-    },
-    {
-      "handle": "@techhalla",
-      "name": "TechHalla",
-      "url": "https://x.com/techhalla/status/2132196636289822811",
-      "status_url": "https://x.com/techhalla/status/2132196636289822811",
-      "text": "Midjourney v9 prompts you've never seen before 👉 https://t.co/kNJJYFmPYa",
-      "original_en": "Midjourney v9 prompts you've never seen before 👉 https://t.co/kNJJYFmPYa",
-      "views": 7817,
-      "likes": 214,
-      "reposts": 13,
-      "bookmarks": 160,
-      "created_at": "2026-12-13T19:31:07.000Z",
-      "highlight": false,
-      "self_quote": false
-    },
-    {
-      "handle": "@azed_ai",
-      "name": "Amira Zairi",
-      "url": "https://x.com/azed_ai/status/2132150511684182388",
-      "status_url": "https://x.com/azed_ai/status/2132150511684182388",
-      "text": "Let's make some pasta with Kling 4.5 preview https://t.co/xH3O2HxGMd",
-      "original_en": "Let's make some pasta with Kling 4.5 preview https://t.co/xH3O2HxGMd",
-      "views": 7327,
-      "likes": 118,
-      "reposts": 14,
-      "bookmarks": 12,
-      "created_at": "2026-12-13T16:27:50.000Z",
-      "highlight": false,
-      "self_quote": false
-    },
-    {
-      "handle": "@azed_ai",
-      "name": "Amira Zairi",
-      "url": "https://x.com/azed_ai/status/2132221649407930395",
-      "status_url": "https://x.com/azed_ai/status/2132221649407930395",
-      "text": "Let’s settle this\n\nWhen it comes to pure aesthetics, Midjourney is still number one\nJust look at these images 😍 https://t.co/BCCe3v0FER",
-      "original_en": "Let’s settle this\n\nWhen it comes to pure aesthetics, Midjourney is still number one\nJust look at these images 😍 https://t.co/BCCe3v0FER",
-      "views": 7264,
-      "likes": 160,
-      "reposts": 15,
-      "bookmarks": 20,
-      "created_at": "2026-12-13T21:10:30.000Z",
-      "highlight": false,
-      "self_quote": false
-    },
-    {
-      "handle": "@azed_ai",
-      "name": "Amira Zairi",
-      "url": "https://x.com/azed_ai/status/2132068045132849368",
-      "status_url": "https://x.com/azed_ai/status/2132068045132849368",
-      "text": "Midjourney V9: Quiet Ink Moments\n\n💬 Prompt:\nMinimalist black ink line drawing of a [subject] [simple action], wearing [clothing/accessories], rendered with clean expressive brushstrokes and varied line thickness, relaxed natural posture, simplified facial features, selective https://t.co/COZktsJccU",
-      "original_en": "Midjourney V9: Quiet Ink Moments\n\n💬 Prompt:\nMinimalist black ink line drawing of a [subject] [simple action], wearing [clothing/accessories], rendered with clean expressive brushstrokes and varied line thickness, relaxed natural posture, simplified facial features, selective https://t.co/COZktsJccU",
-      "views": 7222,
-      "likes": 213,
-      "reposts": 18,
-      "bookmarks": 146,
-      "created_at": "2026-12-13T11:00:08.000Z",
-      "highlight": false,
-      "self_quote": false
-    },
-    {
-      "handle": "@ai_artworkgen",
-      "name": "Marco",
-      "url": "https://x.com/ai_artworkgen/status/2132121943843205263",
-      "status_url": "https://x.com/ai_artworkgen/status/2132121943843205263",
-      "text": "Honestly, Midjourney v9 is LIGHT YEARS ahead of any other model for aesthetics, lighting, composition...\n\njust look at this grid comparison!!! It's almost embarrassing. \n\nsome shots from my upcoming \"Matador and the Maid\" series + music video! https://t.co/VzlDClf6hV",
-      "original_en": "Honestly, Midjourney v9 is LIGHT YEARS ahead of any other model for aesthetics, lighting, composition...\n\njust look at this grid comparison!!! It's almost embarrassing. \n\nsome shots from my upcoming \"Matador and the Maid\" series + music video! https://t.co/VzlDClf6hV",
-      "views": 7170,
-      "likes": 155,
-      "reposts": 6,
-      "bookmarks": 75,
-      "created_at": "2026-12-13T14:34:18.000Z",
-      "highlight": false,
-      "self_quote": false
-    },
-    {
-      "handle": "@azed_ai",
-      "name": "Amira Zairi",
-      "url": "https://x.com/azed_ai/status/2132194838653395217",
-      "status_url": "https://x.com/azed_ai/status/2132194838653395217",
-      "text": "I really like Kling 4.5 Preview, the results are pretty cool\n\n@Kling_ai #KlingAI45Preview #KlingAICPP https://t.co/OESnZYCYPR https://t.co/admNp56Pyb",
-      "original_en": "I really like Kling 4.5 Preview, the results are pretty cool\n\n@Kling_ai #KlingAI45Preview #KlingAICPP https://t.co/OESnZYCYPR https://t.co/admNp56Pyb",
-      "views": 6348,
-      "likes": 92,
-      "reposts": 10,
-      "bookmarks": 4,
-      "created_at": "2026-12-13T19:23:58.000Z",
-      "highlight": false,
-      "self_quote": true
-    },
-    {
-      "handle": "@AIWarper",
-      "name": "A.I.Warper",
-      "url": "https://x.com/AIWarper/status/2132217843571925128",
-      "status_url": "https://x.com/AIWarper/status/2132217843571925128",
-      "text": "Fixing janky AI frames with Astra 6.3\n\n-&gt; switched to a grid technique \n-&gt; switched to Nano Banana 3\n\nFeels really potent tbh and it’s cheap.\n\nI think with a post processing final polish this could really help https://t.co/utuZXxSalE",
-      "original_en": "Fixing janky AI frames with Astra 6.3\n\n-&gt; switched to a grid technique \n-&gt; switched to Nano Banana 3\n\nFeels really potent tbh and it’s cheap.\n\nI think with a post processing final polish this could really help https://t.co/utuZXxSalE",
-      "views": 5664,
-      "likes": 120,
-      "reposts": 13,
-      "bookmarks": 152,
-      "created_at": "2026-12-13T20:55:23.000Z",
-      "highlight": false,
-      "self_quote": false
-    }
-  ],
-  "virals": [],
-  "outsiders": [
-    {
-      "handle": "@__Ozioma",
-      "name": "奧茲",
-      "url": "https://x.com/__Ozioma/status/2132379437215945110",
-      "status_url": "https://x.com/__Ozioma/status/2132379437215945110",
-      "text": "The video vs the result 🎬\n\nThis one video took my micro drama page from 11 to 2,500+ followers in 24 hours. 407K views and counting 😭\n\nCreated with @vivago_ai using Seedance 2.5 https://t.co/vvbp9zHVjs",
-      "original_en": "The video vs the result 🎬\n\nThis one video took my micro drama page from 11 to 2,500+ followers in 24 hours. 407K views and counting 😭\n\nCreated with @vivago_ai using Seedance 2.5 https://t.co/vvbp9zHVjs",
-      "views": 602,
-      "likes": 21,
-      "reposts": 4,
-      "bookmarks": 8,
-      "created_at": "2026-12-14T07:37:30.000Z",
-      "highlight": false,
-      "self_quote": false
-    }
-  ],
-  "patterns": [
-    "GPT-6.3 Astra 'built X in Y hours' showcases, day 2 of the launch: EHuanglu 'Astra 6.3 built entire Naruto village in 7 hours' is a 1.16M-view outlier (2,750 bookmarks), his 'Apple commercial using code-driven motion graphics' prompt 82.0K / 1,344 bookmarks, minchoi 'GPT-6.3 Astra is pretty wild' list 31.4K, EHuanglu handwriting test 13.4K, AIWarper 'Fixing janky AI frames with Astra 6.3' workflow 5.7K / 152 bookmarks. Counter-signal: Salmaaboukarr 'why is Astra 6.3 so hard to steer???' 2.3K.",
-    "Kling 4.5 Preview second wave: azed_ai 'Another test with Kling 4.5 preview' 22.1K (45s clip) beat his first test of 12.12 (7.1K), plus his pasta test 7.3K and a self-quote 6.3K. AIWarper quoting an anime clip 'Kling 4.5 the new anime baseline' 8.0K. maxescu 'acting' posts stayed under the floor (3.6K, 2.9K), MayorKingAI first video 2.1K.",
-    "Midjourney V9 workflows and prompt templates get saved: ai_artworkgen colour-referencing workflow (palette extracted from a reference into a 'look') 23.6K / 841 bookmarks (3.6% save rate, best of the day), MayorKingAI 'Retrofuturism x Wes Anderson' prompt template 9.7K / 212, techhalla prompts 7.8K / 160, azed_ai 'Quiet Ink Moments' prompt 7.2K / 146. Pure 'Midjourney is #1 for aesthetics' takes also cleared 7K (azed_ai 7.3K, ai_artworkgen 7.2K) but with low saves.",
-    "One-shot AI film claim: EHuanglu 'AI made this 4k short film in one shot' 15.0K. Short, bold claim + video, no prompt."
-  ],
-  "no_hits": [
-    {
-      "handle": "@maxescu",
-      "reason": "No original on 2026-12-13 reached 5,000 views; highest observed was 3,620 views.",
-      "max_views": 3620
-    },
-    {
-      "handle": "@CharaspowerAI",
-      "reason": "No original on 2026-12-13 reached 5,000 views; highest observed was 2,245 views.",
-      "max_views": 2245
-    },
-    {
-      "handle": "@CoffeeVectors",
-      "reason": "No original posts found on 2026-12-13.",
-      "max_views": 0
-    },
-    {
-      "handle": "@Salmaaboukarr",
-      "reason": "No original on 2026-12-13 reached 5,000 views; highest observed was 2,274 views.",
-      "max_views": 2274
-    }
-  ],
-  "virals_narrative": "13.12 (Sunday): 16 hits >=5k (7 stars). GPT-6.3 Astra day 2: EHuanglu's 'Astra 6.3 built entire Naruto village in 7 hours' explodes to 1.16M views / 2,750 bookmarks and his code-driven Apple commercial prompt adds 82.0K. Kling 4.5 Preview second tests keep climbing (azed_ai 22.1K) and Midjourney V9 workflows win the saves (ai_artworkgen colour referencing 23.6K / 841 bookmarks, MayorKingAI Wes Anderson template 9.7K).",
-  "narrative_synthesis": "13.12 (Sunday): 16 hits >=5k (7 stars). GPT-6.3 Astra day 2: EHuanglu's 'Astra 6.3 built entire Naruto village in 7 hours' explodes to 1.16M views / 2,750 bookmarks and his code-driven Apple commercial prompt adds 82.0K. Kling 4.5 Preview second tests keep climbing (azed_ai 22.1K) and Midjourney V9 workflows win the saves (ai_artworkgen colour referencing 23.6K / 841 bookmarks, MayorKingAI Wes Anderson template 9.7K).",
-  "virals_window": "last ~48h",
-  "virals_target": 20,
-  "hits_count": 16,
-  "outsiders_count": 1,
-  "previous_day": "2026-12-12",
-  "leaderboards": {
-    "as_of": "2026-12-13",
-    "tracking_start": "2026-09-13",
-    "days_included": [
-      "2026-12-07",
-      "2026-12-08",
-      "2026-12-09",
-      "2026-12-10",
-      "2026-12-11",
-      "2026-12-12",
-      "2026-12-13"
-    ],
-    "month_days_included": [
-      "2026-12-01",
-      "2026-12-02",
-      "2026-12-05",
-      "2026-12-07",
-      "2026-12-08",
-      "2026-12-09",
-      "2026-12-10",
-      "2026-12-11",
-      "2026-12-12",
-      "2026-12-13"
-    ],
-    "week": {
-      "label": "Rolling week · Dec 7–Dec 13",
-      "range": [
-        "2026-12-07",
-        "2026-12-13"
-      ],
-      "entries": [
-        {
-          "handle": "@EHuanglu",
-          "name": "el.cine",
-          "hits": 11,
-          "days": 6,
-          "views": 2094465,
-          "best": 1158997,
-          "best_url": "https://x.com/EHuanglu/status/2132033447434895560"
-        },
-        {
-          "handle": "@techhalla",
-          "name": "TechHalla",
-          "hits": 17,
-          "days": 7,
-          "views": 836735,
-          "best": 461742,
-          "best_url": "https://x.com/techhalla/status/2130663364208537998"
-        },
-        {
-          "handle": "@minchoi",
-          "name": "Min Choi",
-          "hits": 15,
-          "days": 7,
-          "views": 745951,
-          "best": 394272,
-          "best_url": "https://x.com/minchoi/status/2131246077324005687"
-        },
-        {
-          "handle": "@CharaspowerAI",
-          "name": "Pierrick Chevallier | IA",
-          "hits": 4,
-          "days": 4,
-          "views": 359256,
-          "best": 150470,
-          "best_url": "https://x.com/CharaspowerAI/status/2130077092507521177"
-        },
-        {
-          "handle": "@azed_ai",
-          "name": "Amira Zairi",
-          "hits": 29,
-          "days": 7,
-          "views": 313241,
-          "best": 47144,
-          "best_url": "https://x.com/azed_ai/status/2130953581671096648"
-        },
-        {
-          "handle": "@maxescu",
-          "name": "Alex Patrascu",
-          "hits": 6,
-          "days": 4,
-          "views": 201040,
-          "best": 76259,
-          "best_url": "https://x.com/maxescu/status/2131681890008441060"
-        },
-        {
-          "handle": "@AIWarper",
-          "name": "A.I.Warper",
-          "hits": 7,
-          "days": 5,
-          "views": 54026,
-          "best": 12938,
-          "best_url": "https://x.com/AIWarper/status/2131787627892531639"
-        },
-        {
-          "handle": "@ai_artworkgen",
-          "name": "Marco",
-          "hits": 3,
-          "days": 2,
-          "views": 43291,
-          "best": 23611,
-          "best_url": "https://x.com/ai_artworkgen/status/2132199780445253770"
-        },
-        {
-          "handle": "@MayorKingAI",
-          "name": "MayorkingAI",
-          "hits": 3,
-          "days": 3,
-          "views": 21538,
-          "best": 9699,
-          "best_url": "https://x.com/MayorKingAI/status/2132080535690518608"
-        },
-        {
-          "handle": "@Salmaaboukarr",
-          "name": "Salma",
-          "hits": 1,
-          "days": 1,
-          "views": 11345,
-          "best": 11345,
-          "best_url": "https://x.com/Salmaaboukarr/status/2130023370829758856"
-        }
-      ]
-    },
-    "month": {
-      "label": "December 2026 · from Dec 1",
-      "range": [
-        "2026-12-01",
-        "2026-12-13"
-      ],
-      "entries": [
-        {
-          "handle": "@EHuanglu",
-          "name": "el.cine",
-          "hits": 13,
-          "days": 8,
-          "views": 2252690,
-          "best": 1158997,
-          "best_url": "https://x.com/EHuanglu/status/2132033447434895560"
-        },
-        {
-          "handle": "@minchoi",
-          "name": "Min Choi",
-          "hits": 27,
-          "days": 10,
-          "views": 1004785,
-          "best": 394272,
-          "best_url": "https://x.com/minchoi/status/2131246077324005687"
-        },
-        {
-          "handle": "@techhalla",
-          "name": "TechHalla",
-          "hits": 21,
-          "days": 10,
-          "views": 935871,
-          "best": 461742,
-          "best_url": "https://x.com/techhalla/status/2130663364208537998"
-        },
-        {
-          "handle": "@azed_ai",
-          "name": "Amira Zairi",
-          "hits": 36,
-          "days": 10,
-          "views": 375675,
-          "best": 47144,
-          "best_url": "https://x.com/azed_ai/status/2130953581671096648"
-        },
-        {
-          "handle": "@CharaspowerAI",
-          "name": "Pierrick Chevallier | IA",
-          "hits": 4,
-          "days": 4,
-          "views": 359256,
-          "best": 150470,
-          "best_url": "https://x.com/CharaspowerAI/status/2130077092507521177"
-        },
-        {
-          "handle": "@maxescu",
-          "name": "Alex Patrascu",
-          "hits": 8,
-          "days": 6,
-          "views": 252398,
-          "best": 76259,
-          "best_url": "https://x.com/maxescu/status/2131681890008441060"
-        },
-        {
-          "handle": "@CoffeeVectors",
-          "name": "CoffeeVectors",
-          "hits": 1,
-          "days": 1,
-          "views": 130764,
-          "best": 130764,
-          "best_url": "https://x.com/CoffeeVectors/status/2127938746226245888"
-        },
-        {
-          "handle": "@AIWarper",
-          "name": "A.I.Warper",
-          "hits": 9,
-          "days": 7,
-          "views": 71102,
-          "best": 12938,
-          "best_url": "https://x.com/AIWarper/status/2131787627892531639"
-        },
-        {
-          "handle": "@ai_artworkgen",
-          "name": "Marco",
-          "hits": 3,
-          "days": 2,
-          "views": 43291,
-          "best": 23611,
-          "best_url": "https://x.com/ai_artworkgen/status/2132199780445253770"
-        },
-        {
-          "handle": "@MayorKingAI",
-          "name": "MayorkingAI",
-          "hits": 4,
-          "days": 4,
-          "views": 30989,
-          "best": 9699,
-          "best_url": "https://x.com/MayorKingAI/status/2132080535690518608"
-        },
-        {
-          "handle": "@Salmaaboukarr",
-          "name": "Salma",
-          "hits": 2,
-          "days": 2,
-          "views": 16880,
-          "best": 11345,
-          "best_url": "https://x.com/Salmaaboukarr/status/2130023370829758856"
-        }
-      ]
-    }
+ "title": "Daily X narrative digest - 2026-12-14",
+ "date": "2026-12-14",
+ "timezone": "Europe/Paris",
+ "updated": "2026-12-15T09:23:51+01:00",
+ "brand_title": "LudovicCreator X Virality Score",
+ "brand_handle": "@LudovicCreator",
+ "hits": [
+  {
+   "handle": "@azed_ai",
+   "name": "Amira Zairi",
+   "url": "https://x.com/azed_ai/status/2132396122496778531",
+   "status_url": "https://x.com/azed_ai/status/2132396122496778531",
+   "text": "Midjourney V9 for @Nike https://t.co/RT6zSvJ5TJ",
+   "original_en": "Midjourney V9 for @Nike https://t.co/RT6zSvJ5TJ",
+   "views": 172224,
+   "likes": 1962,
+   "reposts": 194,
+   "bookmarks": 992,
+   "created_at": "2026-12-14T08:43:48.000Z",
+   "highlight": true,
+   "self_quote": false
   },
-  "board_features": {
-    "count_up": true,
-    "live_pulse": true,
-    "theme_toggle": true,
-    "themes": [
-      "night",
-      "day"
-    ],
-    "grok_ambient": true,
-    "week_month_boards": true,
-    "day_roster_best_total": true,
-    "day_compare_chart": true,
-    "week_strip": true,
-    "no_hits_reasons": true,
-    "marker_class": "xvs-dash-2026",
-    "top10_drafts_v4": true,
-    "trend_keywords": true,
-    "trend_radar": true,
-    "x_keyword_table": true,
-    "experiment": true,
-    "self_quote_badge": true
+  {
+   "handle": "@CharaspowerAI",
+   "name": "Pierrick Chevallier | IA",
+   "url": "https://x.com/CharaspowerAI/status/2132487263020081596",
+   "status_url": "https://x.com/CharaspowerAI/status/2132487263020081596",
+   "text": "GTA VI players have had plenty of theories about Mandy. What if one of them played out in real life? 👀\n\nI turned that idea into a 15-second live-action mini-thriller with Dreamina Marketing Studio.\n\nThe best part? It cost just $3 to generate in 720p and took only 5 minutes. https://t.co/mLl47e7Dlx",
+   "original_en": "GTA VI players have had plenty of theories about Mandy. What if one of them played out in real life? 👀\n\nI turned that idea into a 15-second live-action mini-thriller with Dreamina Marketing Studio.\n\nThe best part? It cost just $3 to generate in 720p and took only 5 minutes. https://t.co/mLl47e7Dlx",
+   "views": 138395,
+   "likes": 1091,
+   "reposts": 30,
+   "bookmarks": 293,
+   "created_at": "2026-12-14T14:45:57.000Z",
+   "highlight": true,
+   "self_quote": false
   },
-  "operator": {
-    "handle": "@LudovicCreator",
-    "name": "Ludovic (Lumen Velar)",
-    "profile_url": "https://x.com/LudovicCreator"
+  {
+   "handle": "@CharaspowerAI",
+   "name": "Pierrick Chevallier | IA",
+   "url": "https://x.com/CharaspowerAI/status/2132585807454384402",
+   "status_url": "https://x.com/CharaspowerAI/status/2132585807454384402",
+   "text": "I think I accidentally created my next anime series. 🤯🔥\n45 seconds. ONE single generation with Higgsfield Kling 4.5.\n\nA badass math professor who manipulates gravity, insane fight choreography, impossible camera movements and absolutely unhinged supernatural VFX.\n\nAnd that https://t.co/DzFlBhgEjw https://t.co/fvU3hVkIry",
+   "original_en": "I think I accidentally created my next anime series. 🤯🔥\n45 seconds. ONE single generation with Higgsfield Kling 4.5.\n\nA badass math professor who manipulates gravity, insane fight choreography, impossible camera movements and absolutely unhinged supernatural VFX.\n\nAnd that https://t.co/DzFlBhgEjw https://t.co/fvU3hVkIry",
+   "views": 72194,
+   "likes": 156,
+   "reposts": 59,
+   "bookmarks": 77,
+   "created_at": "2026-12-14T21:17:32.000Z",
+   "highlight": true,
+   "self_quote": false
   },
-  "ui": {
-    "default_theme": "night"
+  {
+   "handle": "@maxescu",
+   "name": "Alex Patrascu",
+   "url": "https://x.com/maxescu/status/2132434223373980142",
+   "status_url": "https://x.com/maxescu/status/2132434223373980142",
+   "text": "$0.015 a second. In 2K\n\nThat's Vivix W1.2 from @VivixLabs_HQ \nVivix puts it at about 9% of HappyWan's 1080p list price\n\nSo I ran the same prompt through both\n\nWatch them side by side and judge for yourself https://t.co/Pm8WRZS7v7 https://t.co/WQc9sEmJsw",
+   "original_en": "$0.015 a second. In 2K\n\nThat's Vivix W1.2 from @VivixLabs_HQ \nVivix puts it at about 9% of HappyWan's 1080p list price\n\nSo I ran the same prompt through both\n\nWatch them side by side and judge for yourself https://t.co/Pm8WRZS7v7 https://t.co/WQc9sEmJsw",
+   "views": 45226,
+   "likes": 85,
+   "reposts": 11,
+   "bookmarks": 81,
+   "created_at": "2026-12-14T11:15:12.000Z",
+   "highlight": true,
+   "self_quote": false
   },
-  "day_roster": [
-    {
-      "handle": "@EHuanglu",
-      "posts": 4,
-      "total_views": 1269293,
-      "best_views": 1158997
-    },
-    {
-      "handle": "@minchoi",
-      "posts": 1,
-      "total_views": 31411,
-      "best_views": 31411
-    },
-    {
-      "handle": "@ai_artworkgen",
-      "posts": 4,
-      "total_views": 33294,
-      "best_views": 23611
-    },
-    {
-      "handle": "@azed_ai",
-      "posts": 7,
-      "total_views": 55856,
-      "best_views": 22120
-    },
-    {
-      "handle": "@MayorKingAI",
-      "posts": 3,
-      "total_views": 16048,
-      "best_views": 9699
-    },
-    {
-      "handle": "@AIWarper",
-      "posts": 3,
-      "total_views": 15078,
-      "best_views": 8040
-    },
-    {
-      "handle": "@techhalla",
-      "posts": 1,
-      "total_views": 7817,
-      "best_views": 7817
-    },
-    {
-      "handle": "@maxescu",
-      "posts": 3,
-      "total_views": 7843,
-      "best_views": 3620
-    },
-    {
-      "handle": "@Salmaaboukarr",
-      "posts": 2,
-      "total_views": 3921,
-      "best_views": 2274
-    },
-    {
-      "handle": "@CharaspowerAI",
-      "posts": 4,
-      "total_views": 5816,
-      "best_views": 2245
-    }
+  {
+   "handle": "@techhalla",
+   "name": "TechHalla",
+   "url": "https://x.com/techhalla/status/2132271587298566639",
+   "status_url": "https://x.com/techhalla/status/2132271587298566639",
+   "text": "I asked GPT Astra 6.3 to make a vintage Disney animation\n\nsince it couldn't, I put my Kling 4.5 Preview early access to good use\n\n #KlingAI45Preview #KlingAICPP https://t.co/dWEQ4A6N6r",
+   "original_en": "I asked GPT Astra 6.3 to make a vintage Disney animation\n\nsince it couldn't, I put my Kling 4.5 Preview early access to good use\n\n #KlingAI45Preview #KlingAICPP https://t.co/dWEQ4A6N6r",
+   "views": 44096,
+   "likes": 293,
+   "reposts": 19,
+   "bookmarks": 112,
+   "created_at": "2026-12-14T00:28:56.000Z",
+   "highlight": true,
+   "self_quote": false
+  },
+  {
+   "handle": "@Salmaaboukarr",
+   "name": "Salma",
+   "url": "https://x.com/Salmaaboukarr/status/2132255379996258677",
+   "status_url": "https://x.com/Salmaaboukarr/status/2132255379996258677",
+   "text": "animated version, sound on 🔊 https://t.co/Z35H951VyD https://t.co/6dmmp4dBYJ",
+   "original_en": "animated version, sound on 🔊 https://t.co/Z35H951VyD https://t.co/6dmmp4dBYJ",
+   "views": 38151,
+   "likes": 1719,
+   "reposts": 103,
+   "bookmarks": 909,
+   "created_at": "2026-12-13T23:24:32.000Z",
+   "highlight": true,
+   "self_quote": false
+  },
+  {
+   "handle": "@techhalla",
+   "name": "TechHalla",
+   "url": "https://x.com/techhalla/status/2132440401092997335",
+   "status_url": "https://x.com/techhalla/status/2132440401092997335",
+   "text": "A one-shot 45-second clip, generated from a single reference image as starting frame + a good prompt.\n\nThis is absolutely insane 😯\n\nprompt\n\n[WORLD]\nA cut-paper stop-motion animation: every element is layered hand-cut paper and card in a deep diorama with real shadows between the https://t.co/cSBos5VefR https://t.co/jhRNTh9lZD",
+   "original_en": "A one-shot 45-second clip, generated from a single reference image as starting frame + a good prompt.\n\nThis is absolutely insane 😯\n\nprompt\n\n[WORLD]\nA cut-paper stop-motion animation: every element is layered hand-cut paper and card in a deep diorama with real shadows between the https://t.co/cSBos5VefR https://t.co/jhRNTh9lZD",
+   "views": 37685,
+   "likes": 911,
+   "reposts": 71,
+   "bookmarks": 916,
+   "created_at": "2026-12-14T11:39:45.000Z",
+   "highlight": true,
+   "self_quote": true
+  },
+  {
+   "handle": "@minchoi",
+   "name": "Min Choi",
+   "url": "https://x.com/minchoi/status/2132603634021970012",
+   "status_url": "https://x.com/minchoi/status/2132603634021970012",
+   "text": "Grok Bot just killed many startups 💀 https://t.co/Q3xnoidzdx",
+   "original_en": "Grok Bot just killed many startups 💀 https://t.co/Q3xnoidzdx",
+   "views": 37040,
+   "likes": 355,
+   "reposts": 21,
+   "bookmarks": 144,
+   "created_at": "2026-12-14T22:28:22.000Z",
+   "highlight": true,
+   "self_quote": false
+  },
+  {
+   "handle": "@Salmaaboukarr",
+   "name": "Salma",
+   "url": "https://x.com/Salmaaboukarr/status/2132567389560549734",
+   "status_url": "https://x.com/Salmaaboukarr/status/2132567389560549734",
+   "text": "pt 2 cyberpunk logo aesthetics collab w/@The_Sycomore \n\nsound on🔊 https://t.co/SNTqZXGseK",
+   "original_en": "pt 2 cyberpunk logo aesthetics collab w/@The_Sycomore \n\nsound on🔊 https://t.co/SNTqZXGseK",
+   "views": 29043,
+   "likes": 238,
+   "reposts": 19,
+   "bookmarks": 132,
+   "created_at": "2026-12-14T20:04:21.000Z",
+   "highlight": true,
+   "self_quote": false
+  },
+  {
+   "handle": "@minchoi",
+   "name": "Min Choi",
+   "url": "https://x.com/minchoi/status/2132553885244084572",
+   "status_url": "https://x.com/minchoi/status/2132553885244084572",
+   "text": "what&lt; https://t.co/8d7QfgrzFC",
+   "original_en": "what&lt; https://t.co/8d7QfgrzFC",
+   "views": 18088,
+   "likes": 80,
+   "reposts": 1,
+   "bookmarks": 9,
+   "created_at": "2026-12-14T19:10:41.000Z",
+   "highlight": true,
+   "self_quote": false
+  },
+  {
+   "handle": "@minchoi",
+   "name": "Min Choi",
+   "url": "https://x.com/minchoi/status/2132517559983276157",
+   "status_url": "https://x.com/minchoi/status/2132517559983276157",
+   "text": "AI just made this animated short in a single generation.\n\n@Kling_ai just dropped Kling 4.5 Preview and the results are insane. 🤯\n\n3 wild examples + PROMPTS:\n\n1. PROMPT: \"A tabby cat runs a tiny ramen stall on a rainy night and proudly serves a steaming bowl to a tired dog in a https://t.co/dcvAtQ5G3N",
+   "original_en": "AI just made this animated short in a single generation.\n\n@Kling_ai just dropped Kling 4.5 Preview and the results are insane. 🤯\n\n3 wild examples + PROMPTS:\n\n1. PROMPT: \"A tabby cat runs a tiny ramen stall on a rainy night and proudly serves a steaming bowl to a tired dog in a https://t.co/dcvAtQ5G3N",
+   "views": 17231,
+   "likes": 67,
+   "reposts": 10,
+   "bookmarks": 26,
+   "created_at": "2026-12-14T16:46:21.000Z",
+   "highlight": true,
+   "self_quote": false
+  },
+  {
+   "handle": "@azed_ai",
+   "name": "Amira Zairi",
+   "url": "https://x.com/azed_ai/status/2132506925699092627",
+   "status_url": "https://x.com/azed_ai/status/2132506925699092627",
+   "text": "I made a little animated love story with @VivixLabs_HQ W1.2, and I’m so happy with how it turned out\n\nWhat impressed me most was how well it captured the subtle facial expressions, the romantic atmosphere and the little details that make the story feel alive\n\nI got every shot https://t.co/KNNKPQ7feJ https://t.co/pWfiTrddHh",
+   "original_en": "I made a little animated love story with @VivixLabs_HQ W1.2, and I’m so happy with how it turned out\n\nWhat impressed me most was how well it captured the subtle facial expressions, the romantic atmosphere and the little details that make the story feel alive\n\nI got every shot https://t.co/KNNKPQ7feJ https://t.co/pWfiTrddHh",
+   "views": 16087,
+   "likes": 143,
+   "reposts": 24,
+   "bookmarks": 47,
+   "created_at": "2026-12-14T16:04:05.000Z",
+   "highlight": true,
+   "self_quote": false
+  },
+  {
+   "handle": "@EHuanglu",
+   "name": "el.cine",
+   "url": "https://x.com/EHuanglu/status/2132311506851405966",
+   "status_url": "https://x.com/EHuanglu/status/2132311506851405966",
+   "text": "gpt astra 6.3 made this on blender in 15mins https://t.co/BPoO8XNqjb",
+   "original_en": "gpt astra 6.3 made this on blender in 15mins https://t.co/BPoO8XNqjb",
+   "views": 15663,
+   "likes": 182,
+   "reposts": 11,
+   "bookmarks": 64,
+   "created_at": "2026-12-14T03:07:34.000Z",
+   "highlight": true,
+   "self_quote": false
+  },
+  {
+   "handle": "@AIWarper",
+   "name": "A.I.Warper",
+   "url": "https://x.com/AIWarper/status/2132277919460495847",
+   "status_url": "https://x.com/AIWarper/status/2132277919460495847",
+   "text": "Kling 4.5 Preview 🥊\n\nThis feels like the first model that gives you enough data to cleanup into something truly good.\n\nThere are issues here, but look at all the beautiful frames it gives you to work with....\n\nBest in class https://t.co/jXgGPrnjCV",
+   "original_en": "Kling 4.5 Preview 🥊\n\nThis feels like the first model that gives you enough data to cleanup into something truly good.\n\nThere are issues here, but look at all the beautiful frames it gives you to work with....\n\nBest in class https://t.co/jXgGPrnjCV",
+   "views": 15254,
+   "likes": 375,
+   "reposts": 23,
+   "bookmarks": 167,
+   "created_at": "2026-12-14T00:54:06.000Z",
+   "highlight": true,
+   "self_quote": false
+  },
+  {
+   "handle": "@azed_ai",
+   "name": "Amira Zairi",
+   "url": "https://x.com/azed_ai/status/2132431183472742426",
+   "status_url": "https://x.com/azed_ai/status/2132431183472742426",
+   "text": "Prompt share: 3D Celebrity Caricature\n\n💬Prompt:\nA hyperrealistic 3D caricature of [celebrity], oversized head, exaggerated yet recognizable facial features, authentic skin pores, fine wrinkles, natural blemishes, subsurface scattering, realistic eyes, detailed hair strands, https://t.co/qBEEfbsT6m",
+   "original_en": "Prompt share: 3D Celebrity Caricature\n\n💬Prompt:\nA hyperrealistic 3D caricature of [celebrity], oversized head, exaggerated yet recognizable facial features, authentic skin pores, fine wrinkles, natural blemishes, subsurface scattering, realistic eyes, detailed hair strands, https://t.co/qBEEfbsT6m",
+   "views": 14662,
+   "likes": 344,
+   "reposts": 35,
+   "bookmarks": 292,
+   "created_at": "2026-12-14T11:03:07.000Z",
+   "highlight": true,
+   "self_quote": false
+  },
+  {
+   "handle": "@EHuanglu",
+   "name": "el.cine",
+   "url": "https://x.com/EHuanglu/status/2132389181242646663",
+   "status_url": "https://x.com/EHuanglu/status/2132389181242646663",
+   "text": "gpt 6.3 astra made this with just code.. https://t.co/eHWduxTLvp",
+   "original_en": "gpt 6.3 astra made this with just code.. https://t.co/eHWduxTLvp",
+   "views": 12954,
+   "likes": 190,
+   "reposts": 9,
+   "bookmarks": 58,
+   "created_at": "2026-12-14T08:16:13.000Z",
+   "highlight": true,
+   "self_quote": false
+  },
+  {
+   "handle": "@azed_ai",
+   "name": "Amira Zairi",
+   "url": "https://x.com/azed_ai/status/2132551195759951931",
+   "status_url": "https://x.com/azed_ai/status/2132551195759951931",
+   "text": "Trying this kind of videos with Kling 4.5 preview\n\nText to image, what you think? https://t.co/sMGpNtHqEZ",
+   "original_en": "Trying this kind of videos with Kling 4.5 preview\n\nText to image, what you think? https://t.co/sMGpNtHqEZ",
+   "views": 10617,
+   "likes": 154,
+   "reposts": 18,
+   "bookmarks": 36,
+   "created_at": "2026-12-14T19:00:00.000Z",
+   "highlight": true,
+   "self_quote": false
+  },
+  {
+   "handle": "@minchoi",
+   "name": "Min Choi",
+   "url": "https://x.com/minchoi/status/2132570813274771690",
+   "status_url": "https://x.com/minchoi/status/2132570813274771690",
+   "text": "AI is getting crazier... \n\nKling 4.5 Preview just made this 🤯 https://t.co/cYoIpP0e9S https://t.co/7Y4E2V434B",
+   "original_en": "AI is getting crazier... \n\nKling 4.5 Preview just made this 🤯 https://t.co/cYoIpP0e9S https://t.co/7Y4E2V434B",
+   "views": 9572,
+   "likes": 43,
+   "reposts": 2,
+   "bookmarks": 13,
+   "created_at": "2026-12-14T20:17:57.000Z",
+   "highlight": false,
+   "self_quote": true
+  },
+  {
+   "handle": "@CharaspowerAI",
+   "name": "Pierrick Chevallier | IA",
+   "url": "https://x.com/CharaspowerAI/status/2132551309496823970",
+   "status_url": "https://x.com/CharaspowerAI/status/2132551309496823970",
+   "text": "What if the smallest light could save Christmas? ✨\nI wanted to challenge myself to create an animated Christmas short that could make you feel something without a single word of dialogue.\n\nMeet Lumen, a little automaton carrying the last spark of light in a world consumed by https://t.co/z0pCrfQvTN",
+   "original_en": "What if the smallest light could save Christmas? ✨\nI wanted to challenge myself to create an animated Christmas short that could make you feel something without a single word of dialogue.\n\nMeet Lumen, a little automaton carrying the last spark of light in a world consumed by https://t.co/z0pCrfQvTN",
+   "views": 7780,
+   "likes": 12,
+   "reposts": 1,
+   "bookmarks": 3,
+   "created_at": "2026-12-14T19:00:27.000Z",
+   "highlight": false,
+   "self_quote": false
+  },
+  {
+   "handle": "@maxescu",
+   "name": "Alex Patrascu",
+   "url": "https://x.com/maxescu/status/2132501630784569854",
+   "status_url": "https://x.com/maxescu/status/2132501630784569854",
+   "text": "I kept saying this: \nThis is the best model right now!\n\nHiggsfield Kling 4.5 Preview is available now.\n\nAnd it's absolute bonkers for animation: no character morphing, great sound, and it works with any style.\n\nDid I mention that it's also at an incredibly low price? https://t.co/gjExOSltkw https://t.co/vHRGf67aqA",
+   "original_en": "I kept saying this: \nThis is the best model right now!\n\nHiggsfield Kling 4.5 Preview is available now.\n\nAnd it's absolute bonkers for animation: no character morphing, great sound, and it works with any style.\n\nDid I mention that it's also at an incredibly low price? https://t.co/gjExOSltkw https://t.co/vHRGf67aqA",
+   "views": 7050,
+   "likes": 162,
+   "reposts": 62,
+   "bookmarks": 101,
+   "created_at": "2026-12-14T15:43:03.000Z",
+   "highlight": false,
+   "self_quote": false
+  }
+ ],
+ "virals": [],
+ "outsiders": [
+  {
+   "handle": "@ChillaiKalan__",
+   "name": "K",
+   "url": "https://x.com/ChillaiKalan__/status/2132437953016103078",
+   "status_url": "https://x.com/ChillaiKalan__/status/2132437953016103078",
+   "text": "A tiny pigeon hitman. A rival gang. A briefcase full of breadcrumbs. 🐦😂\n\nI wanted to see how far I could push AI video storytelling, so I created this ridiculous cinematic gangster showdown using HappyWan by @HappyWanAI \n\nFrom character consistency and camera movements to realistic details and comedic storytelling, this was a fun experiment.\nThe future of AI filmmaking is getting interesting.\nhttps://t.co/PwWAGj1O23",
+   "original_en": "A tiny pigeon hitman. A rival gang. A briefcase full of breadcrumbs. 🐦😂\n\nI wanted to see how far I could push AI video storytelling, so I created this ridiculous cinematic gangster showdown using HappyWan by @HappyWanAI \n\nFrom character consistency and camera movements to realistic details and comedic storytelling, this was a fun experiment.\nThe future of AI filmmaking is getting interesting.\nhttps://t.co/PwWAGj1O23",
+   "views": 23573,
+   "likes": 349,
+   "reposts": 42,
+   "bookmarks": 191,
+   "created_at": "2026-12-14T11:30:01.000Z",
+   "highlight": true,
+   "self_quote": false
+  },
+  {
+   "handle": "@Timmysofine",
+   "name": "Oluwatimileyin✨🦋",
+   "url": "https://x.com/Timmysofine/status/2132038063706759545",
+   "status_url": "https://x.com/Timmysofine/status/2132038063706759545",
+   "text": "Title: SHELTER\n\nShe had her headphones on. She didn't hear the world end. Will one green light save her?\n\nModel: Happy Wan\n\nmade in @higgsfield https://t.co/mQKijb5pHF",
+   "original_en": "Title: SHELTER\n\nShe had her headphones on. She didn't hear the world end. Will one green light save her?\n\nModel: Happy Wan\n\nmade in @higgsfield https://t.co/mQKijb5pHF",
+   "views": 5912,
+   "likes": 106,
+   "reposts": 27,
+   "bookmarks": 16,
+   "created_at": "2026-12-13T09:01:00.000Z",
+   "highlight": false,
+   "self_quote": false
+  },
+  {
+   "handle": "@World_At_War_6",
+   "name": "Global Strategy",
+   "url": "https://x.com/World_At_War_6/status/2132037817614114896",
+   "status_url": "https://x.com/World_At_War_6/status/2132037817614114896",
+   "text": "🇷🇺🇫🇷 Medvedev's AI video shoots Macron and Zelensky and Europe stays silent:\n\nOn Saturday, Russia's Security Council deputy chairman Dmitry Medvedev shared a Pulp Fiction AI clip depicting himself and Foreign Minister Sergei Lavrov shooting the French and Ukrainian presidents https://t.co/jcRzTM0Ncr",
+   "original_en": "🇷🇺🇫🇷 Medvedev's AI video shoots Macron and Zelensky and Europe stays silent:\n\nOn Saturday, Russia's Security Council deputy chairman Dmitry Medvedev shared a Pulp Fiction AI clip depicting himself and Foreign Minister Sergei Lavrov shooting the French and Ukrainian presidents https://t.co/jcRzTM0Ncr",
+   "views": 4483,
+   "likes": 19,
+   "reposts": 6,
+   "bookmarks": 5,
+   "created_at": "2026-12-13T09:00:01.000Z",
+   "highlight": false,
+   "self_quote": false
+  },
+  {
+   "handle": "@RonRauwerda",
+   "name": "Ron",
+   "url": "https://x.com/RonRauwerda/status/2132158668175212983",
+   "status_url": "https://x.com/RonRauwerda/status/2132158668175212983",
+   "text": "Top 10 cheapest AI video models right now (720p API):\n\n🥇 Muse Video: $0.01/s\n🥈 Grok Imagine Video: $0.03/s\n🥉 Gemini Omni 1.1 Flash: $0.035/s\n4. Wan 2.6 Flash: $0.035/s\n5. PixVerse V6: $0.04/s\n6. Seedance 2.0 Mini: $0.05/s\n7. Veo 3.1 Lite: $0.05/s\n8. Vidu Q3 Turbo: $0.06/s\n9. Kling 2.1 Standard: $0.07/s\n10. Wan 4.0 (HappyWan): $0.073/s\n\nUse the cheap ones to test hooks and unproven ad concepts.\n\nSave the expensive models for the proven angles",
+   "original_en": "Top 10 cheapest AI video models right now (720p API):\n\n🥇 Muse Video: $0.01/s\n🥈 Grok Imagine Video: $0.03/s\n🥉 Gemini Omni 1.1 Flash: $0.035/s\n4. Wan 2.6 Flash: $0.035/s\n5. PixVerse V6: $0.04/s\n6. Seedance 2.0 Mini: $0.05/s\n7. Veo 3.1 Lite: $0.05/s\n8. Vidu Q3 Turbo: $0.06/s\n9. Kling 2.1 Standard: $0.07/s\n10. Wan 4.0 (HappyWan): $0.073/s\n\nUse the cheap ones to test hooks and unproven ad concepts.\n\nSave the expensive models for the proven angles",
+   "views": 1285,
+   "likes": 10,
+   "reposts": 0,
+   "bookmarks": 8,
+   "created_at": "2026-12-13T17:00:14.000Z",
+   "highlight": false,
+   "self_quote": false
+  },
+  {
+   "handle": "@themu_xyz",
+   "name": "the mu 👉 Shenzhen",
+   "url": "https://x.com/themu_xyz/status/2132407426238538228",
+   "status_url": "https://x.com/themu_xyz/status/2132407426238538228",
+   "text": "The maker way of AI Filmmaking Workshop at muShenzhen\n\nEveryone made an AI video on site, with Huang Zhiwei from @TapNow_AI guiding the way. 🎬\nSuch a fun workshop!\n\n#muShenzhen #AIGC #AIFilmmaking https://t.co/q4q79Bfgfz",
+   "original_en": "The maker way of AI Filmmaking Workshop at muShenzhen\n\nEveryone made an AI video on site, with Huang Zhiwei from @TapNow_AI guiding the way. 🎬\nSuch a fun workshop!\n\n#muShenzhen #AIGC #AIFilmmaking https://t.co/q4q79Bfgfz",
+   "views": 759,
+   "likes": 15,
+   "reposts": 2,
+   "bookmarks": 0,
+   "created_at": "2026-12-14T09:28:43.000Z",
+   "highlight": false,
+   "self_quote": false
+  },
+  {
+   "handle": "@pengpearly",
+   "name": "Peng pearl",
+   "url": "https://x.com/pengpearly/status/2132159830244647034",
+   "status_url": "https://x.com/pengpearly/status/2132159830244647034",
+   "text": "REMOTE AI VIDEO CREATOR JOB!\n\nAbout\nTalora Agency is hiring an AI Video Content Creator and Video Editor.\n\n📍 Location: Remote – Nigeria eligible\n💰 Pay: Negotiable, project-based\n📅 Posted: December 9, 2026\n⏳ Deadline: December 23, 2026\n\nResponsibilities:\n• Create realistic AI characters.\n• Produce AI storytelling videos.\n• Create promotional campaigns.\n• Produce animated explainers.\n• Edit videos and create motion graphics.\n\nTools: Kling, Higgsfield, Google Veo and Seedance.\n\nApplicants should submit a portfolio containing AI storytelling videos and edited footage.\n\nhttps://t.co/oOSPYhYwYN",
+   "original_en": "REMOTE AI VIDEO CREATOR JOB!\n\nAbout\nTalora Agency is hiring an AI Video Content Creator and Video Editor.\n\n📍 Location: Remote – Nigeria eligible\n💰 Pay: Negotiable, project-based\n📅 Posted: December 9, 2026\n⏳ Deadline: December 23, 2026\n\nResponsibilities:\n• Create realistic AI characters.\n• Produce AI storytelling videos.\n• Create promotional campaigns.\n• Produce animated explainers.\n• Edit videos and create motion graphics.\n\nTools: Kling, Higgsfield, Google Veo and Seedance.\n\nApplicants should submit a portfolio containing AI storytelling videos and edited footage.\n\nhttps://t.co/oOSPYhYwYN",
+   "views": 539,
+   "likes": 5,
+   "reposts": 2,
+   "bookmarks": 0,
+   "created_at": "2026-12-13T17:04:51.000Z",
+   "highlight": false,
+   "self_quote": false
+  }
+ ],
+ "patterns": [
+  "Kling 4.5 Preview launch day (live on Higgsfield 14.12 afternoon): the '45 seconds, ONE single generation' claim wins. CharaspowerAI 'I think I accidentally created my next anime series' 72.2K, techhalla 'asked GPT Astra 6.3 for a vintage Disney animation, it couldn't, so Kling 4.5 Preview' 44.1K plus his self-quote 'one-shot 45-second clip from a single reference image' 37.7K / 916 bookmarks, minchoi 'animated short in a single generation' 17.2K (+ self-quote 9.6K), AIWarper 'first model that gives you enough data to clean up' 15.3K / 167 bookmarks, azed_ai 10.6K, maxescu 'best model right now' 7.1K.",
+  "Spec ads on real brands / IP are the day's outliers: azed_ai 'Midjourney V9 for @Nike' 172.2K / 992 bookmarks (top post), CharaspowerAI GTA VI 'Mandy theory played out in real life' 138.4K. Short caption, famous brand or game, the visual does the work.",
+  "Price-per-second hook: maxescu 'Vivix W1.2: $0.015 a second. In 2K' 45.2K; azed_ai Vivix animated love story 16.1K (MayorKingAI's Vivix vs HappyWan comparison stayed at 3.4K).",
+  "Midjourney V9 stills animated with sound: Salmaaboukarr 'animated version, sound on' (quoting The_Sycomore's MJ V9 cyberpunk) 38.2K / 909 bookmarks, 'pt 2 cyberpunk logo aesthetics' 29.0K. Prompt shares still get saved: azed_ai '3D Celebrity Caricature' 14.7K / 292.",
+  "GPT-6.3 Astra day 3 cools down: EHuanglu 'made this on blender in 15mins' 15.7K and 'made this with just code' 13.0K, far from the 1.16M of 13.12. Big-lab news gets quote-posted: minchoi on the Grok Bot app-builder launch 37.0K, on OpenAI 18.1K."
+ ],
+ "no_hits": [
+  {
+   "handle": "@MayorKingAI",
+   "reason": "No original on 2026-12-14 reached 5,000 views; highest observed was 3,424 views.",
+   "max_views": 3424
+  },
+  {
+   "handle": "@CoffeeVectors",
+   "reason": "No original on 2026-12-14 reached 5,000 views; highest observed was 464 views.",
+   "max_views": 464
+  },
+  {
+   "handle": "@ai_artworkgen",
+   "reason": "No original on 2026-12-14 reached 5,000 views; highest observed was 4,247 views.",
+   "max_views": 4247
+  }
+ ],
+ "virals_narrative": "14.12 (Monday): 20 hits >=5k (17 stars). Kling 4.5 Preview went live on Higgsfield and dominated: the '45s, one single generation' anime/animation claim carried CharaspowerAI (72.2K), techhalla (44.1K + 37.7K self-quote) and minchoi (17.2K). The outliers are spec ads on famous brands/IP: azed_ai 'Midjourney V9 for @Nike' 172.2K and CharaspowerAI's GTA VI Mandy 138.4K. Price-per-second hooks (Vivix W1.2 $0.015/s, 45.2K) and Midjourney V9 stills animated with sound (Salmaaboukarr 38.2K) round it out; Astra 6.3 cools down (EHuanglu 15.7K).",
+ "narrative_synthesis": "14.12 (Monday): 20 hits >=5k (17 stars). Kling 4.5 Preview went live on Higgsfield and dominated: the '45s, one single generation' anime/animation claim carried CharaspowerAI (72.2K), techhalla (44.1K + 37.7K self-quote) and minchoi (17.2K). The outliers are spec ads on famous brands/IP: azed_ai 'Midjourney V9 for @Nike' 172.2K and CharaspowerAI's GTA VI Mandy 138.4K. Price-per-second hooks (Vivix W1.2 $0.015/s, 45.2K) and Midjourney V9 stills animated with sound (Salmaaboukarr 38.2K) round it out; Astra 6.3 cools down (EHuanglu 15.7K).",
+ "virals_window": "last ~48h",
+ "virals_target": 20,
+ "hits_count": 20,
+ "outsiders_count": 6,
+ "previous_day": "2026-12-13",
+ "leaderboards": {
+  "as_of": "2026-12-13",
+  "tracking_start": "2026-09-13",
+  "days_included": [
+   "2026-12-07",
+   "2026-12-08",
+   "2026-12-09",
+   "2026-12-10",
+   "2026-12-11",
+   "2026-12-12",
+   "2026-12-13"
   ],
-  "you_rank": null,
-  "trend_input_only_posts": [],
-  "drafts": [
-    {
-      "draft_en": "GPT-6.3 Astra built this VFX shot in [X] hours.\n\nNot a demo reel. A real pipeline:\n→ Astra: layout + code-driven motion\n→ Kling 4.5: the live-action pass\n→ Topaz: 4K finish\n\nFull breakdown below 👇",
-      "draft_keywords": [
-        "Astra 6.3",
-        "AI VFX",
-        "Kling"
-      ],
-      "video_tip": "EHuanglu's 'built entire Naruto village in 7 hours' hit 1.16M views: lead with the time-to-result in the first line. Open on the finished shot, then a fast 3-step split (layout → motion → final), 15-20s, with the hour count burned on screen.",
-      "best": true
-    },
-    {
-      "draft_en": "Kling 4.5 Preview, test #2: pure VFX.\n\nNo talking head. One shot: [collapse / transformation / creature reveal], one prompt, native sound.\n\nTest #1 was cute. This one breaks physics 🔊",
-      "draft_keywords": [
-        "Kling",
-        "AI VFX",
-        "AI video"
-      ],
-      "video_tip": "azed_ai's second Kling 4.5 test (22.1K) beat his first (7.1K): the second test works when it escalates. Use the full 45s only if it holds, otherwise 10-15s single take, most impossible frame in the first second.",
-      "best": false
-    },
-    {
-      "draft_en": "Midjourney V9 colour referencing → a whole film look.\n\nI pull the palette from one reference frame, lock it in V9, then carry it into video so every shot matches.\n\nSame grade, 6 shots, zero colour correction.\n\nWorkflow + prompt 👇",
-      "draft_keywords": [
-        "Midjourney",
-        "AI filmmaking",
-        "free prompt"
-      ],
-      "video_tip": "ai_artworkgen's colour-referencing workflow got 841 bookmarks (3.6% saves): show the reference frame, the extracted palette strip, then the 6 matched shots as a grid → animated clip. Saves come from a reusable method.",
-      "best": false
-    },
-    {
-      "draft_en": "Free prompt: cinematic VFX still, Midjourney V9\n\n[Subject] [action] in [setting], practical VFX film still, anamorphic 35mm, volumetric haze, [colour palette], shot on ARRI, 1970s epic\n\nSwap the brackets. Then animate it 🎬",
-      "draft_keywords": [
-        "Midjourney",
-        "free prompt",
-        "AI VFX"
-      ],
-      "video_tip": "MayorKingAI's bracket template (Retrofuturism x Wes Anderson) pulled 212 bookmarks at 9.7K: post 4 stills from the same template, then 1 animated version as the last media slot to pull the reply 'how did you animate it?'.",
-      "best": false
-    },
-    {
-      "draft_en": "One shot. One prompt. 4K.\n\nNo cuts, no compositing, no cleanup.\n\nAI VFX in December 2026 👇",
-      "draft_keywords": [
-        "AI VFX",
-        "AI video",
-        "AI filmmaking"
-      ],
-      "video_tip": "EHuanglu's 'AI made this 4k short film in one shot' did 15.0K with one line + video. Keep it a continuous camera move with a VFX event mid-shot, 20-30s, and put the tool stack in a reply, not in the post.",
-      "best": false
-    }
+  "month_days_included": [
+   "2026-12-01",
+   "2026-12-02",
+   "2026-12-05",
+   "2026-12-07",
+   "2026-12-08",
+   "2026-12-09",
+   "2026-12-10",
+   "2026-12-11",
+   "2026-12-12",
+   "2026-12-13"
   ],
-  "excluded_hits": []
+  "week": {
+   "label": "Rolling week · Dec 7–Dec 13",
+   "range": [
+    "2026-12-07",
+    "2026-12-13"
+   ],
+   "entries": [
+    {
+     "handle": "@EHuanglu",
+     "name": "el.cine",
+     "hits": 11,
+     "days": 6,
+     "views": 2094465,
+     "best": 1158997,
+     "best_url": "https://x.com/EHuanglu/status/2132033447434895560"
+    },
+    {
+     "handle": "@techhalla",
+     "name": "TechHalla",
+     "hits": 17,
+     "days": 7,
+     "views": 836735,
+     "best": 461742,
+     "best_url": "https://x.com/techhalla/status/2130663364208537998"
+    },
+    {
+     "handle": "@minchoi",
+     "name": "Min Choi",
+     "hits": 15,
+     "days": 7,
+     "views": 745951,
+     "best": 394272,
+     "best_url": "https://x.com/minchoi/status/2131246077324005687"
+    },
+    {
+     "handle": "@CharaspowerAI",
+     "name": "Pierrick Chevallier | IA",
+     "hits": 4,
+     "days": 4,
+     "views": 359256,
+     "best": 150470,
+     "best_url": "https://x.com/CharaspowerAI/status/2130077092507521177"
+    },
+    {
+     "handle": "@azed_ai",
+     "name": "Amira Zairi",
+     "hits": 29,
+     "days": 7,
+     "views": 313241,
+     "best": 47144,
+     "best_url": "https://x.com/azed_ai/status/2130953581671096648"
+    },
+    {
+     "handle": "@maxescu",
+     "name": "Alex Patrascu",
+     "hits": 6,
+     "days": 4,
+     "views": 201040,
+     "best": 76259,
+     "best_url": "https://x.com/maxescu/status/2131681890008441060"
+    },
+    {
+     "handle": "@AIWarper",
+     "name": "A.I.Warper",
+     "hits": 7,
+     "days": 5,
+     "views": 54026,
+     "best": 12938,
+     "best_url": "https://x.com/AIWarper/status/2131787627892531639"
+    },
+    {
+     "handle": "@ai_artworkgen",
+     "name": "Marco",
+     "hits": 3,
+     "days": 2,
+     "views": 43291,
+     "best": 23611,
+     "best_url": "https://x.com/ai_artworkgen/status/2132199780445253770"
+    },
+    {
+     "handle": "@MayorKingAI",
+     "name": "MayorkingAI",
+     "hits": 3,
+     "days": 3,
+     "views": 21538,
+     "best": 9699,
+     "best_url": "https://x.com/MayorKingAI/status/2132080535690518608"
+    },
+    {
+     "handle": "@Salmaaboukarr",
+     "name": "Salma",
+     "hits": 1,
+     "days": 1,
+     "views": 11345,
+     "best": 11345,
+     "best_url": "https://x.com/Salmaaboukarr/status/2130023370829758856"
+    }
+   ]
+  },
+  "month": {
+   "label": "December 2026 · from Dec 1",
+   "range": [
+    "2026-12-01",
+    "2026-12-13"
+   ],
+   "entries": [
+    {
+     "handle": "@EHuanglu",
+     "name": "el.cine",
+     "hits": 13,
+     "days": 8,
+     "views": 2252690,
+     "best": 1158997,
+     "best_url": "https://x.com/EHuanglu/status/2132033447434895560"
+    },
+    {
+     "handle": "@minchoi",
+     "name": "Min Choi",
+     "hits": 27,
+     "days": 10,
+     "views": 1004785,
+     "best": 394272,
+     "best_url": "https://x.com/minchoi/status/2131246077324005687"
+    },
+    {
+     "handle": "@techhalla",
+     "name": "TechHalla",
+     "hits": 21,
+     "days": 10,
+     "views": 935871,
+     "best": 461742,
+     "best_url": "https://x.com/techhalla/status/2130663364208537998"
+    },
+    {
+     "handle": "@azed_ai",
+     "name": "Amira Zairi",
+     "hits": 36,
+     "days": 10,
+     "views": 375675,
+     "best": 47144,
+     "best_url": "https://x.com/azed_ai/status/2130953581671096648"
+    },
+    {
+     "handle": "@CharaspowerAI",
+     "name": "Pierrick Chevallier | IA",
+     "hits": 4,
+     "days": 4,
+     "views": 359256,
+     "best": 150470,
+     "best_url": "https://x.com/CharaspowerAI/status/2130077092507521177"
+    },
+    {
+     "handle": "@maxescu",
+     "name": "Alex Patrascu",
+     "hits": 8,
+     "days": 6,
+     "views": 252398,
+     "best": 76259,
+     "best_url": "https://x.com/maxescu/status/2131681890008441060"
+    },
+    {
+     "handle": "@CoffeeVectors",
+     "name": "CoffeeVectors",
+     "hits": 1,
+     "days": 1,
+     "views": 130764,
+     "best": 130764,
+     "best_url": "https://x.com/CoffeeVectors/status/2127938746226245888"
+    },
+    {
+     "handle": "@AIWarper",
+     "name": "A.I.Warper",
+     "hits": 9,
+     "days": 7,
+     "views": 71102,
+     "best": 12938,
+     "best_url": "https://x.com/AIWarper/status/2131787627892531639"
+    },
+    {
+     "handle": "@ai_artworkgen",
+     "name": "Marco",
+     "hits": 3,
+     "days": 2,
+     "views": 43291,
+     "best": 23611,
+     "best_url": "https://x.com/ai_artworkgen/status/2132199780445253770"
+    },
+    {
+     "handle": "@MayorKingAI",
+     "name": "MayorkingAI",
+     "hits": 4,
+     "days": 4,
+     "views": 30989,
+     "best": 9699,
+     "best_url": "https://x.com/MayorKingAI/status/2132080535690518608"
+    },
+    {
+     "handle": "@Salmaaboukarr",
+     "name": "Salma",
+     "hits": 2,
+     "days": 2,
+     "views": 16880,
+     "best": 11345,
+     "best_url": "https://x.com/Salmaaboukarr/status/2130023370829758856"
+    }
+   ]
+  }
+ },
+ "board_features": {
+  "count_up": true,
+  "live_pulse": true,
+  "theme_toggle": true,
+  "themes": [
+   "night",
+   "day"
+  ],
+  "grok_ambient": true,
+  "week_month_boards": true,
+  "day_roster_best_total": true,
+  "day_compare_chart": true,
+  "week_strip": true,
+  "no_hits_reasons": true,
+  "marker_class": "xvs-dash-2026",
+  "top10_drafts_v4": true,
+  "trend_keywords": true,
+  "trend_radar": true,
+  "x_keyword_table": true,
+  "experiment": true,
+  "self_quote_badge": true
+ },
+ "operator": {
+  "handle": "@LudovicCreator",
+  "name": "Ludovic (Lumen Velar)",
+  "profile_url": "https://x.com/LudovicCreator"
+ },
+ "ui": {
+  "default_theme": "night"
+ },
+ "day_roster": [
+  {
+   "handle": "@azed_ai",
+   "posts": 5,
+   "total_views": 218399,
+   "best_views": 172224
+  },
+  {
+   "handle": "@CharaspowerAI",
+   "posts": 5,
+   "total_views": 220590,
+   "best_views": 138395
+  },
+  {
+   "handle": "@maxescu",
+   "posts": 5,
+   "total_views": 56967,
+   "best_views": 45226
+  },
+  {
+   "handle": "@techhalla",
+   "posts": 3,
+   "total_views": 84206,
+   "best_views": 44096
+  },
+  {
+   "handle": "@Salmaaboukarr",
+   "posts": 2,
+   "total_views": 67194,
+   "best_views": 38151
+  },
+  {
+   "handle": "@minchoi",
+   "posts": 4,
+   "total_views": 81931,
+   "best_views": 37040
+  },
+  {
+   "handle": "@EHuanglu",
+   "posts": 5,
+   "total_views": 38837,
+   "best_views": 15663
+  },
+  {
+   "handle": "@AIWarper",
+   "posts": 1,
+   "total_views": 15254,
+   "best_views": 15254
+  },
+  {
+   "handle": "@ai_artworkgen",
+   "posts": 2,
+   "total_views": 5078,
+   "best_views": 4247
+  },
+  {
+   "handle": "@MayorKingAI",
+   "posts": 3,
+   "total_views": 5337,
+   "best_views": 3424
+  },
+  {
+   "handle": "@CoffeeVectors",
+   "posts": 1,
+   "total_views": 464,
+   "best_views": 464
+  }
+ ],
+ "you_rank": null,
+ "trend_input_only_posts": [],
+ "drafts": [
+  {
+   "draft_en": "45 seconds. One single generation. Zero edits.\n\nKling 4.5 Preview just did a full VFX sequence from one reference frame:\n→ [creature / destruction / transformation]\n→ continuous camera\n→ native sound\n\nI'm a VFX artist on a TV series. This one scared me a little 🔊",
+   "draft_keywords": [
+    "Kling",
+    "AI VFX",
+    "AI video"
+   ],
+   "video_tip": "CharaspowerAI (72.2K) and techhalla (37.7K / 916 bookmarks) both sold the '45s, one generation' claim. Show the single reference frame for 1 second, then the uncut 45s with a small 'ONE GENERATION · NO EDITS' tag on screen. Stay on VFX (destruction, creature, transformation) to stand out from the anime wave.",
+   "best": true
+  },
+  {
+   "draft_en": "Kling 4.5 Preview for @[brand] — a spec ad I made in an evening.\n\nNot hired. Just curious what a [brand] commercial looks like when the VFX budget is one prompt.\n\nPrompt + workflow below 👇",
+   "draft_keywords": [
+    "Kling",
+    "AI filmmaking",
+    "AI VFX"
+   ],
+   "video_tip": "azed_ai's 'Midjourney V9 for @Nike' hit 172.2K: famous brand + tool name, 5-word caption. Cut a 15-20s spec ad with a hero product shot in the first frame and the brand's real tagline style; end on a logo card.",
+   "best": false
+  },
+  {
+   "draft_en": "I asked GPT-6.3 Astra for a shot it couldn't make.\n\nSo I handed the same idea to Kling 4.5 Preview.\n\nLeft: Astra. Right: Kling.\nSame prompt, same reference.\n\nWhich one goes in the final cut?",
+   "draft_keywords": [
+    "Astra 6.3",
+    "Kling",
+    "AI video"
+   ],
+   "video_tip": "techhalla's 'Astra couldn't, so Kling 4.5' framing got 44.1K. Split screen, 10-15s, failure on the left vs success on the right, labels burned in; finish on the Kling version full screen.",
+   "best": false
+  },
+  {
+   "draft_en": "Midjourney V9 still → 30s cinematic shot, sound on 🔊\n\nThe still took 1 prompt.\nThe motion took Kling 4.5.\nThe sound took [tool].\n\nFree prompt for the still below 👇",
+   "draft_keywords": [
+    "Midjourney",
+    "Kling",
+    "free prompt"
+   ],
+   "video_tip": "Salmaaboukarr's 'animated version, sound on' got 38.2K / 909 bookmarks. Open on the static MJ V9 frame for 1 second, then let it come alive with strong sound design. The free prompt in the reply drives the saves.",
+   "best": false
+  },
+  {
+   "draft_en": "What a 10-second VFX shot costs in AI right now:\n\n[model A]: $___\n[model B]: $___\n[model C]: $___\n\nSame shot, same prompt. The cheapest one wasn't the worst 👀",
+   "draft_keywords": [
+    "AI video",
+    "AI VFX",
+    "Kling"
+   ],
+   "video_tip": "maxescu's '$0.015 a second. In 2K' hook hit 45.2K. Show a 3-way grid of the same shot with the price per clip burned on each tile, 10-15s, then the winner full screen. Use only prices you checked yourself.",
+   "best": false
+  }
+ ],
+ "excluded_hits": []
 }
